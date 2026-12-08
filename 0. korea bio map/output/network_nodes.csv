@@ -1,11 +1,11 @@
 professor_id,name_ko,name_en,university,department,primary_field,openalex_id,source_url,orcid,identity_status,scopus_id,collaborator_count,faculty_trainee_count,advisor_count,postdoc_PI_count,postdoc_mentor_count,network_score
-P0001,도준상,Junsang Doh,Seoul National University,Department of Materials Science and Engineering,면역항암,A5086462999,https://bmie.snu.ac.kr/,,,,30,2,0,0,0,50
+P0001,도준상,Junsang Doh,Seoul National University,Department of Materials Science and Engineering,면역항암,A5086462999,https://bmie.snu.ac.kr/,,,,29,2,0,0,0,49
 P0002,서상우,Sang Woo Seo,Seoul National University,School of Chemical and Biological Engineering,합성생물학,A5066692256,https://seolab.snu.ac.kr/,,,,13,1,1,1,0,27
 P0003,서형석,Hyungseok Seo,Seoul National University,College of Pharmacy,세포치료,A5102852128,https://cgt.snu.ac.kr/home,,,,6,0,0,0,0,6
 P0004,김원종,wonjong kim,postech,Department of Chemistry,의료용 고분자,,http://bmpl.postech.ac.kr/,,,,0,0,0,0,0,0
 P0005,김성은,seongeun kim,Kookmin University,화학과,체외면역 평가,A5101686279,https://cite.kookmin.ac.kr/cite/index.do,,,,12,0,0,0,0,12
 P0006,조덕,Duck Cho,Samsung Medical Center; Sungkyunkwan University,,Hematology,A5068463807,,,,,23,0,0,0,0,23
-P0007,김병수,Byung-Soo Kim,Seoul National University,Chemical and Biological Engineering,재생 바이오 의공학,A5100642851,https://cbe.snu.ac.kr/cbe/pgm/professorMng/list.do?menuNo=300015&profCate=66,,,,67,6,0,0,0,127
+P0007,김병수,Byung-Soo Kim,Seoul National University,Chemical and Biological Engineering,재생 바이오 의공학,A5100642851,https://cbe.snu.ac.kr/cbe/pgm/professorMng/list.do?menuNo=300015&profCate=66,,,,66,6,0,0,0,126
 P0008,양진아,Jina Yang,Jeju National University,,Molecular Biology,A5007222103,,,,,8,0,1,0,1,10
 P0009,박지훈,Jeehun Park,Kangwon National University,,Immunology,A5007880310,,,,,6,0,1,0,0,7
 P0010,임현규,Hyun Gyu Lim,Inha University,,Molecular Biology,A5014839787,,,,,8,0,1,0,0,9
@@ -218,7 +218,7 @@ P0242,이진욱,Jinwook Lee,Chung-Ang University,- 식물생명공학전공,Plan
 P0243,김동환,Dong‐Hwan Kim,Chung-Ang University,- 식물생명공학전공,Plant Science,A5100370753;A5026112660,https://sites.google.com/view/pmblcau/home,0000-0003-3348-4948,verified,,3,0,0,0,0,3
 P0244,이지선,Jisun H.J. Lee,Chung-Ang University,- 식물생명공학전공,Food Science,A5035698835,http://cobiotech.cau.ac.kr/professor/?p_pfno=37,0000-0001-5807-2646,verified,,1,0,0,0,0,1
 P0245,이상준,Sang Jun Lee,Chung-Ang University,시스템생명공학과,Molecular Biology,A5100620525,https://sites.google.com/view/cau-smb/home?authuser=0,0000-0002-2803-753X,verified,,9,0,0,0,0,9
-P0246,윤정기,Jeong‐Kee Yoon,Chung-Ang University,시스템생명공학과,Biomedical Engineering,A5012140745;A5140767489,http://cobiotech.cau.ac.kr/professor/?p_pfno=64,0000-0003-0111-9911,verified,,14,0,1,0,0,15
+P0246,윤정기,Jeong‐Kee Yoon,Chung-Ang University,시스템생명공학과,Biomedical Engineering,A5012140745;A5140767489,http://cobiotech.cau.ac.kr/professor/?p_pfno=64,0000-0003-0111-9911,verified,,13,0,1,0,0,14
 P0247,이규호,Gyu Ho Lee,Chung-Ang University,규제약학과,Surgery,A5039118348,https://lawschool.cau.ac.kr/bbs/board.php?tbl=bbs14&mode=VIEW&num=22&category=&findType=&findWord=&sort1=&sort2=&it_id=&shop_flag=&mobile_flag=&page=1,,probable,,0,0,0,0,0,0
 P0248,오일환,Il-Hwan Oh,The Catholic University of Korea,의과학과,Genetics,A5032204059,http://gs-bms.catholic.ac.kr/bbs/bbs_detail.asp?boardID=pro_active&tp=6&pageNum=2&gubun=2&num=507,,probable,,0,0,0,0,0,0
 P0249,손아름,Areum Sohn,University of Ulsan,의과학대학원,Spectroscopy,A5003550065,https://www.sonlab.site,0000-0003-2706-1340,probable,,1,0,0,0,0,1
@@ -363,7 +363,7 @@ P0400,윤주천,Joo Chun Yoon,Ewha Womans University,의과대학,Hepatology,A50
 P0401,윤지영,Jiyoung Yoon,Ewha Womans University,의과대학,"Endocrinology, Diabetes and Metabolism",A5090076385,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=yV8DqHOWAJIA%2Ft2HJggVOA%3D%3D,0000-0003-2266-0803,probable,,0,0,0,0,0,0
 P0402,이선영,,Ewha Womans University,의과대학,,,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=OT6k3tEOYWcN60My1DQBEw%3D%3D,0009-0001-2763-8990,verified,,0,0,0,0,0,0
 P0403,이선화,Sun Hwa Lee,Ewha Womans University,의과대학,Critical Care and Intensive Care Medicine,A5052111126,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=RhkObbp4SoGLEPgvTTmT2w%3D%3D,0000-0002-3491-6223,verified,,2,0,0,0,0,2
-P0404,이수영,Soo Young Lee,Ewha Womans University,의과대학,Cancer Research,A5100735592,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=UBri0DmVmB%2FGKguIZJa%2BRA%3D%3D,0000-0003-4251-6323,verified,,9,0,0,0,0,9
+P0404,이수영,Soo Young Lee,Ewha Womans University,의과대학,Cancer Research,A5100735592,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=UBri0DmVmB%2FGKguIZJa%2BRA%3D%3D,0000-0003-4251-6323,verified,,8,0,0,0,0,8
 P0405,이윤택,Yoontaek Lee,Ewha Womans University,의과대학,Pulmonary and Respiratory Medicine,A5012612378,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=x18haVaWKvxm8bzyqdoQpw%3D%3D,0000-0003-2643-2007,probable,,1,0,0,0,0,1
 P0406,이재희,Jaehee Lee,Ewha Womans University,의과대학,,,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=Xfczmk3Ec4L5mG5h3KQJ4w%3D%3D,0009-0008-7537-0934,verified,,0,0,0,0,0,0
 P0407,이정원,Jung Won Lee,Ewha Womans University,의과대학,"Pediatrics, Perinatology and Child Health",A5100331824,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=Hv9a8P7hMlmE3yOKIY%2BKrw%3D%3D,0000-0003-1846-3153,probable,,7,0,0,0,0,7
@@ -646,7 +646,7 @@ P0709,이주용,Juyong Lee,Seoul National University,College of Pharmacy,인공�
 P0710,이지연,Jeeyeon Lee,Seoul National University,College of Pharmacy,약품제조화학,A5100600136,https://jyl.snu.ac.kr/,,,,22,0,0,0,0,22
 P0711,이호영,Ho Young Lee,Seoul National University,College of Pharmacy,병태생리학,A5100413521;A5126594623,https://hylee.snu.ac.kr/,0000-0001-7556-9312,verified,,25,0,0,0,0,25
 P0712,정석재,Suk-Jae Chung,Seoul National University,College of Pharmacy,약제과학,A5012894904,https://sukjae.snu.ac.kr/,,,,13,0,0,0,0,13
-P0713,정연석,Yeonseok Chung,Seoul National University,College of Pharmacy,면역학,A5040314718,https://immprove.snu.ac.kr/,,,,12,0,0,0,0,12
+P0713,정연석,Yeonseok Chung,Seoul National University,College of Pharmacy,면역학,A5040314718,https://immprove.snu.ac.kr/,,,,11,0,0,0,0,11
 P0714,창동신,Tong-Shin Chang,Seoul National University,College of Pharmacy,"예방약학, 독성학",A5085515614,http://molcelltoxicology.creatorlink.net/,0000-0003-4472-5436,verified,,10,0,0,0,0,10
 P0715,한병우,Byung Woo Han,Seoul National University,College of Pharmacy,생화학 (구조생물학),A5011763720,https://bwhan.snu.ac.kr/,,,,18,0,0,0,0,18
 P0716,홍석창,Suckchang Hong,Seoul National University,College of Pharmacy,약품제조화학,A5015777957,https://www.schong17.com/,,,,10,0,1,0,0,11
@@ -678,9 +678,9 @@ P0742,정유성,Yousung Jung,Seoul National University,Chemical and Biological E
 P0743,정인,In Chung,Seoul National University,Chemical and Biological Engineering,고체화학 / 재료설계,A5064955538;A5122850699,http://inchung.snu.ac.kr/,0000-0001-6274-3369,verified,,4,0,0,0,0,4
 P0744,최장욱,Jang Wook Choi,Seoul National University,Chemical and Biological Engineering,전기화학 및 에너지공학,A5091329617;A5003256949,https://mest.snu.ac.kr/,0000-0001-8783-0901,verified,,4,0,0,0,0,4
 P0745,한지숙,Ji-Sook Hahn,Seoul National University,Chemical and Biological Engineering,미생물공학 및 합성생물학,A5023801774,https://cbe.snu.ac.kr/cbe/pgm/professorMng/list.do?menuNo=300015&profCate=66,,,,12,0,0,0,0,12
-P0746,현택환,Taeghwan Hyeon,Seoul National University,Chemical and Biological Engineering,기능성 무기 나노소재,A5025901845,https://nanomat.snu.ac.kr/,0000-0001-5959-6257,confirmed,,43,2,0,0,0,63
+P0746,현택환,Taeghwan Hyeon,Seoul National University,Chemical and Biological Engineering,기능성 무기 나노소재,A5025901845,https://nanomat.snu.ac.kr/,0000-0001-5959-6257,confirmed,,42,2,0,0,0,62
 P0747,홍무선,Moo Sun Hong,Seoul National University,Chemical and Biological Engineering,공정시스템 및 첨단제조공정,A5058991274,https://cbe.snu.ac.kr/cbe/pgm/professorMng/list.do?menuNo=300015&profCate=66,0000-0003-2274-5030,verified,,0,0,0,0,0,0
-P0748,황석연,,Seoul National University,Chemical and Biological Engineering,생체모사 소재 및 줄기세포공학,A5075710060,http://bmsce.snu.ac.kr/,0000-0003-3735-7727,verified,,21,0,0,0,0,21
+P0748,황석연,,Seoul National University,Chemical and Biological Engineering,생체모사 소재 및 줄기세포공학,A5075710060,http://bmsce.snu.ac.kr/,0000-0003-3735-7727,verified,,20,0,0,0,0,20
 P0749,강찬희,Chanhee Kang,Seoul National University,School of Biological Sciences,스트레스 반응 및 노화,A5079132836,http://biosci.snu.ac.kr/kanglab,0000-0003-4350-5706,verified,,7,0,0,0,0,7
 P0750,고준석,Junseock Koh,Seoul National University,School of Biological Sciences,생물리화학,A5091561167,https://biosci.snu.ac.kr/jkoh,0000-0002-2920-2656,verified,,0,0,0,0,0,0
 P0751,공영윤,Young-Yun Kong,Seoul National University,School of Biological Sciences,발생 및 질환 모델,A5101786821,http://biosci.snu.ac.kr/labdnd,0000-0001-7335-3729,verified,,16,1,0,0,0,26
@@ -839,7 +839,7 @@ P0903,노재석,Jae-Seok Roe,Yonsei University,Department of Biochemistry,Cancer
 P0904,강태건,Tae-Gun Kang,Yonsei University,Department of Biochemistry,Translational Immunology,,,,verified,,0,0,0,0,0,0
 P0905,고혁완,Hyuk-Wan Ko,Yonsei University,Department of Biochemistry,Developmental Biology / Genetic Disease,A5003179214,https://dglab.yonsei.ac.kr/,,verified,,10,0,0,0,0,10
 P0906,김대원,Dae-Won Kim,Yonsei University,Department of Biochemistry,Biochemistry / Molecular Biology,A5101615429,,,verified,,3,0,0,0,0,3
-P0907,박현우,Hyun Woo Park,Yonsei University,Department of Biochemistry,Cancer Biology / Signal Transduction,A5065455532;A5127855478;A5126644195,https://www.tcrlab.com/,0000-0001-7736-2286,verified,,12,0,0,0,0,12
+P0907,박현우,Hyun Woo Park,Yonsei University,Department of Biochemistry,Cancer Biology / Signal Transduction,A5065455532;A5126644195;A5127855478,https://www.tcrlab.com/,0000-0001-7736-2286,verified,,12,0,0,0,0,12
 P0908,김영준,Young-Joon Kim,Yonsei University,Department of Biochemistry,Genome Regulation / Cancer Genetics,,https://cgrc.yonsei.ac.kr/,,verified,,0,0,0,0,0,0
 P0909,송기원,Ki-Won Song,Yonsei University,Department of Biochemistry,Cell Biology / Chromosome Biology,A5111489223,https://sites.google.com/view/song401/home,,verified,,0,0,0,0,0,0
 P0910,송재환,Jae-Hwan Song,Yonsei University,Department of Biochemistry,Cancer Biology / Cell Signaling,,https://lts.yonsei.ac.kr/,,verified,,0,0,0,0,0,0
@@ -1075,7 +1075,7 @@ P1142,,Hyeon Jeong Kim,Korea Institute of Science and Technology,,Molecular Biol
 P1143,,Yun Kyung Kim,Korea Institute of Science and Technology,,Physiology,A5101699639,https://openalex.org/A5101699639,0000-0002-8682-120X,openalex_institution,,15,0,0,0,0,15
 P1144,,Jee Hyun Choi,Korea Institute of Science and Technology,,Cognitive Neuroscience,A5008551271,https://openalex.org/A5008551271,0000-0003-1901-6144,openalex_institution,,8,0,0,0,0,8
 P1145,,Byung Hwa Jung,Korea Institute of Science and Technology,,Molecular Biology,A5042364551,https://openalex.org/A5042364551,0000-0002-7504-7132,openalex_institution,,8,1,0,0,0,18
-P1146,김진석,Jinseok Kim,Korea Institute of Science and Technology,,Cellular and Molecular Neuroscience,A5100757436,https://openalex.org/A5100757436,0000-0002-4778-8144,openalex_institution,,11,0,0,0,0,11
+P1146,김진석,Jinseok Kim,Korea Institute of Science and Technology,,Cellular and Molecular Neuroscience,A5100757436,https://openalex.org/A5100757436,0000-0002-4778-8144,openalex_institution,,10,0,0,0,0,10
 P1147,,Inchan Youn,Korea Institute of Science and Technology,,Cellular and Molecular Neuroscience,A5065524047,https://openalex.org/A5065524047,0000-0002-0977-0808,openalex_institution,,14,0,0,0,0,14
 P1148,,Hojeong Jeon,Korea Institute of Science and Technology,,Biomedical Engineering,A5035292004,https://openalex.org/A5035292004,0000-0002-8277-7926,openalex_institution,,15,0,0,0,0,15
 P1149,,Dong‐Kwon Lim,Korea Institute of Science and Technology,,Molecular Biology,A5025699075,https://openalex.org/A5025699075,0000-0001-6755-7477,openalex_institution,,6,0,0,0,0,6
@@ -1220,7 +1220,7 @@ P1289,강성삼,Sungsam Kang,Institute for Basic Science,,Biomedical Engineering
 P1290,,Ji-Hye Yun,Institute for Basic Science,,Molecular Biology,A5012324089,https://openalex.org/A5012324089,0000-0001-7570-369X,openalex_institution,,9,0,0,0,0,9
 P1291,,Sukhyun Kang,Institute for Basic Science,,Molecular Biology,A5032365993,https://openalex.org/A5032365993,0000-0002-7567-0231,openalex_institution,,9,0,0,0,0,9
 P1292,이보영,Boyoung Lee,Institute for Basic Science,,Cellular and Molecular Neuroscience,A5101930081,https://openalex.org/A5101930081,0000-0001-9445-510X,openalex_institution,,3,0,0,0,0,3
-P1293,,Pann‐Ghill Suh,Korea Brain Research Institute,,Molecular Biology,A5063560544,https://openalex.org/A5063560544,0000-0002-9811-756X,openalex_institution,,36,1,0,0,0,46
+P1293,,Pann‐Ghill Suh,Korea Brain Research Institute,,Molecular Biology,A5063560544,https://openalex.org/A5063560544,0000-0002-9811-756X,openalex_institution,,36,2,0,0,0,56
 P1294,,Juhyun Kim,Korea Brain Research Institute,,Cellular and Molecular Neuroscience,A5100770739,https://openalex.org/A5100770739,0000-0002-3098-5010,openalex_institution,,8,0,0,0,0,8
 P1295,,Ji Young Mun,Korea Brain Research Institute,,Epidemiology,A5001441680,https://openalex.org/A5001441680,0000-0003-0820-6233,openalex_institution,,23,0,0,0,0,23
 P1296,,Youngshik Choe,Korea Brain Research Institute,,Developmental Neuroscience,A5035227436,https://openalex.org/A5035227436,0000-0002-2132-4771,openalex_institution,,15,0,0,0,0,15
@@ -1441,7 +1441,7 @@ P1510,,Ah‐Na Kim,Korea Food Research Institute,,Biochemistry,A5065879809,https
 P1511,,Min Jung Kim,Korea Food Research Institute,,Nutrition and Dietetics,A5100360881,https://openalex.org/A5100360881,0000-0003-0205-016X,openalex_institution,,18,0,0,0,0,18
 P1512,,Yea‐Ji Kim,Korea Food Research Institute,,Animal Science and Zoology,A5028307625,https://openalex.org/A5028307625,0000-0003-0937-5100,openalex_institution,,8,0,0,0,0,8
 P1513,,Eun‐Ji Song,Korea Food Research Institute,,Molecular Biology,A5029855951,https://openalex.org/A5029855951,0000-0002-7448-5026,openalex_institution,,14,0,1,0,0,15
-P1514,,Hyun‐Jun Jang,Korea Food Research Institute,,Physiology,A5041772972,https://openalex.org/A5041772972,0000-0002-2261-0067,openalex_institution,,18,0,0,0,0,18
+P1514,,Hyun‐Jun Jang,Korea Food Research Institute,,Physiology,A5041772972,https://openalex.org/A5041772972,0000-0002-2261-0067,openalex_institution,,18,0,1,0,0,19
 P1515,,Jae Hoon Lee,Korea Food Research Institute,,Molecular Biology,A5100387467,https://openalex.org/A5100387467,0000-0002-7440-6842,openalex_institution,,9,0,0,0,0,9
 P1516,이종호,Jong-Ho Lee,National Cancer Center,,Oral Surgery,A5100726125,https://openalex.org/A5100726125,0000-0002-8843-545X,openalex_institution,,23,0,0,0,0,23
 P1517,,Young‐Woo Kim,National Cancer Center,,Pulmonary and Respiratory Medicine,A5100754761,https://openalex.org/A5100754761,0000-0002-1559-9672,openalex_institution,,33,1,0,0,0,43
@@ -1449,7 +1449,7 @@ P1518,김태현,Tae Hyun Kim,National Cancer Center,,Hepatology,A5100438974,http
 P1519,,Ji‐Youn Han,National Cancer Center,,Pulmonary and Respiratory Medicine,A5023055777,https://openalex.org/A5023055777,0000-0001-5033-0006,openalex_institution,,14,0,0,0,1,15
 P1520,,Myong Cheol Lim,National Cancer Center,,Reproductive Medicine,A5023387547,https://openalex.org/A5023387547,0000-0001-8964-7158,openalex_institution,,35,0,1,0,0,36
 P1521,,Jeongseon Kim,National Cancer Center,,"Public Health, Environmental and Occupational Health",A5048339488,https://openalex.org/A5048339488,0000-0002-0889-2686,openalex_institution,,40,1,0,1,0,53
-P1522,,Kyu‐Chang Wang,National Cancer Center,,Genetics,A5031856641,https://openalex.org/A5031856641,0000-0001-7440-6650,openalex_institution,,8,0,0,0,0,8
+P1522,,Kyu‐Chang Wang,National Cancer Center,,Genetics,A5031856641,https://openalex.org/A5031856641,0000-0001-7440-6650,openalex_institution,,9,0,0,0,0,9
 P1523,이은경,Eun Kyung Lee,National Cancer Center,,"Endocrinology, Diabetes and Metabolism",A5100744790,https://openalex.org/A5100744790,0000-0003-0098-0873,openalex_institution,,30,0,0,0,0,30
 P1524,김영일,Young‐Il Kim,National Cancer Center,,Pulmonary and Respiratory Medicine,A5100761904,https://openalex.org/A5100761904,0000-0002-2614-3419,openalex_institution,,33,1,0,0,0,43
 P1525,,Il Ju Choi,National Cancer Center,,Pulmonary and Respiratory Medicine,A5052122266,https://openalex.org/A5052122266,0000-0002-8339-9824,openalex_institution,,43,0,0,0,0,43
@@ -1502,7 +1502,7 @@ P1571,,Hong Man Yoon,National Cancer Center,,Pulmonary and Respiratory Medicine,
 P1572,,Soo‐Youl Kim,National Cancer Center,,Pulmonary and Respiratory Medicine,A5014464546,https://openalex.org/A5014464546,0000-0002-4021-2206,openalex_institution,,17,0,0,0,0,17
 P1573,이형호,Hyung Ho Lee,National Cancer Center,,Surgery,A5083251665,https://openalex.org/A5083251665,0000-0003-4160-0216,openalex_institution,,7,0,0,0,0,7
 P1574,,Yong Sun Lee,National Cancer Center,,Immunology,A5018058696,https://openalex.org/A5018058696,0000-0001-9689-3410,openalex_institution,,8,0,0,0,0,8
-P1575,,Hyeon Jin Park,National Cancer Center,,"Pediatrics, Perinatology and Child Health",A5009699134,https://openalex.org/A5009699134,0000-0002-9557-3412,openalex_institution,,12,0,0,0,0,12
+P1575,,Hyeon Jin Park,National Cancer Center,,"Pediatrics, Perinatology and Child Health",A5009699134,https://openalex.org/A5009699134,0000-0002-9557-3412,openalex_institution,,13,0,0,0,0,13
 P1576,,Young Jin Kim,Korea National Institute of Health,,Genetics,A5100387373,https://openalex.org/A5100387373,0000-0002-4132-4437,openalex_institution,,14,1,0,0,0,24
 P1577,이경호,Kyoungho Lee,Korea National Institute of Health,,Physiology,A5100763494,https://openalex.org/A5100763494,0000-0003-2353-2547,openalex_institution,,4,0,0,0,0,4
 P1578,,Hee‐Chang Jang,Korea National Institute of Health,,Infectious Diseases,A5053292388,https://openalex.org/A5053292388,0000-0002-3407-8493,openalex_institution,,15,0,0,0,0,15
@@ -1555,7 +1555,7 @@ P1626,,Joo Hwan No,Institut Pasteur Korea,,"Public Health, Environmental and Occ
 P1627,,Eui Ho Kim,Institut Pasteur Korea,,Immunology,A5071157110,https://openalex.org/A5071157110,0000-0002-4235-5622,openalex_institution,,3,0,0,0,0,3
 P1628,,Sun Min Lee,Institut Pasteur Korea,,Molecular Biology,A5101790784,https://openalex.org/A5101790784,0000-0002-8438-3365,openalex_institution,,8,0,0,0,0,8
 P1629,,Junghwa Lee,Institut Pasteur Korea,,Immunology,A5102889365,https://openalex.org/A5102889365,0009-0003-7776-982X,openalex_institution,,2,0,0,0,0,2
-P1630,양시연,Siyeon Yang,Institut Pasteur Korea,,Animal Science and Zoology,A5013362407,https://openalex.org/A5013362407,0000-0001-5252-3266,openalex_institution,,4,0,0,0,0,4
+P1630,양시연,Siyeon Yang,Institut Pasteur Korea,,Animal Science and Zoology,A5013362407,https://openalex.org/A5013362407,0000-0001-5252-3266,openalex_institution,,3,0,0,0,0,3
 P1631,전상은,Sangeun Jeon,Institut Pasteur Korea,,Infectious Diseases,A5017529568,https://openalex.org/A5017529568,0000-0003-3695-6357,openalex_institution,,8,0,0,0,0,8
 P1632,,Haeng Ran Seo,Institut Pasteur Korea,,Oncology,A5113825721,https://openalex.org/A5113825721,0000-0003-1207-0471,openalex_institution,,3,1,0,0,0,13
 P1633,,Yeonhwa Song,Institut Pasteur Korea,,Oncology,A5077566625,https://openalex.org/A5077566625,0000-0002-9616-8726,openalex_institution,,2,0,1,0,0,3
@@ -1874,7 +1874,7 @@ P1949,,Mi‐Seung Shin,Gachon University,,Cardiology and Cardiovascular Medicine
 P1950,김지형,Ji Hyung Kim,Gachon University,,Immunology,A5100691522,https://openalex.org/A5100691522,0000-0002-7921-2625,openalex_institution,,7,0,0,0,0,7
 P1951,김지윤,Jiyun Kim,Gachon University,,Infectious Diseases,A5038598245,https://openalex.org/A5038598245,0000-0001-5182-0242,openalex_institution,,3,0,0,0,0,3
 P1952,,In Cheol Hwang,Gachon University,,"Public Health, Environmental and Occupational Health",A5017333750,https://openalex.org/A5017333750,0000-0003-4677-5525,openalex_institution,,8,0,1,0,0,9
-P1953,이시훈,Sihoon Lee,Gachon University,,Oncology,A5028938021,https://openalex.org/A5028938021,0000-0002-9444-5849,openalex_institution,,8,0,0,0,0,8
+P1953,이시훈,Sihoon Lee,Gachon University,,Oncology,A5028938021,https://openalex.org/A5028938021,0000-0002-9444-5849,openalex_institution,,7,0,0,0,0,7
 P1954,,So Hyun Park,Gachon University,,Hepatology,A5100755194,https://openalex.org/A5100755194,0000-0001-9935-2863,openalex_institution,,4,0,0,0,0,4
 P1955,,Wook‐Jin Chung,Gachon University,,Cardiology and Cardiovascular Medicine,A5016982830,https://openalex.org/A5016982830,0000-0002-9767-7098,openalex_institution,,14,0,0,0,0,14
 P1956,,Nae Yoon Lee,Gachon University,,Biomedical Engineering,A5025086157,https://openalex.org/A5025086157,0000-0001-5029-4009,openalex_institution,,1,0,0,0,0,1
@@ -1956,7 +1956,7 @@ P2032,이상화,Sang‐Hwa Lee,Hallym University,,Epidemiology,A5100750929,https
 P2033,,Ji‐Eun Kim,Hallym University,,Cellular and Molecular Neuroscience,A5100413023,https://openalex.org/A5100413023,0000-0003-4709-262X,openalex_institution,,6,0,0,0,0,6
 P2034,김영동,Young‐Dong Kim,Hallym University,,Plant Science,A5003317804,https://openalex.org/A5003317804,0000-0001-5904-4727,openalex_institution,,7,0,0,0,0,7
 P2035,,Sung Eun Kim,Hallym University,,Epidemiology,A5100417497,https://openalex.org/A5100417497,0000-0001-6236-780X,openalex_institution,,9,0,0,0,0,9
-P2036,,Jong Seok Bae,Hallym University,,Neurology,A5032413547,https://openalex.org/A5032413547,0000-0002-4313-1786,openalex_institution,,15,0,0,0,0,15
+P2036,배종석,Jong Seok Bae,Hallym University,,Neurology,A5032413547,https://openalex.org/A5032413547,0000-0002-4313-1786,openalex_institution,,15,0,0,0,0,15
 P2037,,Hee Jung Kang,Hallym University,,Surgery,A5060967197,https://openalex.org/A5060967197,0000-0003-1249-6181,openalex_institution,,7,0,0,0,0,7
 P2038,,Wonkeun Song,Hallym University,,Molecular Medicine,A5011622536,https://openalex.org/A5011622536,0000-0001-5056-9033,openalex_institution,,7,0,0,0,0,7
 P2039,,Jun Goo Kang,Hallym University,,"Endocrinology, Diabetes and Metabolism",A5015458277,https://openalex.org/A5015458277,0000-0001-9523-7251,openalex_institution,,8,0,0,0,0,8
@@ -2080,17 +2080,17 @@ P2156,,Dongjun Lee,Pusan National University,,Hematology,A5100626021,https://ope
 P2157,,Jin‐Hong Shin,Pusan National University,,Molecular Biology,A5024699402,https://openalex.org/A5024699402,0000-0002-5174-286X,openalex_institution,,7,0,0,0,0,7
 P2158,,Jin‐Woo Oh,Pusan National University,,Molecular Biology,A5107559917,https://openalex.org/A5107559917,0000-0002-0065-5088,openalex_institution,,9,0,0,0,0,9
 P2159,,Seun Ja Park,Kosin University,,Pulmonary and Respiratory Medicine,A5031993607,https://openalex.org/A5031993607,0000-0003-3217-5115,openalex_institution,,25,0,0,0,0,25
-P2160,,Moo In Park,Kosin University,,Gastroenterology,A5049417086,https://openalex.org/A5049417086,0000-0003-2071-6957,openalex_institution,,29,0,0,1,0,32
+P2160,,Moo In Park,Kosin University,,Gastroenterology,A5049417086,https://openalex.org/A5049417086,0000-0003-2071-6957,openalex_institution,,30,0,0,1,0,33
 P2161,,Sung Il Im,Kosin University,,Surgery,A5082344550,https://openalex.org/A5082344550,0000-0003-2544-2422,openalex_institution,,6,0,0,0,0,6
 P2162,이상준,Sang Joon Lee,Kosin University,,Ophthalmology,A5100735236,https://openalex.org/A5100735236,0000-0001-6673-569X,openalex_institution,,11,0,0,0,0,11
 P2163,,Won Moon,Kosin University,,Pulmonary and Respiratory Medicine,A5075445683,https://openalex.org/A5075445683,0000-0002-3963-8680,openalex_institution,,14,0,0,0,0,14
-P2164,김성은,Sung Eun Kim,Kosin University,,Surgery,A5100417504,https://openalex.org/A5100417504,0000-0002-1835-4830,openalex_institution,,27,0,0,0,0,27
+P2164,김성은,Sung Eun Kim,Kosin University,,Surgery,A5100417504,https://openalex.org/A5100417504,0000-0002-1835-4830,openalex_institution,,28,0,0,0,0,28
 P2165,,Hee‐Jae Cha,Kosin University,,Plant Science,A5053203580,https://openalex.org/A5053203580,0000-0002-6963-2685,openalex_institution,,16,0,0,0,0,16
 P2166,,Eun‐Kee Park,Kosin University,,Pulmonary and Respiratory Medicine,A5043927754,https://openalex.org/A5043927754,0000-0002-9240-1113,openalex_institution,,6,0,0,0,0,6
 P2167,,Jung Ho Heo,Kosin University,,Surgery,A5064378566,https://openalex.org/A5064378566,0000-0002-6491-2426,openalex_institution,,22,0,0,0,0,22
 P2168,,Kang Dae Lee,Kosin University,,Surgery,A5078551258,https://openalex.org/A5078551258,0000-0003-3143-1180,openalex_institution,,7,0,0,0,0,7
 P2169,,Hee Kyung Chang,Kosin University,,Pulmonary and Respiratory Medicine,A5046824035,https://openalex.org/A5046824035,0000-0002-4843-5316,openalex_institution,,20,0,0,0,0,20
-P2170,,Kyoungwon Jung,Kosin University,,Pulmonary and Respiratory Medicine,A5074526128,https://openalex.org/A5074526128,0000-0002-5324-7803,openalex_institution,,17,0,0,0,1,18
+P2170,,Kyoungwon Jung,Kosin University,,Pulmonary and Respiratory Medicine,A5074526128,https://openalex.org/A5074526128,0000-0002-5324-7803,openalex_institution,,18,0,0,0,1,19
 P2171,,Seung Uk Lee,Kosin University,,Surgery,A5027730387,https://openalex.org/A5027730387,0000-0002-2492-1096,openalex_institution,,14,0,0,0,0,14
 P2172,,Ho Sik Shin,Kosin University,,Transplantation,A5046560722,https://openalex.org/A5046560722,0000-0002-3973-4541,openalex_institution,,9,0,0,0,0,9
 P2173,김태윤,Taeyun Kim,Kosin University,,Emergency Medicine,A5101503307,https://openalex.org/A5101503307,0000-0002-9390-0870,openalex_institution,,5,0,0,0,0,5
@@ -2098,7 +2098,7 @@ P2174,,Jin‐Hyuk Choi,Kosin University,,Pulmonary and Respiratory Medicine,A508
 P2175,박진형,Jin-Hyung Park,Kosin University,,Biomedical Engineering,A5049797387,https://openalex.org/A5049797387,0000-0003-1936-7083,openalex_institution,,4,0,0,0,0,4
 P2176,,Seong Hoon Shin,Kosin University,,Pulmonary and Respiratory Medicine,A5014103481,https://openalex.org/A5014103481,0000-0002-5745-560X,openalex_institution,,12,0,0,0,0,12
 P2177,,Hyoung Shin Lee,Kosin University,,Surgery,A5026354767,https://openalex.org/A5026354767,0000-0002-6200-1979,openalex_institution,,3,0,0,0,0,3
-P2178,최길순,Gil‐Soon Choi,Kosin University,,Physiology,A5082688600,https://openalex.org/A5082688600,0000-0003-3466-3294,openalex_institution,,8,0,0,0,0,8
+P2178,최길순,Gil‐Soon Choi,Kosin University,,Physiology,A5082688600,https://openalex.org/A5082688600,0000-0003-3466-3294,openalex_institution,,11,0,0,0,0,11
 P2179,,Kee Suck Suh,Kosin University,,Dermatology,A5002665547,https://openalex.org/A5002665547,0000-0002-4998-0914,openalex_institution,,5,1,0,0,0,15
 P2180,,Seong Hwan Park,Kosin University,,Insect Science,A5003668978,https://openalex.org/A5003668978,0000-0003-2096-2664,openalex_institution,,3,0,0,0,0,3
 P2181,,Kyung Won Seo,Kosin University,,Pulmonary and Respiratory Medicine,A5015316287,https://openalex.org/A5015316287,0000-0002-5771-3832,openalex_institution,,14,0,1,0,0,15
@@ -2669,15 +2669,15 @@ P2755,이해준,Hae‐June Lee,Jeju National University,수의과대학,"Radiolo
 P2756,정재하,Jae‐Ha Jung,Jeju National University,수의과대학,Small Animals,A5055547617,https://vetmed.jejunu.ac.kr/vetmedmain/professor.htm,0000-0002-1115-3745,verified,,0,0,0,0,0,0
 P2757,김일권,Il-Kwon Kim,Catholic Kwandong University,,Cell Biology,A5046397220,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,11,0,0,0,0,11
 P2758,곽소정,Sojung Gwak,Wonkwang University,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
-P2759,방석호,Suk Ho Bhang,Sungkyunkwan University,,Surgery,A5050010599,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,25,0,1,0,0,26
+P2759,방석호,Suk Ho Bhang,Sungkyunkwan University,,Surgery,A5050010599,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,24,0,1,0,0,25
 P2760,양희석,Hee Seok Yang,Dankook University,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
 P2761,이세형,SeaHyoung Lee,Catholic Kwandong University,,Cell Biology,A5090619031,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,9,0,0,0,0,9
 P2762,이태진,Tae-Jin Lee,Kangwon National University,,Surgery,A5100708869,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,9,0,0,0,0,9
 P2763,장현기,HyeonKi Jang,Kangwon National University,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
 P2764,정근재,Geunjae Jeong,Korea National University of Transportation,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
 P2765,김한영,Hanyoung Kim,The Catholic University of Korea,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
-P2766,이주로,Ju-Ro Lee,Dankook University,,Biomaterials,A5027096248,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,7,0,1,0,0,8
-P2767,강미경,Mikyung Kang,Korea University,,Biomaterials,A5044550389,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,12,0,0,0,0,12
+P2766,이주로,Ju-Ro Lee,Dankook University,,Biomaterials,A5027096248,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,6,0,1,0,0,7
+P2767,강미경,Mikyung Kang,Korea University,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
 P2768,홍지혜,Jihye Hong,Dankook University,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0
 P2769,손성욱,Seung Uk Son,Sungkyunkwan University,,Inorganic Chemistry,A5022506164,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,,alumni_page,,2,0,0,0,0,2
 P2770,김상욱,Sang-Wook Kim,Ajou University,,,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,,alumni_page,,0,0,0,0,0,0
@@ -2813,10 +2813,10 @@ P2902,이석찬,,Sungkyunkwan University,융합생명공학과,Plant Science,A50
 P2903,권대혁,,Sungkyunkwan University,융합생명공학과,,,,,manual,,0,0,0,0,0,0
 P2904,윤기정,,Sungkyunkwan University,융합생명공학과,,,,,manual,,0,0,0,0,0,0
 P2905,조재열,,Sungkyunkwan University,융합생명공학과,Complementary and alternative medicine,A5001534001,,,manual,,21,0,0,0,0,21
-P2906,오정수,,Sungkyunkwan University,융합생명공학과,Cell Biology,A5042728258,,,manual,,9,0,0,0,0,9
+P2906,오정수,,Sungkyunkwan University,융합생명공학과,Reproductive Medicine,A5042728258,,,manual,,9,0,0,0,0,9
 P2907,정우재,,Sungkyunkwan University,융합생명공학과,,,,,manual,,0,0,0,0,0,0
 P2908,이종성,,Sungkyunkwan University,융합생명공학과,Dermatology,A5085943012,,,manual,,14,0,0,0,0,14
-P2909,송민경,,Sungkyunkwan University,융합생명공학과,Oncology,A5052901510,,,manual,,12,0,0,0,0,12
+P2909,송민경,,Sungkyunkwan University,융합생명공학과,"Renewable Energy, Sustainability and the Environment",A5052901510,,,manual,,12,0,0,0,0,12
 P2910,전영준,,Sungkyunkwan University,융합생명공학과,,,,,manual,,0,0,0,0,0,0
 P2911,김희권,,Sungkyunkwan University,융합생명공학과,,,,,manual,,0,0,0,0,0,0
 P2912,발라찬드란마나발란,Balachandran Manavalan,Sungkyunkwan University,융합생명공학과,Molecular Biology,A5040180866,,,manual,,6,0,0,0,0,6
@@ -3079,7 +3079,7 @@ P3168,이한길,Hankil Lee,Ewha Womans University,의과대학,Economics and Eco
 P3169,임경민,Kyung‐Min Lim,Ewha Womans University,의과대학,Dermatology,A5087783301;A5103915915;A5102417365,https://www.ewha.ac.kr/ewha/academics/medicine-prof.do?mode=view&pId=T5qdQzWtqsFaTKs7VGPbQg%3D%3D,0000-0002-1517-7680,verified,,18,0,0,0,0,18
 P3170,전상범,Sang Beom Jun,Ewha Womans University,의과대학,Cellular and Molecular Neuroscience,A5073654201,https://sites.google.com/view/junlab,0000-0003-3912-250X,probable,,2,0,0,0,0,2
 P3171,변재원,Jaewon Byun,Chonnam National University,,Applied Microbiology and Biotechnology,A5072440283,http://pse.postech.ac.kr/37,,alumni_page,,1,0,1,0,0,2
-P3172,박성준,Sung Joon Park,Kyungpook National University,,Otorhinolaryngology,A5100720983,https://seml.korea.ac.kr/member/alumni,,alumni_page,,5,0,0,0,0,5
+P3172,박성준,Sung Joon Park,Kyungpook National University,,Speech and Hearing,A5100720983,https://seml.korea.ac.kr/member/alumni,,alumni_page,,5,0,0,0,0,5
 P3173,김태은,Da-eun Kim,Eulji University,의예과; 병리학 (병리학 및 분자의학교실); 신경과학교실,Dermatology,A5113705315,https://medicine.eulji.ac.kr/?menuno=3416&id=9620&type=F&gubun=view,0009-0002-8408-7993,verified,,2,0,0,0,0,2
 P3174,임미경,Mi-Kyung Lim,Eulji University,의예과; 병리학 (병리학 및 분자의학교실); 신경과학교실,Molecular Biology,A5112522802,https://medicine.eulji.ac.kr/?menuno=3416&id=9620&type=F&gubun=view,,probable,,0,0,0,0,0,0
 P3175,정성희,Sung Hee Jung,Eulji University,의예과; 병리학 (병리학 및 분자의학교실); 신경과학교실,Immunology,A5022169659,https://medicine.eulji.ac.kr/?menuno=3416&id=9620&type=F&gubun=view,0009-0003-5327-4793,verified,,6,0,0,0,0,6

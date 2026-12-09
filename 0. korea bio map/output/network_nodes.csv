@@ -544,7 +544,7 @@ P0601,이미정,Mee Jeong Lee,Dankook University,의과대학,Hematology,A501334
 P0602,이상구,Sang Koo Lee,Dankook University,의과대학,Neurology,A5063975439,mailTo:lsk999999@gmail.com,0000-0003-2500-9493,verified,,9,1,0,0,0,19
 P0603,이순일,Soon Il Lee,Dankook University,의과대학,Pathology and Forensic Medicine,A5066094957,mailTo:avnrt@dankook.ac.kr,0000-0001-6318-4028,verified,,19,0,0,0,0,19
 P0604,이정재,Jung Jae Lee,Dankook University,의과대학,Psychiatry and Mental health,A5101748030;A5130271116;A5137535083,mailTo:mdjjlee@dankook.ac.kr,0000-0002-0828-3557,verified,,7,0,0,0,0,7
-P0605,이지영,Ji-Young Rhee,Dankook University,의과대학,Infectious Diseases,A5052196936,mailTo:pluripotent@naver.com,0000-0003-4664-7048,verified,,7,0,0,0,0,7
+P0605,이지영,Ji-Young Rhee,Dankook University,의과대학,Infectious Diseases,A5052196936,mailTo:pluripotent@naver.com,0000-0003-4664-7048,verified,,7,0,0,0,1,8
 P0606,장명철,Myung-Chul Chang,Dankook University,의과대학,Cancer Research,A5086982168,mailTo:changmc@dankook.ac.kr,0000-0001-7712-7497,verified,,7,0,0,0,0,7
 P0609,조성호,Sungho Jo,Dankook University,의과대학,Surgery,A5103004319;A5137567522,mailTo:agapejsh@dankook.ac.kr,0000-0002-5004-0903,verified,,6,0,1,0,0,7
 P0610,조준성,Chun-Sung Cho,Dankook University,의과대학,Plant Science,A5087051450,mailTo:babyface@dankook.ac.kr,0000-0001-6077-652X,verified,,6,0,0,0,0,6
@@ -2159,7 +2159,7 @@ P2235,김은정,Eunjung Kim,Daegu Catholic University,,Pharmacology,A5083268980,
 P2236,,Byoung Sun Chu,Daegu Catholic University,,Epidemiology,A5075313678,https://openalex.org/A5075313678,0000-0001-9419-2194,openalex_institution,,0,0,0,0,0,0
 P2237,허용,Yong Heo,Daegu Catholic University,,Dermatology,A5026499909,https://openalex.org/A5026499909,0000-0003-2072-7410,openalex_institution,,3,0,0,0,0,3
 P2238,,Gi-Young Park,Daegu Catholic University,,Surgery,A5068465016,https://openalex.org/A5068465016,0000-0003-0056-1556,openalex_institution,,6,1,0,0,0,16
-P2239,,Yun Kim,Daegu Catholic University,,Epidemiology,A5036246628,https://openalex.org/A5036246628,0000-0002-9809-7351,openalex_institution,,0,0,0,0,0,0
+P2239,김윤,Yun Kim,Daegu Catholic University,,Epidemiology,A5036246628,https://openalex.org/A5036246628,0000-0002-9809-7351,openalex_institution,,0,0,0,0,0,0
 P2240,오훈규,Hoon Kyu Oh,Daegu Catholic University,,Pathology and Forensic Medicine,A5005239052,https://openalex.org/A5005239052,0000-0001-8793-1948,openalex_institution,,11,0,0,0,0,11
 P2241,,Uicheul Yoon,Daegu Catholic University,,"Radiology, Nuclear Medicine and Imaging",A5045304628,https://openalex.org/A5045304628,0000-0002-9308-0040,openalex_institution,,7,0,0,0,0,7
 P2242,,Mi‐Kyung Ye,Daegu Catholic University,,Otorhinolaryngology,A5084196779,https://openalex.org/A5084196779,0000-0003-3732-9670,openalex_institution,,3,0,0,0,0,3
@@ -2178,8 +2178,8 @@ P2254,,Sun-Jae Lee,Daegu Catholic University,,Hepatology,A5005433761,https://ope
 P2255,,Im Hee Shin,Daegu Catholic University,,Complementary and alternative medicine,A5060853725,https://openalex.org/A5060853725,0000-0002-9136-2407,openalex_institution,,8,0,0,0,0,8
 P2256,,Youn Seok Choi,Daegu Catholic University,,Obstetrics and Gynecology,A5071068488,https://openalex.org/A5071068488,0000-0001-8901-9434,openalex_institution,,5,0,0,0,0,5
 P2257,,Yeon Soo Lee,Daegu Catholic University,,Surgery,A5055136874,https://openalex.org/A5055136874,0000-0002-6979-9952,openalex_institution,,0,0,0,0,0,0
-P2258,,Hyun Dong Je,Daegu Catholic University,,Physiology,A5079167204,https://openalex.org/A5079167204,0000-0003-0097-4588,openalex_institution,,1,0,0,0,0,1
-P2259,,Sang Hoon Joo,Daegu Catholic University,,Toxicology,A5103083777,https://openalex.org/A5103083777,0000-0001-8660-884X,openalex_institution,,7,0,0,0,0,7
+P2258,제현동,Hyun Dong Je,Daegu Catholic University,,Physiology,A5079167204,https://openalex.org/A5079167204,0000-0003-0097-4588,openalex_institution,,1,0,0,0,0,1
+P2259,주상훈,Sang Hoon Joo,Daegu Catholic University,,Toxicology,A5103083777,https://openalex.org/A5103083777,0000-0001-8660-884X,openalex_institution,,7,0,0,0,0,7
 P2260,,Won-Kee Choi,Daegu Catholic University,,Surgery,A5019555193,https://openalex.org/A5019555193,0000-0002-4671-5656,openalex_institution,,1,0,0,0,0,1
 P2261,,Chi Young Jung,Daegu Catholic University,,Pulmonary and Respiratory Medicine,A5071110524,https://openalex.org/A5071110524,0000-0002-8958-0886,openalex_institution,,6,0,0,0,0,6
 P2262,,Jaewoo Hong,Daegu Catholic University,,Oncology,A5060830854,https://openalex.org/A5060830854,0000-0003-3456-3672,openalex_institution,,2,0,0,0,0,2
@@ -2188,7 +2188,7 @@ P2264,,Young‐A Lee,Daegu Catholic University,,Cellular and Molecular Neuroscie
 P2265,이정원,Jeong Won Lee,Daegu Catholic University,,Obstetrics and Gynecology,A5101692395,https://openalex.org/A5101692395,0000-0001-7685-203X,openalex_institution,,0,0,0,0,0,0
 P2266,,Yong Suk Moon,Daegu Catholic University,,Orthopedics and Sports Medicine,A5075121035,https://openalex.org/A5075121035,0000-0001-5405-8919,openalex_institution,,9,0,0,0,0,9
 P2267,,Sujeong Yang,Daegu Catholic University,,Pulmonary and Respiratory Medicine,A5078178914,https://openalex.org/A5078178914,0000-0002-9402-7460,openalex_institution,,0,0,0,0,0,0
-P2268,,You‐Jin Choi,Daegu Catholic University,,Agronomy and Crop Science,A5102950612,https://openalex.org/A5102950612,0009-0008-5544-8116,openalex_institution,,5,0,0,0,0,5
+P2268,최유진,You‐Jin Choi,Daegu Catholic University,,Agronomy and Crop Science,A5102950612,https://openalex.org/A5102950612,0009-0008-5544-8116,openalex_institution,,5,0,0,0,0,5
 P2269,,Duk Yoon Kim,Daegu Catholic University,,Rheumatology,A5103279008,https://openalex.org/A5103279008,0000-0001-8341-3123,openalex_institution,,2,0,0,0,0,2
 P2270,,Hyo‐Soo Kim,Chosun University,,Surgery,A5043890607,https://openalex.org/A5043890607,0000-0003-0847-5329,openalex_institution,,0,0,0,0,0,0
 P2271,김동민,Dong‐Min Kim,Chosun University,,Parasitology,A5100424844,https://openalex.org/A5100424844,0000-0001-6373-0922,openalex_institution,,30,0,0,1,0,33
@@ -2721,7 +2721,7 @@ P2809,김영수,,Seoul National University,바이오엔지니어링 협동과정
 P2810,김성완,,Seoul National University,바이오엔지니어링 협동과정,Surgery,A5100602545,,,manual,,5,0,0,0,0,5
 P2811,김영은,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2812,남기태,,Seoul National University,바이오엔지니어링 협동과정,"Renewable Energy, Sustainability and the Environment",A5011336008,,,manual,,8,0,0,0,0,8
-P2813,문민환,,Seoul National University,바이오엔지니어링 협동과정,Reproductive Medicine,A5110069906,,,manual,,0,0,0,0,0,0
+P2813,문민환,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2814,박종민,,Seoul National University,바이오엔지니어링 협동과정,"Radiology, Nuclear Medicine and Imaging",A5100413207,,,manual,,0,0,0,0,0,0
 P2815,박주혁,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2816,박지웅,,Seoul National University,바이오엔지니어링 협동과정,Surgery,A5008207521,,,manual,,5,0,0,0,0,5
@@ -2737,7 +2737,7 @@ P2825,이경호,,Seoul National University,바이오엔지니어링 협동과정
 P2826,이규언,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2827,이동헌,,Seoul National University,바이오엔지니어링 협동과정,Health Informatics,A5100436257,,,manual,,1,0,0,0,0,1
 P2828,이상훈,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
-P2829,이시욱,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
+P2829,이시욱,,Seoul National University,바이오엔지니어링 협동과정,Cell Biology,A5016945407,,,manual,,0,0,0,0,0,0
 P2830,최진욱,,Seoul National University,바이오엔지니어링 협동과정,Periodontics,A5057697189,,,manual,,0,0,0,0,0,0
 P2831,이재성,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2832,이정렬,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
@@ -2844,7 +2844,7 @@ P2933,홍석준,,Sungkyunkwan University,글로벌바이오메디컬공학과,Co
 P2934,김근형,Geun Hyung Kim,Sungkyunkwan University,,Biomedical Engineering,A5019245212,https://partsweb.skku.edu/~gkimbme/,,manual,,10,1,0,0,0,20
 P2935,강동묵,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
 P2936,강종순,,Sungkyunkwan University,의과대학 (기초의학),Molecular Biology,A5055732430,http://biomed.skku.edu/stemcell,,manual,,11,0,0,0,0,11
-P2937,고관수,,Sungkyunkwan University,의과대학 (기초의학),Microbiology (medical),A5032173154,http://biomed.skku.edu/medbact,,manual,,8,1,0,0,0,18
+P2937,고관수,,Sungkyunkwan University,의과대학 (기초의학),Microbiology (medical),A5032173154,http://biomed.skku.edu/medbact,,manual,,8,1,0,1,0,21
 P2938,권일민,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
 P2939,김경규,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
 P2940,김균환,,Sungkyunkwan University,의과대학 (기초의학),Epidemiology,A5013290027,,,manual,,4,0,0,0,0,4
@@ -2881,7 +2881,7 @@ P2970,이창우,,Sungkyunkwan University,의과대학 (기초의학),,,http://bi
 P2971,임세진,,Sungkyunkwan University,의과대학 (기초의학),Immunology,A5075740294,https://sejinim.wixsite.com/itilab,,manual,,6,0,1,0,0,7
 P2972,전용현,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
 P2973,정지욱,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
-P2974,정지헌,,Sungkyunkwan University,의과대학 (기초의학),"Renewable Energy, Sustainability and the Environment",A5161326771,https://jeeheon9.wixsite.com/jeong,,manual,,0,0,0,0,0,0
+P2974,정지헌,,Sungkyunkwan University,의과대학 (기초의학),Electrical and Electronic Engineering,A5161326771,https://jeeheon9.wixsite.com/jeong,,manual,,0,0,0,0,0,0
 P2975,정호창,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
 P2976,조영석,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0
 P2977,조하나,,Sungkyunkwan University,의과대학 (기초의학),,,,,manual,,0,0,0,0,0,0

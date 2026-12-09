@@ -797,7 +797,7 @@ AUTO000795,P0092,P0144,collaboration,20,,auto,OpenAlex coauthorship between conf
 AUTO000796,P0092,P0205,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.16,2019,2020
 AUTO000797,P0092,P0218,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.685,2016,2020
 AUTO000798,P0092,P2491,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.35,2016,2024
-AUTO000799,P0092,P3168,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.371,2020,2023
+AUTO000799,P0092,P3168,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.704,2020,2025
 AUTO000800,P0093,P0100,collaboration,9,,auto,OpenAlex coauthorship between confirmed professors,0.738,2014,2026
 AUTO000801,P0093,P1160,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.076,2017,2018
 AUTO000802,P0093,P1261,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.14,2022,2022
@@ -1230,7 +1230,7 @@ AUTO001228,P0213,P1290,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO001229,P0213,P1295,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.125,2025,2025
 AUTO001230,P0214,P2221,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.952,2017,2018
 AUTO001231,P0214,P2441,collaboration,1,,auto,OpenAlex coauthorship between confirmed professors,0.75,2025,2025
-AUTO001232,P0215,P1062,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.709,2023,2026
+AUTO001232,P0215,P1062,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.959,2023,2026
 AUTO001233,P0216,P0284,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.11,2008,2011
 AUTO001234,P0216,P0703,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.051,2011,2015
 AUTO001235,P0216,P0707,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.213,2021,2025
@@ -1518,7 +1518,7 @@ AUTO001516,P0291,P1200,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO001517,P0291,P1295,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.125,2025,2025
 AUTO001518,P0291,P1338,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.183,2011,2013
 AUTO001519,P0291,P2441,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.116,2013,2013
-AUTO001520,P0291,P2651,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.267,2024,2025
+AUTO001520,P0291,P2651,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.267,2024,2026
 AUTO001521,P0291,P2749,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.697,2015,2020
 AUTO001522,P0291,P3037,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.164,2015,2019
 AUTO001523,P0291,P3047,collaboration,18,,auto,OpenAlex coauthorship between confirmed professors,1.995,2007,2019
@@ -5610,11 +5610,11 @@ AUTO005608,P1330,P1376,collaboration,4,,auto,OpenAlex coauthorship between confi
 AUTO005609,P1330,P1381,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.281,2022,2025
 AUTO005610,P1330,P1784,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.396,2018,2018
 AUTO005611,P1330,P1942,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.397,2018,2021
-AUTO005612,P1331,P1350,collaboration,59,,auto,OpenAlex coauthorship between confirmed professors,6.9,2007,2026
+AUTO005612,P1331,P1350,collaboration,60,,auto,OpenAlex coauthorship between confirmed professors,7.029,2007,2026
 AUTO005613,P1331,P1351,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.245,2022,2025
-AUTO005614,P1331,P1354,collaboration,52,,auto,OpenAlex coauthorship between confirmed professors,7.807,2016,2026
+AUTO005614,P1331,P1354,collaboration,53,,auto,OpenAlex coauthorship between confirmed professors,8.14,2016,2026
 AUTO005615,P1331,P1364,collaboration,14,,auto,OpenAlex coauthorship between confirmed professors,1.453,2013,2023
-AUTO005616,P1331,P1373,collaboration,33,,auto,OpenAlex coauthorship between confirmed professors,2.691,2009,2025
+AUTO005616,P1331,P1373,collaboration,34,,auto,OpenAlex coauthorship between confirmed professors,2.902,2009,2025
 AUTO005617,P1331,P1376,collaboration,38,,auto,OpenAlex coauthorship between confirmed professors,2.999,2007,2024
 AUTO005618,P1331,P1381,collaboration,18,,auto,OpenAlex coauthorship between confirmed professors,1.842,2018,2025
 AUTO005619,P1331,P1411,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.283,2011,2016
@@ -5720,7 +5720,7 @@ AUTO005718,P1342,P1366,collaboration,14,,auto,OpenAlex coauthorship between conf
 AUTO005719,P1342,P2394,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.163,2012,2018
 AUTO005720,P1343,P1350,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.189,2014,2014
 AUTO005721,P1343,P1361,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.31,2025,2026
-AUTO005722,P1343,P1370,collaboration,30,,auto,OpenAlex coauthorship between confirmed professors,9.268,2018,2026
+AUTO005722,P1343,P1370,collaboration,31,,auto,OpenAlex coauthorship between confirmed professors,9.468,2018,2026
 AUTO005723,P1343,P1373,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.55,2013,2025
 AUTO005724,P1343,P1941,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.073,2009,2009
 AUTO005725,P1344,P1347,collaboration,32,,auto,OpenAlex coauthorship between confirmed professors,4.093,2020,2026
@@ -6305,8 +6305,8 @@ AUTO006303,P1460,P2134,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO006304,P1460,P2440,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.051,2007,2011
 AUTO006305,P1461,P1466,collaboration,24,,auto,OpenAlex coauthorship between confirmed professors,3.124,2012,2026
 AUTO006306,P1461,P1467,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.062,2005,2010
-AUTO006307,P1461,P1476,collaboration,32,,auto,OpenAlex coauthorship between confirmed professors,4.971,2012,2026
-AUTO006308,P1461,P1480,collaboration,15,,auto,OpenAlex coauthorship between confirmed professors,3.407,2023,2026
+AUTO006307,P1461,P1476,collaboration,33,,auto,OpenAlex coauthorship between confirmed professors,5.221,2012,2026
+AUTO006308,P1461,P1480,collaboration,16,,auto,OpenAlex coauthorship between confirmed professors,3.657,2023,2026
 AUTO006309,P1461,P1484,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.219,2012,2018
 AUTO006310,P1461,P1486,collaboration,8,,auto,OpenAlex coauthorship between confirmed professors,1.035,2016,2026
 AUTO006311,P1461,P1491,collaboration,25,,auto,OpenAlex coauthorship between confirmed professors,3.92,2012,2024
@@ -6315,7 +6315,7 @@ AUTO006313,P1461,P1503,collaboration,8,,auto,OpenAlex coauthorship between confi
 AUTO006314,P1461,P1505,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.41,2022,2024
 AUTO006315,P1461,P1506,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.09,2019,2022
 AUTO006316,P1461,P1663,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.14,2006,2011
-AUTO006317,P1461,P1902,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,1.066,2015,2026
+AUTO006317,P1461,P1902,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,1.441,2015,2026
 AUTO006318,P1461,P1940,collaboration,28,,auto,OpenAlex coauthorship between confirmed professors,1.948,2005,2021
 AUTO006319,P1461,P2001,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.085,2010,2010
 AUTO006320,P1461,P2275,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.062,2005,2006
@@ -6333,12 +6333,12 @@ AUTO006331,P1462,P2437,collaboration,22,,auto,OpenAlex coauthorship between conf
 AUTO006332,P1463,P1471,collaboration,39,,auto,OpenAlex coauthorship between confirmed professors,3.482,2009,2026
 AUTO006333,P1463,P1473,collaboration,17,,auto,OpenAlex coauthorship between confirmed professors,1.172,2009,2017
 AUTO006334,P1463,P1482,collaboration,16,,auto,OpenAlex coauthorship between confirmed professors,0.971,2010,2024
-AUTO006335,P1463,P1496,collaboration,30,,auto,OpenAlex coauthorship between confirmed professors,2.89,2010,2026
+AUTO006335,P1463,P1496,collaboration,31,,auto,OpenAlex coauthorship between confirmed professors,3.058,2010,2026
 AUTO006336,P1463,P1497,collaboration,41,,auto,OpenAlex coauthorship between confirmed professors,4.422,2010,2026
 AUTO006337,P1463,P1511,collaboration,16,,auto,OpenAlex coauthorship between confirmed professors,1.495,2008,2024
 AUTO006338,P1463,P1514,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,0.933,2024,2026
 AUTO006339,P1463,P1587,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.132,2012,2013
-AUTO006340,P1463,P1926,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,0.784,2011,2024
+AUTO006340,P1463,P1926,collaboration,8,,auto,OpenAlex coauthorship between confirmed professors,1.534,2011,2025
 AUTO006341,P1463,P1946,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.23,2020,2024
 AUTO006342,P1463,P2463,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.103,2020,2022
 AUTO006343,P1463,P2480,collaboration,1,,auto,OpenAlex coauthorship between confirmed professors,0.5,2025,2025
@@ -6461,7 +6461,7 @@ AUTO006459,P1475,P1819,collaboration,17,,auto,OpenAlex coauthorship between conf
 AUTO006460,P1475,P1941,collaboration,28,,auto,OpenAlex coauthorship between confirmed professors,1.653,2007,2017
 AUTO006461,P1475,P2946,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,0.5,2010,2020
 AUTO006462,P1476,P1477,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.385,2017,2020
-AUTO006463,P1476,P1480,collaboration,8,,auto,OpenAlex coauthorship between confirmed professors,1.41,2023,2026
+AUTO006463,P1476,P1480,collaboration,9,,auto,OpenAlex coauthorship between confirmed professors,1.66,2023,2026
 AUTO006464,P1476,P1484,collaboration,10,,auto,OpenAlex coauthorship between confirmed professors,1.187,2007,2017
 AUTO006465,P1476,P1486,collaboration,8,,auto,OpenAlex coauthorship between confirmed professors,0.988,2016,2026
 AUTO006466,P1476,P1490,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.385,2017,2020
@@ -6470,7 +6470,7 @@ AUTO006468,P1476,P1493,collaboration,3,,auto,OpenAlex coauthorship between confi
 AUTO006469,P1476,P1503,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,0.875,2020,2026
 AUTO006470,P1476,P1505,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.41,2022,2024
 AUTO006471,P1476,P1506,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.111,2017,2019
-AUTO006472,P1476,P1902,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.367,2024,2026
+AUTO006472,P1476,P1902,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.617,2024,2026
 AUTO006473,P1476,P2378,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,0.613,2013,2020
 AUTO006474,P1477,P1490,collaboration,33,,auto,OpenAlex coauthorship between confirmed professors,8.691,2016,2025
 AUTO006475,P1477,P1504,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.542,2025,2026
@@ -6499,7 +6499,7 @@ AUTO006497,P1480,P1726,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO006498,P1480,P1727,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.063,2022,2025
 AUTO006499,P1480,P1729,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.063,2022,2025
 AUTO006500,P1480,P1730,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.063,2022,2025
-AUTO006501,P1480,P1902,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.367,2024,2026
+AUTO006501,P1480,P1902,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.617,2024,2026
 AUTO006502,P1480,P2101,collaboration,21,,auto,OpenAlex coauthorship between confirmed professors,1.113,2011,2025
 AUTO006503,P1480,P2120,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.197,2012,2015
 AUTO006504,P1480,P2469,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.075,2011,2013
@@ -7261,7 +7261,7 @@ AUTO007259,P1551,P1981,collaboration,3,,auto,OpenAlex coauthorship between confi
 AUTO007260,P1551,P2040,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.213,2023,2024
 AUTO007261,P1551,P2169,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,0.204,2012,2026
 AUTO007262,P1552,P1558,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.292,2018,2023
-AUTO007263,P1552,P1559,collaboration,15,,auto,OpenAlex coauthorship between confirmed professors,2.197,2004,2026
+AUTO007263,P1552,P1559,collaboration,14,,auto,OpenAlex coauthorship between confirmed professors,2.054,2004,2026
 AUTO007264,P1552,P1567,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.308,2020,2023
 AUTO007265,P1552,P1595,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.156,2024,2025
 AUTO007266,P1552,P1788,collaboration,69,,auto,OpenAlex coauthorship between confirmed professors,8.286,2006,2025
@@ -7848,7 +7848,7 @@ AUTO007846,P1751,P2111,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO007847,P1751,P2117,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.064,2011,2012
 AUTO007848,P1751,P2451,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.209,2022,2024
 AUTO007849,P1751,P2489,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.222,2024,2024
-AUTO007850,P1752,P1769,collaboration,120,,auto,OpenAlex coauthorship between confirmed professors,18.806,2012,2026
+AUTO007850,P1752,P1769,collaboration,121,,auto,OpenAlex coauthorship between confirmed professors,19.056,2012,2026
 AUTO007851,P1753,P1889,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.07,2001,2005
 AUTO007852,P1753,P2060,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.297,2018,2018
 AUTO007853,P1753,P2324,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.534,2012,2014
@@ -8589,7 +8589,7 @@ AUTO008587,P1967,P2509,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO008588,P1968,P1980,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.163,2016,2016
 AUTO008589,P1968,P1993,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.221,2012,2016
 AUTO008590,P1968,P2218,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.117,2009,2025
-AUTO008591,P1969,P1970,collaboration,61,,auto,OpenAlex coauthorship between confirmed professors,9.376,2016,2026
+AUTO008591,P1969,P1970,collaboration,62,,auto,OpenAlex coauthorship between confirmed professors,9.543,2016,2026
 AUTO008592,P1969,P1978,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.433,2016,2026
 AUTO008593,P1969,P2116,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.519,2023,2025
 AUTO008594,P1969,P2575,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.098,2010,2016
@@ -8801,7 +8801,7 @@ AUTO008799,P2014,P3175,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO008800,P2015,P2044,collaboration,26,,auto,OpenAlex coauthorship between confirmed professors,1.977,2005,2024
 AUTO008801,P2015,P2140,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.078,2003,2007
 AUTO008802,P2015,P2594,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.54,2012,2015
-AUTO008803,P2016,P2021,collaboration,74,,auto,OpenAlex coauthorship between confirmed professors,9.414,2020,2026
+AUTO008803,P2016,P2021,collaboration,75,,auto,OpenAlex coauthorship between confirmed professors,9.614,2020,2026
 AUTO008804,P2016,P2022,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.034,2020,2020
 AUTO008805,P2016,P2023,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.199,2022,2022
 AUTO008806,P2016,P2025,collaboration,65,,auto,OpenAlex coauthorship between confirmed professors,8.068,2021,2025
@@ -9520,7 +9520,7 @@ AUTO009518,P2186,P2187,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO009519,P2186,P2489,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.616,2012,2013
 AUTO009520,P2186,P2526,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,0.724,2011,2013
 AUTO009521,P2187,P2188,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.705,2014,2024
-AUTO009522,P2187,P2194,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.681,2023,2026
+AUTO009522,P2187,P2194,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.823,2023,2026
 AUTO009523,P2187,P2197,collaboration,10,,auto,OpenAlex coauthorship between confirmed professors,1.643,2023,2026
 AUTO009524,P2188,P2195,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.5,2024,2024
 AUTO009525,P2188,P2220,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.141,2020,2022
@@ -9753,8 +9753,8 @@ AUTO009751,P2277,P2388,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO009752,P2277,P2392,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.286,2025,2025
 AUTO009753,P2277,P2468,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.364,2017,2017
 AUTO009754,P2277,P2613,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.324,2019,2019
-AUTO009755,P2278,P2280,collaboration,86,,auto,OpenAlex coauthorship between confirmed professors,9.979,2010,2025
-AUTO009756,P2278,P2284,collaboration,74,,auto,OpenAlex coauthorship between confirmed professors,11.0,2008,2026
+AUTO009755,P2278,P2280,collaboration,87,,auto,OpenAlex coauthorship between confirmed professors,10.312,2010,2026
+AUTO009756,P2278,P2284,collaboration,75,,auto,OpenAlex coauthorship between confirmed professors,11.333,2008,2026
 AUTO009757,P2278,P2290,collaboration,92,,auto,OpenAlex coauthorship between confirmed professors,11.939,1995,2025
 AUTO009758,P2278,P2296,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.102,2015,2015
 AUTO009759,P2278,P2304,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.109,2011,2015
@@ -9771,7 +9771,7 @@ AUTO009769,P2279,P2457,collaboration,9,,auto,OpenAlex coauthorship between confi
 AUTO009770,P2279,P2509,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.096,2016,2024
 AUTO009771,P2279,P2513,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.078,2023,2026
 AUTO009772,P2279,P3168,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.11,2022,2024
-AUTO009773,P2280,P2284,collaboration,47,,auto,OpenAlex coauthorship between confirmed professors,7.346,2012,2025
+AUTO009773,P2280,P2284,collaboration,48,,auto,OpenAlex coauthorship between confirmed professors,7.68,2012,2026
 AUTO009774,P2280,P2290,collaboration,48,,auto,OpenAlex coauthorship between confirmed professors,8.099,2012,2025
 AUTO009775,P2280,P2359,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.127,2013,2016
 AUTO009776,P2281,P2285,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.068,1994,2007
@@ -10217,7 +10217,7 @@ AUTO010215,P2468,P2469,collaboration,30,,auto,OpenAlex coauthorship between conf
 AUTO010216,P2468,P2470,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.254,2006,2025
 AUTO010217,P2468,P2472,collaboration,13,,auto,OpenAlex coauthorship between confirmed professors,0.576,2002,2010
 AUTO010218,P2468,P2473,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.074,2008,2010
-AUTO010219,P2468,P2479,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.301,2008,2019
+AUTO010219,P2468,P2479,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,0.634,2008,2026
 AUTO010220,P2468,P2482,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.144,2012,2015
 AUTO010221,P2468,P2483,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.1,2011,2012
 AUTO010222,P2468,P2494,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.449,2024,2026
@@ -10738,7 +10738,7 @@ AUTO010736,P2682,P2686,collaboration,1,,auto,OpenAlex coauthorship between confi
 AUTO010737,P2682,P2707,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,2.876,2023,2025
 AUTO010738,P2682,P2858,collaboration,1,,auto,OpenAlex coauthorship between confirmed professors,0.53,2012,2012
 AUTO010739,P2685,P2694,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,0.825,2019,2022
-AUTO010740,P2687,P2701,collaboration,13,,auto,OpenAlex coauthorship between confirmed professors,6.679,2023,2026
+AUTO010740,P2687,P2701,collaboration,14,,auto,OpenAlex coauthorship between confirmed professors,6.846,2023,2026
 AUTO010741,P2691,P2699,collaboration,13,,auto,OpenAlex coauthorship between confirmed professors,2.097,2007,2025
 AUTO010742,P2691,P2700,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.22,2025,2026
 AUTO010743,P2694,P2748,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.076,2012,2012
@@ -11007,7 +11007,7 @@ XLS0003,P0002,P0008,postdoc_mentor,,,yes,사용자 제보 (10/16): 양진아 = �
 XLS0004,P0002,P0018,advisor_student,,,yes,"사용자 제보 (10/16): 한용희 = 서상우 교수 박사, 교수 배출",,,
 LIN000001,P2470,P2492,advisor_student,26,https://doi.org/10.22730/jmls.2003.1.1.65,auto,inferred from 26 first-author papers (2003-2008) with A as last author,,,
 LIN000002,P3054,P2631,advisor_student,23,,auto,inferred from 23 first-author papers (2005-2010) with A as last author,,,
-LIN000003,P2553,P3171,advisor_student,16,https://doi.org/10.1016/j.biortech.2016.03.123,auto,inferred from 16 first-author papers (2016-2021) with A as last author,,,
+LIN000003,P2553,P3171,advisor_student,16,https://doi.org/10.1016/j.apenergy.2016.03.088,auto,inferred from 16 first-author papers (2016-2021) with A as last author,,,
 LIN000004,P0007,P1383,advisor_student,15,https://doi.org/10.1089/ten.2005.11.438,auto,inferred from 15 first-author papers (2005-2009) with A as last author,,,
 LIN000005,P2179,P2184,advisor_student,15,https://doi.org/10.1111/j.1346-8138.2011.01429.x,auto,inferred from 15 first-author papers (2011-2016) with A as last author,,,
 LIN000006,P0007,P2759,advisor_student,15,https://doi.org/10.1002/jbm.a.31050,auto,inferred from 15 first-author papers (2006-2011) with A as last author,,,
@@ -11069,8 +11069,8 @@ LIN000062,P1253,P0096,advisor_student,6,https://doi.org/10.1016/j.neures.2017.11
 LIN000063,P2532,P1248,advisor_student,6,,auto,inferred from 6 first-author papers (2014-2017) with A as last author,,,
 LIN000064,P0001,P2787,advisor_student,6,https://doi.org/10.1016/j.biomaterials.2011.12.002,auto,inferred from 6 first-author papers (2011-2016) with A as last author,,,
 LIN000065,P0038,P0716,advisor_student,6,https://doi.org/10.1021/ja110349a,auto,inferred from 6 first-author papers (2011-2015) with A as last author,,,
-LIN000066,P3067,P0163,advisor_student,6,,auto,inferred from 6 first-author papers (2012-2016) with A as last author,,,
-LIN000067,P0897,P2639,advisor_student,6,https://doi.org/10.1074/jbc.m504994200,auto,inferred from 6 first-author papers (2005-2010) with A as last author,,,
+LIN000066,P0897,P2639,advisor_student,6,https://doi.org/10.1074/jbc.m504994200,auto,inferred from 6 first-author papers (2005-2010) with A as last author,,,
+LIN000067,P3067,P0163,advisor_student,6,,auto,inferred from 6 first-author papers (2012-2016) with A as last author,,,
 LIN000068,P3047,P3195,advisor_student,6,https://doi.org/10.1186/1471-2105-9-298,auto,inferred from 6 first-author papers (2008-2012) with A as last author,,,
 LIN000069,P1809,P2303,advisor_student,6,https://doi.org/10.1002/jcp.20852,auto,inferred from 6 first-author papers (2006-2010) with A as last author,,,
 LIN000070,P2439,P0226,advisor_student,6,https://doi.org/10.5713/ajas.2003.1165,auto,inferred from 6 first-author papers (2003-2007) with A as last author,,,
@@ -11152,32 +11152,32 @@ LIN000147,P2450,P1757,advisor_student,3,https://doi.org/10.1002/jcsm.12340,auto,
 LIN000148,P1524,P0609,advisor_student,3,,auto,inferred from 3 first-author papers (2005-2005) with A as last author,,,
 LIN000149,P0542,P0547,advisor_student,3,,auto,inferred from 3 first-author papers (2011-2014) with A as last author,,,
 LIN000150,P2532,P2736,advisor_student,3,,auto,inferred from 3 first-author papers (2018-2023) with A as last author,,,
-LIN000151,P0691,P0091,advisor_student,3,https://doi.org/10.1002/anie.202210317,auto,inferred from 3 first-author papers (2022-2023) with A as last author,,,
-LIN000152,P1528,P1563,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2013-2017) with A as last author,,,
-LIN000153,P2028,P2022,postdoc_mentor,3,https://doi.org/10.5021/ad.2013.25.3.292,auto,inferred from 3 first-author papers (2013-2015) with A as last author,,,
-LIN000154,P0954,P2121,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2010-2011) with A as last author,,,
+LIN000151,P1528,P1563,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2013-2017) with A as last author,,,
+LIN000152,P2028,P2022,postdoc_mentor,3,https://doi.org/10.5021/ad.2013.25.3.292,auto,inferred from 3 first-author papers (2013-2015) with A as last author,,,
+LIN000153,P0954,P2121,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2010-2011) with A as last author,,,
+LIN000154,P0691,P0091,advisor_student,3,https://doi.org/10.1002/anie.202210317,auto,inferred from 3 first-author papers (2022-2023) with A as last author,,,
 LIN000155,P1187,P1335,advisor_student,3,https://doi.org/10.1016/j.intimp.2009.01.005,auto,inferred from 3 first-author papers (2009-2009) with A as last author,,,
 LIN000156,P0602,P0642,advisor_student,3,https://doi.org/10.3340/jkns.2018.0045,auto,inferred from 3 first-author papers (2018-2023) with A as last author,,,
 LIN000157,P1293,P1514,advisor_student,3,https://doi.org/10.1016/j.jbior.2012.09.008,auto,inferred from 3 first-author papers (2012-2016) with A as last author,,,
 LIN000158,P1254,P2059,advisor_student,3,https://doi.org/10.1046/j.1472-765x.2002.01041.x,auto,inferred from 3 first-author papers (2002-2002) with A as last author,,,
 LIN000159,P1792,P1208,advisor_student,3,https://doi.org/10.3831/kpi.2012.15.1.018,auto,inferred from 3 first-author papers (2012-2012) with A as last author,,,
 LIN000160,P2544,P0914,advisor_student,3,https://doi.org/10.4049/jimmunol.163.5.2902,auto,inferred from 3 first-author papers (1999-2003) with A as last author,,,
-LIN000161,P1958,P1970,advisor_student,3,https://doi.org/10.22730/jmls.2004.2.2.71,auto,inferred from 3 first-author papers (2004-2006) with A as last author,,,
-LIN000162,P1259,P1289,postdoc_mentor,3,https://doi.org/10.1038/nphoton.2015.24,auto,inferred from 3 first-author papers (2015-2017) with A as last author,,,
-LIN000163,P2687,P2701,postdoc_mentor,3,https://doi.org/10.1038/s41598-024-70809-5,auto,inferred from 3 first-author papers (2024-2026) with A as last author,,,
-LIN000164,P0590,P0644,advisor_student,3,https://doi.org/10.5021/ad.2018.30.3.382,auto,inferred from 3 first-author papers (2018-2022) with A as last author,,,
-LIN000165,P1580,P1588,advisor_student,3,https://doi.org/10.1016/j.ygeno.2014.09.001,auto,inferred from 3 first-author papers (2014-2014) with A as last author,,,
-LIN000166,P3054,P1785,postdoc_mentor,3,https://doi.org/10.1039/b502225h,auto,inferred from 3 first-author papers (2005-2005) with A as last author,,,
-LIN000167,P2271,P2291,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2016-2016) with A as last author,,,
+LIN000161,P1259,P1289,postdoc_mentor,3,https://doi.org/10.1038/nphoton.2015.24,auto,inferred from 3 first-author papers (2015-2017) with A as last author,,,
+LIN000162,P1580,P1588,advisor_student,3,https://doi.org/10.1016/j.ygeno.2014.09.001,auto,inferred from 3 first-author papers (2014-2014) with A as last author,,,
+LIN000163,P1958,P1970,advisor_student,3,https://doi.org/10.22730/jmls.2004.2.2.71,auto,inferred from 3 first-author papers (2004-2006) with A as last author,,,
+LIN000164,P2687,P2701,postdoc_mentor,3,https://doi.org/10.1038/s41598-024-70809-5,auto,inferred from 3 first-author papers (2024-2026) with A as last author,,,
+LIN000165,P0590,P0644,advisor_student,3,https://doi.org/10.5021/ad.2018.30.3.382,auto,inferred from 3 first-author papers (2018-2022) with A as last author,,,
+LIN000166,P2271,P2291,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2016-2016) with A as last author,,,
+LIN000167,P3054,P1785,postdoc_mentor,3,https://doi.org/10.1039/b502225h,auto,inferred from 3 first-author papers (2005-2005) with A as last author,,,
 LIN000168,P0779,P0132,advisor_student,3,https://doi.org/10.1242/dev.128.16.3095,auto,inferred from 3 first-author papers (2001-2004) with A as last author,,,
 LIN000169,P1890,P1913,advisor_student,3,https://doi.org/10.1016/j.bbrc.2011.10.005,auto,inferred from 3 first-author papers (2011-2013) with A as last author,,,
 LIN000170,P1418,P1426,advisor_student,3,https://doi.org/10.1093/jac/dku008,auto,inferred from 3 first-author papers (2014-2014) with A as last author,,,
 LIN000171,P0597,P0620,advisor_student,3,https://doi.org/10.3904/kjim.2017.050,auto,inferred from 3 first-author papers (2017-2020) with A as last author,,,
 LIN000172,P2273,P2716,advisor_student,3,https://doi.org/10.1093/jac/dky144,auto,inferred from 3 first-author papers (2018-2022) with A as last author,,,
 LIN000173,P1259,P3061,advisor_student,3,,auto,inferred from 3 first-author papers (2017-2018) with A as last author,,,
-LIN000174,P1327,P1340,postdoc_mentor,3,https://doi.org/10.1093/ecam/nep240,auto,inferred from 3 first-author papers (2011-2012) with A as last author,,,
-LIN000175,P1700,P1710,postdoc_mentor,3,https://doi.org/10.1158/1538-7445.am2024-1970,auto,inferred from 3 first-author papers (2024-2026) with A as last author,,,
-LIN000176,P1894,P1378,advisor_student,3,https://doi.org/10.4110/in.2003.3.3.188,auto,inferred from 3 first-author papers (2003-2008) with A as last author,,,
+LIN000174,P1700,P1710,postdoc_mentor,3,https://doi.org/10.1158/1538-7445.am2024-1970,auto,inferred from 3 first-author papers (2024-2026) with A as last author,,,
+LIN000175,P1894,P1378,advisor_student,3,https://doi.org/10.4110/in.2003.3.3.188,auto,inferred from 3 first-author papers (2003-2008) with A as last author,,,
+LIN000176,P1327,P1340,postdoc_mentor,3,https://doi.org/10.1093/ecam/nep240,auto,inferred from 3 first-author papers (2011-2012) with A as last author,,,
 LIN000177,P2238,P2232,advisor_student,3,https://doi.org/10.7863/jum.2012.31.5.721,auto,inferred from 3 first-author papers (2012-2013) with A as last author,,,
 LIN000178,P0532,P0535,advisor_student,3,https://doi.org/10.5853/kjs.2012.14.1.12,auto,inferred from 3 first-author papers (2012-2016) with A as last author,,,
 LIN000179,P2497,P2474,advisor_student,3,https://doi.org/10.3988/jcn.2007.3.2.71,auto,inferred from 3 first-author papers (2007-2009) with A as last author,,,
@@ -11196,28 +11196,29 @@ LIN000191,P0746,P2774,advisor_student,3,https://doi.org/10.1021/ja0608702,auto,i
 LIN000192,P0007,P2766,advisor_student,3,https://doi.org/10.1186/s40824-014-0024-9,auto,inferred from 3 first-author papers (2015-2020) with A as last author,,,
 LIN000193,P2414,P2452,advisor_student,3,https://doi.org/10.3109/09537104.2011.614974,auto,inferred from 3 first-author papers (2011-2013) with A as last author,,,
 LIN000194,P3044,P1652,advisor_student,3,https://doi.org/10.3390/ijms21030990,auto,inferred from 3 first-author papers (2020-2021) with A as last author,,,
-LIN000195,P0773,P3096,advisor_student,3,https://doi.org/10.1038/ni.2097,auto,inferred from 3 first-author papers (2011-2016) with A as last author,,,
-LIN000196,P3058,P2898,postdoc_mentor,3,https://doi.org/10.4051/ibce.2009.3.0022,auto,inferred from 3 first-author papers (2007-2012) with A as last author,,,
-LIN000197,P2532,P2733,advisor_student,3,,auto,inferred from 3 first-author papers (2007-2008) with A as last author,,,
-LIN000198,P1420,P2350,advisor_student,3,,auto,inferred from 3 first-author papers (2010-2011) with A as last author,,,
-LIN000199,P3032,P2350,advisor_student,3,https://doi.org/10.1016/j.canlet.2011.12.001,auto,inferred from 3 first-author papers (2011-2013) with A as last author,,,
-LIN000200,P0493,P1684,advisor_student,3,https://doi.org/10.1074/jbc.m113.507954,auto,inferred from 3 first-author papers (2013-2016) with A as last author,,,
-LIN000201,P2488,P2505,postdoc_mentor,3,https://doi.org/10.2147/ndt.s80785,auto,inferred from 3 first-author papers (2015-2017) with A as last author,,,
-LIN000202,P2312,P2500,advisor_student,3,,auto,inferred from 3 first-author papers (2002-2005) with A as last author,,,
-LIN000203,P1010,P1246,advisor_student,3,,auto,inferred from 3 first-author papers (2013-2018) with A as last author,,,
-LIN000204,P1538,P2199,advisor_student,3,https://doi.org/10.1177/1352458513496881,auto,inferred from 3 first-author papers (2013-2014) with A as last author,,,
-LIN000205,P1490,P1477,advisor_student,3,,auto,inferred from 3 first-author papers (2016-2017) with A as last author,,,
-LIN000206,P2276,P2308,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2010-2012) with A as last author,,,
-LIN000207,P3079,P2660,advisor_student,3,https://doi.org/10.1371/journal.pone.0067512,auto,inferred from 3 first-author papers (2013-2015) with A as last author,,,
-LIN000208,P1324,P1325,advisor_student,3,https://doi.org/10.4103/0973-1296.160471,auto,inferred from 3 first-author papers (2015-2015) with A as last author,,,
-LIN000209,P2124,P2135,postdoc_mentor,3,https://doi.org/10.5946/ce.2018.162,auto,inferred from 3 first-author papers (2018-2020) with A as last author,,,
-LIN000210,P1537,P2069,advisor_student,3,https://doi.org/10.1093/jjco/hyr017,auto,inferred from 3 first-author papers (2011-2011) with A as last author,,,
-LIN000211,P2641,P0776,postdoc_mentor,3,https://doi.org/10.3389/fpls.2016.00080,auto,inferred from 3 first-author papers (2016-2018) with A as last author,,,
-LIN000212,P1293,P1059,advisor_student,3,https://doi.org/10.1074/jbc.m705874200,auto,inferred from 3 first-author papers (2007-2009) with A as last author,,,
-LIN000213,P2429,P2438,postdoc_mentor,3,https://doi.org/10.1292/jvms.68.1013,auto,inferred from 3 first-author papers (2006-2008) with A as last author,,,
-LIN000214,P1643,P1660,postdoc_mentor,3,https://doi.org/10.3892/ijo.2015.3123,auto,inferred from 3 first-author papers (2015-2015) with A as last author,,,
-LIN000215,P1022,P1285,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2020-2022) with A as last author,,,
-LIN000216,P2884,P0433,advisor_student,3,https://doi.org/10.1039/c3cc41529e,auto,inferred from 3 first-author papers (2013-2018) with A as last author,,,
+LIN000195,P2937,P0605,postdoc_mentor,3,https://doi.org/10.1099/jmm.0.053355-0,auto,inferred from 3 first-author papers (2013-2016) with A as last author,,,
+LIN000196,P0773,P3096,advisor_student,3,https://doi.org/10.1038/ni.2097,auto,inferred from 3 first-author papers (2011-2016) with A as last author,,,
+LIN000197,P3058,P2898,postdoc_mentor,3,https://doi.org/10.4051/ibce.2009.3.0022,auto,inferred from 3 first-author papers (2007-2012) with A as last author,,,
+LIN000198,P2532,P2733,advisor_student,3,,auto,inferred from 3 first-author papers (2007-2008) with A as last author,,,
+LIN000199,P1420,P2350,advisor_student,3,,auto,inferred from 3 first-author papers (2010-2011) with A as last author,,,
+LIN000200,P3032,P2350,advisor_student,3,https://doi.org/10.1016/j.canlet.2011.12.001,auto,inferred from 3 first-author papers (2011-2013) with A as last author,,,
+LIN000201,P0493,P1684,advisor_student,3,https://doi.org/10.1074/jbc.m113.507954,auto,inferred from 3 first-author papers (2013-2016) with A as last author,,,
+LIN000202,P2488,P2505,postdoc_mentor,3,https://doi.org/10.2147/ndt.s80785,auto,inferred from 3 first-author papers (2015-2017) with A as last author,,,
+LIN000203,P2312,P2500,advisor_student,3,,auto,inferred from 3 first-author papers (2002-2005) with A as last author,,,
+LIN000204,P1010,P1246,advisor_student,3,,auto,inferred from 3 first-author papers (2013-2018) with A as last author,,,
+LIN000205,P1538,P2199,advisor_student,3,https://doi.org/10.1177/1352458513496881,auto,inferred from 3 first-author papers (2013-2014) with A as last author,,,
+LIN000206,P1490,P1477,advisor_student,3,,auto,inferred from 3 first-author papers (2016-2017) with A as last author,,,
+LIN000207,P2276,P2308,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2010-2012) with A as last author,,,
+LIN000208,P3079,P2660,advisor_student,3,https://doi.org/10.1371/journal.pone.0067512,auto,inferred from 3 first-author papers (2013-2015) with A as last author,,,
+LIN000209,P1324,P1325,advisor_student,3,https://doi.org/10.4103/0973-1296.160471,auto,inferred from 3 first-author papers (2015-2015) with A as last author,,,
+LIN000210,P2124,P2135,postdoc_mentor,3,https://doi.org/10.5946/ce.2018.162,auto,inferred from 3 first-author papers (2018-2020) with A as last author,,,
+LIN000211,P1537,P2069,advisor_student,3,https://doi.org/10.1093/jjco/hyr017,auto,inferred from 3 first-author papers (2011-2011) with A as last author,,,
+LIN000212,P2641,P0776,postdoc_mentor,3,https://doi.org/10.3389/fpls.2016.00080,auto,inferred from 3 first-author papers (2016-2018) with A as last author,,,
+LIN000213,P1293,P1059,advisor_student,3,https://doi.org/10.1074/jbc.m705874200,auto,inferred from 3 first-author papers (2007-2009) with A as last author,,,
+LIN000214,P2429,P2438,postdoc_mentor,3,https://doi.org/10.1292/jvms.68.1013,auto,inferred from 3 first-author papers (2006-2008) with A as last author,,,
+LIN000215,P1643,P1660,postdoc_mentor,3,https://doi.org/10.3892/ijo.2015.3123,auto,inferred from 3 first-author papers (2015-2015) with A as last author,,,
+LIN000216,P1022,P1285,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2020-2022) with A as last author,,,
+LIN000217,P2884,P0433,advisor_student,3,https://doi.org/10.1039/c3cc41529e,auto,inferred from 3 first-author papers (2013-2018) with A as last author,,,
 ALU000001,P0052,P1157,advisor_student,,https://bama.snu.ac.kr/members/current,alumni_page,listed on the lab's alumni page (unknown),,,
 ALU000002,P0066,P2144,advisor_student,8,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (unknown, 2016)",,,
 ALU000003,P0066,P2763,postdoc_mentor,1,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (postdoc, 2021)",,,
@@ -11334,53 +11335,51 @@ ALU000131,P2532,P0015,advisor_student,36,https://mdsb.postech.ac.kr/mdsb_lab/abo
 ALU000133,P2532,P2734,advisor_student,7,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2021)",,,
 ALU000134,P2532,P2735,advisor_student,10,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2023)",,,
 ALU000136,P2539,P1154,advisor_student,,https://cb.postech.ac.kr/lcb_postech/lec/alumni.do,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000137,P2548,P3108,advisor_student,4,http://jkimlab.postech.ac.kr/synbio/mem/alumni.do,alumni_page,"listed on the lab's alumni page (phd, 2025)",,,
-ALU000138,P2548,P1186,advisor_student,7,http://jkimlab.postech.ac.kr/synbio/mem/alumni.do,alumni_page,"listed on the lab's alumni page (phd, 2026)",,,
-ALU000139,P2560,P1536,advisor_student,,https://cilab.postech.ac.kr/ci/abo/alumni-2.do,alumni_page,listed on the lab's alumni page (integrated),,,
-ALU000142,P2795,P3090,advisor_student,1,(given by hand: P2795),alumni_page,"listed on the lab's alumni page (phd, 2014)",,,
-ALU000144,P2797,P3008,advisor_student,5,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (phd, 2022)",,,
-ALU000145,P2797,P1092,advisor_student,2,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (ms, 2015)",,,
-ALU000146,P2801,P2900,advisor_student,1,https://sites.google.com/view/laboflim/members/alumni,alumni_page,"listed on the lab's alumni page (ms, 2015)",,,
-ALU000147,P2804,P1276,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,
-ALU000148,P2804,P1268,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,
-ALU000149,P2808,P3009,advisor_student,11,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,
-ALU000150,P2808,P3010,postdoc_mentor,13,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2024)",,,
-ALU000151,P2808,P3011,postdoc_mentor,4,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2017)",,,
-ALU000152,P2839,P3012,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
-ALU000153,P2839,P3013,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
-ALU000155,P2839,P3015,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
-ALU000156,P2839,P3016,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
-ALU000157,P2839,P0179,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,
-ALU000158,P2839,P1891,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,
-ALU000159,P2841,P2800,advisor_student,,(given by hand: P2841),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,
-ALU000160,P2874,P0878,advisor_student,,http://mipl.korea.ac.kr/people.php,alumni_page,listed on the lab's alumni page (phd),,,
-ALU000161,P2886,P1635,advisor_student,,https://seoklab.org/members.html,alumni_page,listed on the lab's alumni page (ms),,,
-ALU000164,P2886,P1465,advisor_student,16,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (phd, 2016)",,,
-ALU000165,P2886,P1225,advisor_student,3,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (ms, 2011)",,,
-ALU000166,P3034,P1163,advisor_student,0,(given by hand: P3034),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,
-ALU000167,P3055,P2578,advisor_student,8,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (phd, 2015)",,,
-ALU000168,P3055,P2609,advisor_student,1,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (ms, 2012)",,,
-ALU000169,P3064,P1225,advisor_student,2,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,
-ALU000170,P3064,P1468,advisor_student,9,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,
-ALU000171,P3064,P1220,advisor_student,10,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2021)",,,
-ALU000172,P3064,P1465,advisor_student,5,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2022)",,,
-ALU000173,P3065,P0047,advisor_student,2,https://sbie.kaist.ac.kr/people/associate-members/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2008)",,,
-ALU000174,P3067,P1577,advisor_student,7,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2017)",,,
-ALU000175,P3067,P1297,advisor_student,14,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2023)",,,
-ALU000176,P3069,P0342,advisor_student,8,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,"listed on the lab's alumni page (ms, 2019)",,,
-ALU000177,P3069,P1220,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000178,P3069,P1174,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000179,P3069,P0753,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000180,P3069,P1224,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000181,P3070,P0631,advisor_student,0,https://bmnd.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (ms, 2016)",,,
-ALU000182,P3072,P0959,advisor_student,0,(given by hand: P3072),alumni_page,"listed on the lab's alumni page (ms, 2019)",,,
-ALU000183,P3081,P1584,advisor_student,,https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni,alumni_page,listed on the lab's alumni page (ms),,,
-ALU000184,P3085,P3178,advisor_student,6,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2024)",,,
-ALU000185,P3085,P3179,advisor_student,16,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2022)",,,
-ALU000186,P3106,P3134,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000187,P3106,P3135,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000188,P3106,P3136,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000189,P3106,P3137,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000190,P3106,P3138,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000191,P3106,P3139,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
-ALU000192,P3106,P1146,postdoc_mentor,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (postdoc),,,
+ALU000137,P2560,P1536,advisor_student,,https://cilab.postech.ac.kr/ci/abo/alumni-2.do,alumni_page,listed on the lab's alumni page (integrated),,,
+ALU000140,P2795,P3090,advisor_student,1,(given by hand: P2795),alumni_page,"listed on the lab's alumni page (phd, 2014)",,,
+ALU000142,P2797,P3008,advisor_student,5,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (phd, 2022)",,,
+ALU000143,P2797,P1092,advisor_student,2,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (ms, 2015)",,,
+ALU000144,P2801,P2900,advisor_student,1,https://sites.google.com/view/laboflim/members/alumni,alumni_page,"listed on the lab's alumni page (ms, 2015)",,,
+ALU000145,P2804,P1276,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,
+ALU000146,P2804,P1268,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,
+ALU000147,P2808,P3009,advisor_student,11,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,
+ALU000148,P2808,P3010,postdoc_mentor,13,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2024)",,,
+ALU000149,P2808,P3011,postdoc_mentor,4,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2017)",,,
+ALU000150,P2839,P3012,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
+ALU000151,P2839,P3013,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
+ALU000153,P2839,P3015,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
+ALU000154,P2839,P3016,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,
+ALU000155,P2839,P0179,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,
+ALU000156,P2839,P1891,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,
+ALU000157,P2841,P2800,advisor_student,,(given by hand: P2841),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,
+ALU000158,P2874,P0878,advisor_student,,http://mipl.korea.ac.kr/people.php,alumni_page,listed on the lab's alumni page (phd),,,
+ALU000159,P2886,P1635,advisor_student,,https://seoklab.org/members.html,alumni_page,listed on the lab's alumni page (ms),,,
+ALU000162,P2886,P1465,advisor_student,16,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (phd, 2016)",,,
+ALU000163,P2886,P1225,advisor_student,3,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (ms, 2011)",,,
+ALU000164,P3034,P1163,advisor_student,0,(given by hand: P3034),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,
+ALU000165,P3055,P2578,advisor_student,8,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (phd, 2015)",,,
+ALU000166,P3055,P2609,advisor_student,1,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (ms, 2012)",,,
+ALU000167,P3064,P1225,advisor_student,2,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,
+ALU000168,P3064,P1468,advisor_student,9,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,
+ALU000169,P3064,P1220,advisor_student,10,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2021)",,,
+ALU000170,P3064,P1465,advisor_student,5,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2022)",,,
+ALU000171,P3065,P0047,advisor_student,2,https://sbie.kaist.ac.kr/people/associate-members/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2008)",,,
+ALU000172,P3067,P1577,advisor_student,7,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2017)",,,
+ALU000173,P3067,P1297,advisor_student,14,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2023)",,,
+ALU000174,P3069,P0342,advisor_student,8,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,"listed on the lab's alumni page (ms, 2019)",,,
+ALU000175,P3069,P1220,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000176,P3069,P1174,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000177,P3069,P0753,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000178,P3069,P1224,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000179,P3070,P0631,advisor_student,0,https://bmnd.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (ms, 2016)",,,
+ALU000180,P3072,P0959,advisor_student,0,(given by hand: P3072),alumni_page,"listed on the lab's alumni page (ms, 2019)",,,
+ALU000181,P3081,P1584,advisor_student,,https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni,alumni_page,listed on the lab's alumni page (ms),,,
+ALU000182,P3085,P3178,advisor_student,6,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2024)",,,
+ALU000183,P3085,P3179,advisor_student,16,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2022)",,,
+ALU000184,P3106,P3134,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000185,P3106,P3135,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000186,P3106,P3136,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000187,P3106,P3137,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000188,P3106,P3138,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000189,P3106,P3139,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,
+ALU000190,P3106,P1146,postdoc_mentor,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (postdoc),,,

@@ -543,7 +543,7 @@ P0600,이명용,Myung‐Yong Lee,Dankook University,의과대학,Cardiology and 
 P0601,이미정,Mee Jeong Lee,Dankook University,의과대학,Hematology,A5013343364,mailTo:lmjped@daum.net,0000-0002-7504-1232,verified,,4,0,0,0,0,4
 P0602,이상구,Sang Koo Lee,Dankook University,의과대학,Neurology,A5063975439,mailTo:lsk999999@gmail.com,0000-0003-2500-9493,verified,,9,1,0,0,0,19
 P0603,이순일,Soon Il Lee,Dankook University,의과대학,Pathology and Forensic Medicine,A5066094957,mailTo:avnrt@dankook.ac.kr,0000-0001-6318-4028,verified,,19,0,0,0,0,19
-P0604,이정재,Jung Jae Lee,Dankook University,의과대학,Psychiatry and Mental health,A5101748030;A5130271116;A5137535083,mailTo:mdjjlee@dankook.ac.kr,0000-0002-0828-3557,verified,,7,0,0,0,0,7
+P0604,이정재,Jung Jae Lee,Dankook University,의과대학,Psychiatry and Mental health,A5101748030;A5130271116;A5137535083,mailTo:mdjjlee@dankook.ac.kr,0000-0002-0828-3557,verified,,8,0,0,0,0,8
 P0605,이지영,Ji-Young Rhee,Dankook University,의과대학,Infectious Diseases,A5052196936,mailTo:pluripotent@naver.com,0000-0003-4664-7048,verified,,7,0,0,0,1,8
 P0606,장명철,Myung-Chul Chang,Dankook University,의과대학,Cancer Research,A5086982168,mailTo:changmc@dankook.ac.kr,0000-0001-7712-7497,verified,,7,0,0,0,0,7
 P0609,조성호,Sungho Jo,Dankook University,의과대학,Surgery,A5103004319;A5137567522,mailTo:agapejsh@dankook.ac.kr,0000-0002-5004-0903,verified,,6,0,1,0,0,7
@@ -1507,7 +1507,7 @@ P1576,,Young Jin Kim,Korea National Institute of Health,,Genetics,A5100387373,ht
 P1577,이경호,Kyoungho Lee,Korea National Institute of Health,,Physiology,A5100763494,https://openalex.org/A5100763494,0000-0003-2353-2547,openalex_institution,,4,0,0,0,0,4
 P1578,,Hee‐Chang Jang,Korea National Institute of Health,,Infectious Diseases,A5053292388,https://openalex.org/A5053292388,0000-0002-3407-8493,openalex_institution,,15,0,0,0,0,15
 P1579,,Seung Hyun Kim,Korea National Institute of Health,,Molecular Biology,A5100454607,https://openalex.org/A5100454607,0000-0001-5527-6846,openalex_institution,,3,0,0,0,0,3
-P1580,,Bong-Jo Kim,Korea National Institute of Health,,Genetics,A5101967719;A5107934909;A5101967717,https://openalex.org/A5101967719,0000-0003-3562-2654,openalex_institution,,17,1,0,0,0,27
+P1580,,Bong-Jo Kim,Korea National Institute of Health,,Genetics,A5101967719;A5107934909;A5101967717,https://openalex.org/A5101967719,0000-0003-3562-2654,openalex_institution,,19,1,0,0,0,29
 P1581,김경창,Kyung-Chang Kim,Korea National Institute of Health,,Infectious Diseases,A5073093926,https://openalex.org/A5073093926,0000-0002-1075-0804,openalex_institution,,9,0,0,0,0,9
 P1582,이기은,Gi‐eun Rhie,Korea National Institute of Health,,Molecular Biology,A5050109994,https://openalex.org/A5050109994,0000-0002-4212-5501,openalex_institution,,7,0,0,0,0,7
 P1583,,Joo-Yeon Lee,Korea National Institute of Health,,Infectious Diseases,A5100639190,https://openalex.org/A5100639190,0000-0002-0993-9626,openalex_institution,,11,0,0,0,0,11
@@ -2400,7 +2400,7 @@ P2476,김준환,Jun‐Hwan Kim,Jeju National University,,Aquatic Science,A507917
 P2477,김미연,Mi‐Yeon Kim,Jeju National University,,Food Science,A5064624169,https://openalex.org/A5064624169,0000-0002-0020-3292,openalex_institution,,12,0,0,0,0,12
 P2478,김미선,Mi-Sun Kim,Jeju National University,,Food Science,A5101660496,https://openalex.org/A5101660496,0000-0003-3771-6101,openalex_institution,,10,0,0,0,0,10
 P2479,이경준,Kyeong‐Jun Lee,Jeju National University,,Aquatic Science,A5009235122,https://openalex.org/A5009235122,0000-0003-0268-578X,openalex_institution,,9,0,0,0,0,9
-P2480,,Joon Hyuk Park,Jeju National University,,Psychiatry and Mental health,A5072999958,https://openalex.org/A5072999958,0000-0002-0396-5284,openalex_institution,,14,0,0,0,0,14
+P2480,,Joon Hyuk Park,Jeju National University,,Psychiatry and Mental health,A5072999958,https://openalex.org/A5072999958,0000-0002-0396-5284,openalex_institution,,15,0,0,0,0,15
 P2481,,Yong Suk Chung,Jeju National University,,Molecular Biology,A5007644928,https://openalex.org/A5007644928,0000-0003-3121-7600,openalex_institution,,3,0,0,0,0,3
 P2482,,Chang‐Gu Hyun,Jeju National University,,Cell Biology,A5047819039,https://openalex.org/A5047819039,0000-0002-3000-7989,openalex_institution,,9,0,0,0,0,9
 P2483,,Nam Ho Lee,Jeju National University,,Aquatic Science,A5110118936,https://openalex.org/A5110118936,0000-0001-8319-0185,openalex_institution,,18,0,0,0,0,18
@@ -2611,7 +2611,7 @@ P2697,,Jong Seob Choi,Kongju National University,,Biomedical Engineering,A502521
 P2698,,Gi‐Hyung Ryu,Kongju National University,,Nutrition and Dietetics,A5047285870,https://openalex.org/A5047285870,0000-0001-6704-4209,openalex_institution,,1,0,0,0,0,1
 P2699,,Dae Yeon Kim,Kongju National University,,Plant Science,A5100725540,https://openalex.org/A5100725540,0000-0002-2264-7337,openalex_institution,,4,0,0,0,0,4
 P2700,,Sang‐Ho Chu,Kongju National University,,Genetics,A5028921401,https://openalex.org/A5028921401,0000-0001-5160-4865,openalex_institution,,3,0,0,0,0,3
-P2701,,Inmyung Song,Kongju National University,,General Health Professions,A5003418015,https://openalex.org/A5003418015,0000-0001-7772-6617,openalex_institution,,2,0,0,0,1,3
+P2701,송인명,Inmyung Song,Kongju National University,,General Health Professions,A5003418015,https://openalex.org/A5003418015,0000-0001-7772-6617,openalex_institution,,2,0,0,0,1,3
 P2702,최해연,Hae-Yeon Choi,Kongju National University,,Food Science,A5033939831,https://openalex.org/A5033939831,0000-0003-4569-7924,openalex_institution,,4,0,0,0,0,4
 P2703,,Jihyun Oh,Kongju National University,,General Health Professions,A5033855588,https://openalex.org/A5033855588,0000-0001-6924-436X,openalex_institution,,1,0,0,0,0,1
 P2704,,Hyuck Jin Lee,Kongju National University,,Physiology,A5027470004,https://openalex.org/A5027470004,0000-0001-8769-2967,openalex_institution,,4,0,0,0,0,4

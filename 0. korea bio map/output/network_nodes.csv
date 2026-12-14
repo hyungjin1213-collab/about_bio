@@ -2382,7 +2382,7 @@ P2458,,Chi‐Young Jeong,Gyeongsang National University,,Pulmonary and Respirato
 P2459,,In Young Chung,Gyeongsang National University,,Ophthalmology,A5009993780,https://openalex.org/A5009993780,0000-0002-4524-6771,openalex_institution,,3,0,0,0,0,3
 P2460,,Jae‐Yean Kim,Gyeongsang National University,,Plant Science,A5016092022,https://openalex.org/A5016092022,0000-0002-1180-6232,openalex_institution,,4,0,0,0,0,4
 P2461,,Yu‐Sin Jang,Gyeongsang National University,,Molecular Biology,A5008435545,https://openalex.org/A5008435545,0000-0003-2044-0479,openalex_institution,,6,0,0,0,0,6
-P2462,,Han‐Sul Yang,Gyeongsang National University,,Animal Science and Zoology,A5006905855,https://openalex.org/A5006905855,0000-0001-6658-6364,openalex_institution,,5,0,1,0,0,6
+P2462,양한술,Han‐Sul Yang,Gyeongsang National University,,Animal Science and Zoology,A5006905855,https://openalex.org/A5006905855,0000-0001-6658-6364,openalex_institution,,5,0,1,0,0,6
 P2463,,Ye Jin Yang,Gyeongsang National University,,Molecular Biology,A5039496448,https://openalex.org/A5039496448,0000-0002-4495-0636,openalex_institution,,6,0,0,0,0,6
 P2464,,Woo Hyun Kim,Gyeongsang National University,,Animal Science and Zoology,A5020302316,https://openalex.org/A5020302316,0000-0002-6874-6787,openalex_institution,,10,0,0,0,0,10
 P2465,,Jae–Kyung Yang,Gyeongsang National University,,Biomedical Engineering,A5066228475,https://openalex.org/A5066228475,0000-0002-9482-1584,openalex_institution,,4,0,0,0,0,4
@@ -2743,7 +2743,7 @@ P2831,이재성,,Seoul National University,바이오엔지니어링 협동과정
 P2832,이정렬,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2833,이정찬,,Seoul National University,바이오엔지니어링 협동과정,Emergency Medicine,A5001904051,,,manual,,7,0,0,0,0,7
 P2834,이창한,,Seoul National University,바이오엔지니어링 협동과정,Immunology,A5101588373,,,manual,,4,0,0,0,0,4
-P2835,이태우,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
+P2835,이태우,,Seoul National University,바이오엔지니어링 협동과정,Orthopedics and Sports Medicine,A5101599622,,,manual,,1,0,0,0,0,1
 P2836,임재영,,Seoul National University,바이오엔지니어링 협동과정,Physiology (medical),A5010059664,,,manual,,13,0,0,0,0,13
 P2837,정기영,,Seoul National University,바이오엔지니어링 협동과정,Experimental and Cognitive Psychology,A5010569234,,,manual,,6,0,0,0,0,6
 P2838,정현훈,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
@@ -2778,7 +2778,7 @@ P2867,김법민,,Korea University,바이오의공학부,"Radiology, Nuclear Medi
 P2868,성준경,,Korea University,바이오의공학부,Physical and Theoretical Chemistry,A5113634764,,,manual,,0,0,0,0,0,0
 P2869,염정열,,Korea University,바이오의공학부,Radiation,A5087524905,,,manual,,2,0,0,0,0,2
 P2870,유용상,,Korea University,바이오의공학부,Organic Chemistry,A5073927388,,,manual,,0,0,0,0,0,0
-P2871,윤대성,,Korea University,바이오의공학부,Molecular Biology,A5074254878,,,manual,,11,0,0,0,0,11
+P2871,윤대성,,Korea University,바이오의공학부,Molecular Biology,A5074254878,,,manual,,12,0,0,0,0,12
 P2872,윤명근,,Korea University,바이오의공학부,,,,,manual,,0,0,0,0,0,0
 P2873,이규백,,Korea University,바이오의공학부,Cardiology and Cardiovascular Medicine,A5026790684,,,manual,,0,0,0,0,0,0
 P2874,이기성,Kisung Lee,Korea University,바이오의공학부,Radiation,A5070167945,,0000-0001-7517-3967,manual,,2,0,0,0,0,2

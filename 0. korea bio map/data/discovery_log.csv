@@ -42,31 +42,31 @@ POSTECH,crawl,2,2026-10-16,100 pages fetched; 67 faculty-like pages checked; err
 Duksung Women's University,crawl,2,2026-10-19,100 pages fetched; 2 faculty-like pages checked; 1 blocked by robots.txt; errors: ConnectTimeout x2
 Sejong University,crawl,2,2026-11-07,100 pages fetched; 7 faculty-like pages checked
 Daegu Catholic University,crawl,1,2026-12-08,"100 pages fetched; 9 faculty-like pages checked; errors: ConnectTimeout x2, ConnectionError x1"
-Inha University,crawl,0,2026-12-15,100 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt
-Incheon National University,crawl,0,2026-12-15,"100 pages fetched; 2 faculty-like pages checked; 1 blocked by robots.txt; errors: ConnectTimeout x22, ReadTimeout x1"
-Sookmyung Women's University,crawl,0,2026-12-15,"100 pages fetched; 14 faculty-like pages checked; errors: ConnectTimeout x2, ReadTimeout x1"
-Gachon University,crawl,0,2026-12-15,1 pages fetched; 0 faculty-like pages checked; errors: SSLError x1
-Hallym University,crawl,0,2026-12-15,3 pages fetched; 0 faculty-like pages checked
-Catholic Kwandong University,crawl,0,2026-12-15,2 pages fetched; 0 faculty-like pages checked
-Pusan National University,crawl,0,2026-12-15,8 pages fetched; 0 faculty-like pages checked
-Kosin University,crawl,0,2026-12-15,0 pages fetched; 0 faculty-like pages checked; 2 blocked by robots.txt
-Chosun University,crawl,0,2026-12-15,100 pages fetched; 0 faculty-like pages checked; 7 blocked by robots.txt; errors: ConnectTimeout x1
-Wonkwang University,crawl,0,2026-12-15,100 pages fetched; 1 faculty-like pages checked; 5 blocked by robots.txt
-Woosuk University,crawl,0,2026-12-15,"35 pages fetched; 4 faculty-like pages checked; errors: SSLError x5, HTTPError x1"
-Gyeongsang National University,crawl,0,2026-12-15,5 pages fetched; 0 faculty-like pages checked
-GIST,crawl,0,2026-12-15,0 pages fetched; 0 faculty-like pages checked; 2 blocked by robots.txt
-DGIST,crawl,0,2026-12-15,0 pages fetched; 0 faculty-like pages checked; errors: HTTPError x1
-Korea Institute of Science and Technology,crawl,0,2026-12-15,100 pages fetched; 2 faculty-like pages checked
-Korea Research Institute of Bioscience and Biotechnology,crawl,0,2026-12-15,100 pages fetched; 31 faculty-like pages checked; 4 blocked by robots.txt; errors: HTTPError x5
-Korea Research Institute of Chemical Technology,crawl,0,2026-12-15,0 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt
-Institute for Basic Science,crawl,0,2026-12-15,100 pages fetched; 10 faculty-like pages checked; errors: HTTPError x10
-Korea Brain Research Institute,crawl,0,2026-12-15,8 pages fetched; 0 faculty-like pages checked; errors: ConnectTimeout x15
-Korea Institute of Oriental Medicine,crawl,0,2026-12-15,30 pages fetched; 0 faculty-like pages checked
-Korea Institute of Toxicology,crawl,0,2026-12-15,0 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt
-Korea Basic Science Institute,crawl,0,2026-12-15,1 pages fetched; 0 faculty-like pages checked
-Korea Food Research Institute,crawl,0,2026-12-15,68 pages fetched; 4 faculty-like pages checked; errors: ConnectTimeout x4
-Korea National Institute of Health,crawl,0,2026-12-15,"70 pages fetched; 28 faculty-like pages checked; errors: ConnectionError x23, HTTPError x1"
-Institut Pasteur Korea,crawl,0,2026-12-15,7 pages fetched; 0 faculty-like pages checked
-Korea Institute of Radiological and Medical Sciences,crawl,0,2026-12-15,70 pages fetched; 6 faculty-like pages checked
-Korea Research Institute of Standards and Science,crawl,0,2026-12-15,33 pages fetched; 5 faculty-like pages checked; errors: ConnectTimeout x6
-Kongju National University,crawl,0,2026-12-15,0 pages fetched; 0 faculty-like pages checked; errors: HTTPError x1
+Inha University,crawl,0,2026-12-16,100 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt
+Incheon National University,crawl,0,2026-12-16,100 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt; errors: ConnectTimeout x50
+Sookmyung Women's University,crawl,0,2026-12-16,"100 pages fetched; 17 faculty-like pages checked; errors: ReadTimeout x4, ConnectTimeout x2"
+Gachon University,crawl,0,2026-12-16,1 pages fetched; 0 faculty-like pages checked; errors: SSLError x1
+Hallym University,crawl,0,2026-12-16,3 pages fetched; 0 faculty-like pages checked
+Catholic Kwandong University,crawl,0,2026-12-16,2 pages fetched; 0 faculty-like pages checked
+Pusan National University,crawl,0,2026-12-16,8 pages fetched; 0 faculty-like pages checked
+Kosin University,crawl,0,2026-12-16,0 pages fetched; 0 faculty-like pages checked; 2 blocked by robots.txt
+Chosun University,crawl,0,2026-12-16,100 pages fetched; 0 faculty-like pages checked; 7 blocked by robots.txt; errors: ConnectTimeout x1
+Wonkwang University,crawl,0,2026-12-16,100 pages fetched; 6 faculty-like pages checked; 5 blocked by robots.txt
+Woosuk University,crawl,0,2026-12-16,"35 pages fetched; 4 faculty-like pages checked; errors: SSLError x6, HTTPError x1"
+Gyeongsang National University,crawl,0,2026-12-16,5 pages fetched; 0 faculty-like pages checked
+GIST,crawl,0,2026-12-16,0 pages fetched; 0 faculty-like pages checked; 2 blocked by robots.txt
+DGIST,crawl,0,2026-12-16,0 pages fetched; 0 faculty-like pages checked; errors: HTTPError x1
+Korea Institute of Science and Technology,crawl,0,2026-12-16,100 pages fetched; 2 faculty-like pages checked
+Korea Research Institute of Bioscience and Biotechnology,crawl,0,2026-12-16,100 pages fetched; 31 faculty-like pages checked; 4 blocked by robots.txt; errors: HTTPError x5
+Korea Research Institute of Chemical Technology,crawl,0,2026-12-16,0 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt
+Institute for Basic Science,crawl,0,2026-12-16,100 pages fetched; 10 faculty-like pages checked; errors: HTTPError x10
+Korea Brain Research Institute,crawl,0,2026-12-16,5 pages fetched; 0 faculty-like pages checked; errors: ConnectTimeout x7
+Korea Institute of Oriental Medicine,crawl,0,2026-12-16,30 pages fetched; 0 faculty-like pages checked
+Korea Institute of Toxicology,crawl,0,2026-12-16,0 pages fetched; 0 faculty-like pages checked; 1 blocked by robots.txt
+Korea Basic Science Institute,crawl,0,2026-12-16,1 pages fetched; 0 faculty-like pages checked
+Korea Food Research Institute,crawl,0,2026-12-16,61 pages fetched; 3 faculty-like pages checked; errors: ConnectTimeout x10
+Korea National Institute of Health,crawl,0,2026-12-16,"77 pages fetched; 32 faculty-like pages checked; errors: ConnectionError x24, HTTPError x1"
+Institut Pasteur Korea,crawl,0,2026-12-16,7 pages fetched; 0 faculty-like pages checked
+Korea Institute of Radiological and Medical Sciences,crawl,0,2026-12-16,70 pages fetched; 6 faculty-like pages checked
+Korea Research Institute of Standards and Science,crawl,0,2026-12-16,36 pages fetched; 5 faculty-like pages checked; errors: ConnectTimeout x5
+Kongju National University,crawl,0,2026-12-16,0 pages fetched; 0 faculty-like pages checked; errors: HTTPError x1

@@ -83,7 +83,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bmie.snu.ac.kr/lab-members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -195,7 +195,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://seolab.snu.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -303,7 +303,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cgt.snu.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -390,7 +390,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -608,7 +608,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -979,7 +979,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://sites.google.com/view/immunoinformatics-lab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -1624,7 +1624,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/abdlab/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -2251,39 +2251,44 @@ window.KOREA_BIO_MAP = {
       ],
       "department": "College of Pharmacy",
       "lab": {
-        "alumni": 7.0,
-        "phd_graduates": 2.0,
-        "ms_graduates": 0.0,
+        "alumni": 109.0,
+        "phd_graduates": 21.0,
+        "ms_graduates": 82.0,
         "postdoc_alumni": 3.0,
         "phd_years_est": 0.0,
         "integrated_years_est": 0.0,
         "ms_years_est": 0.0,
         "stay_years": 3.5,
         "stay_years_est": 1.0,
-        "students_with_papers": 1.0,
-        "papers_per_student": 0.0,
-        "first_author_per_student": 0.0,
+        "students_with_papers": 102.0,
+        "papers_per_student": 1.6,
+        "first_author_per_student": 0.5,
+        "fwci_median": 0.5,
+        "top10_share": 0.1,
         "careers": {
-          "faculty": 1,
+          "faculty": 2,
           "postdoc": 0,
           "industry": 0,
           "hospital": 0,
           "institute": 0,
           "study": 0,
-          "other": 6
+          "other": 27
         },
+        "top_journals": "Cancer Research; Breast Cancer Research; Frontiers in Oncology",
         "recent": {
-          "alumni": 1.0,
-          "phd_graduates": 1.0,
-          "ms_graduates": 0.0,
+          "alumni": 67.0,
+          "phd_graduates": 8.0,
+          "ms_graduates": 59.0,
           "postdoc_alumni": 0.0,
           "phd_years_est": 0.0,
           "integrated_years_est": 0.0,
           "ms_years_est": 0.0,
           "stay_years_est": 0.0,
-          "students_with_papers": 1.0,
-          "papers_per_student": 0.0,
-          "first_author_per_student": 0.0,
+          "students_with_papers": 67.0,
+          "papers_per_student": 1.6,
+          "first_author_per_student": 0.5,
+          "fwci_median": 0.4,
+          "top10_share": 0.06,
           "careers": {
             "faculty": 0,
             "postdoc": 0,
@@ -2292,11 +2297,12 @@ window.KOREA_BIO_MAP = {
             "institute": 0,
             "study": 0,
             "other": 1
-          }
+          },
+          "top_journals": "Cancer Research; Breast Cancer Research; Journal for ImmunoTherapy of Cancer"
         },
         "alumni_url": "https://molpathlab.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-0896-718X",
       "retired": false,
@@ -2804,7 +2810,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bedds.snu.ac.kr/alumni.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-8093-043X",
       "retired": false,
@@ -2877,7 +2883,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bama.snu.ac.kr/members/current",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0009-0000-2403-6241",
       "retired": false,
@@ -3144,7 +3150,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://chahj72.wixsite.com/snucsl/blank-2",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-9277-2662",
       "retired": false,
@@ -3306,7 +3312,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://obinkwonlab.wixsite.com/website/personnel",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3702-7202",
       "retired": false,
@@ -3469,7 +3475,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-1981-9628",
       "retired": false,
@@ -3598,7 +3604,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.banglab.org/team-3",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-4009-0824",
       "retired": false,
@@ -3712,7 +3718,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/baelab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3615-8566",
       "retired": false,
@@ -3948,7 +3954,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.yeomlab.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5332-2658",
       "retired": false,
@@ -4132,7 +4138,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://nfi0829snu.wixsite.com/nfisnu/blank-4",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3446-7288",
       "retired": false,
@@ -4295,7 +4301,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.junglab.snu.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-2199-5292",
       "retired": false,
@@ -4576,7 +4582,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://apel.snu.ac.kr/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7217-979X",
       "retired": false,
@@ -4835,7 +4841,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://chembio.yonsei.ac.kr/members/former-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0009-0006-9699-5832",
       "retired": false,
@@ -4902,7 +4908,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 0.0,
         "alumni_url": "https://cancernetworklab.imweb.me/Team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-8570-5098",
       "retired": false,
@@ -5160,7 +5166,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://clarity.yonsei.ac.kr/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-8408-5907",
       "retired": false,
@@ -5477,7 +5483,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.yonsei-hanlab.com/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3372-7575",
       "retired": false,
@@ -5865,7 +5871,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/envitox-ku/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0009-0003-5060-7126",
       "retired": false,
@@ -5996,7 +6002,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://klab.snu.ac.kr/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0009-0008-7314-3105",
       "retired": false,
@@ -6136,7 +6142,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://drl.snu.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -6325,7 +6331,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ux.snu.ac.kr/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -6962,7 +6968,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://kanglab.weebly.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3707-4989",
       "retired": false,
@@ -7068,7 +7074,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/neurogenetics-skku/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5275-5662",
       "retired": false,
@@ -7614,7 +7620,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://onbae.hanyang.ac.kr/front/laboratory/Alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-0583-2116",
       "retired": false,
@@ -7816,7 +7822,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://pmm.hanyang.ac.kr/front/laboratory/Alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3908-8698",
       "retired": false,
@@ -7991,7 +7997,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hyim.hanyang.ac.kr/front/laboratory/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7945-3472",
       "retired": false,
@@ -8741,7 +8747,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.sysbioinfo.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-4221-3421",
       "retired": false,
@@ -8843,7 +8849,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hanlab.squarespace.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-9261-4031",
       "retired": false,
@@ -9879,7 +9885,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.khunp.com/team-3-1",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-4657-5104",
       "retired": false,
@@ -11175,7 +11181,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/dongkyulee-cau/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-4787-4448",
       "retired": false,
@@ -11572,7 +11578,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/jbcho/people/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-8295-8084",
       "retired": false,
@@ -11939,7 +11945,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/cau-rnp/lab-members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-4480-4524",
       "retired": false,
@@ -12803,7 +12809,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/pmblcau/home/lab-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3348-4948",
       "retired": false,
@@ -12963,7 +12969,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/cau-smb/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-2803-753X",
       "retired": false,
@@ -15171,7 +15177,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/dgu-janglab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-2470-8137",
       "retired": false,
@@ -15332,7 +15338,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://lab.minholee.net/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-0168-9546",
       "retired": false,
@@ -27095,7 +27101,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.dkucblab.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3420-8446",
       "retired": false,
@@ -31461,7 +31467,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/kooslaborotory/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-6804-741X",
       "retired": false,
@@ -31564,7 +31570,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/fsdlab/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-8564-6999",
       "retired": false,
@@ -32030,7 +32036,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/drewkimlab/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7656-9920",
       "retired": false,
@@ -32865,7 +32871,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/knu-lme/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3367-9887",
       "retired": false,
@@ -33108,7 +33114,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/knu-leb/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-4342-1863",
       "retired": false,
@@ -33321,7 +33327,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/site/kimlabknu/website-builder/events",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-5855-643X",
       "retired": false,
@@ -33536,7 +33542,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://skjung05.wixsite.com/knu-lab/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-0956-7367",
       "retired": false,
@@ -34051,7 +34057,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://klit.snu.ac.kr/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -34330,7 +34336,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "한국분석과학회 학술대회; Analytical Chemistry; Nano Today",
         "alumni_url": "https://jmsong.snu.ac.kr/pagegenerater.asp?catalogid=jmsong&language=ko&pagecode=sub02_02_02",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9896-5892",
       "retired": false,
@@ -35148,7 +35154,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://immprove.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -35203,63 +35209,7 @@ window.KOREA_BIO_MAP = {
         "유세포분석"
       ],
       "department": "College of Pharmacy",
-      "lab": {
-        "alumni": 28.0,
-        "phd_graduates": 3.0,
-        "ms_graduates": 16.0,
-        "postdoc_alumni": 2.0,
-        "integrated_years": 4.0,
-        "ms_years": 1.5,
-        "phd_years_est": 0.0,
-        "integrated_years_est": 1.0,
-        "ms_years_est": 1.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 19.0,
-        "papers_per_student": 2.1,
-        "first_author_per_student": 0.4,
-        "fwci_median": 1.1,
-        "top10_share": 0.33,
-        "careers": {
-          "faculty": 0,
-          "postdoc": 0,
-          "industry": 19,
-          "hospital": 0,
-          "institute": 2,
-          "study": 0,
-          "other": 2
-        },
-        "top_journals": "Life Sciences; Antioxidants; Scientific Reports",
-        "recent": {
-          "alumni": 10.0,
-          "phd_graduates": 1.0,
-          "ms_graduates": 8.0,
-          "postdoc_alumni": 1.0,
-          "integrated_years": 8.0,
-          "ms_years": 1.0,
-          "phd_years_est": 0.0,
-          "integrated_years_est": 1.0,
-          "ms_years_est": 1.0,
-          "stay_years_est": 0.0,
-          "students_with_papers": 9.0,
-          "papers_per_student": 3.1,
-          "first_author_per_student": 0.6,
-          "fwci_median": 1.1,
-          "top10_share": 0.41,
-          "careers": {
-            "faculty": 0,
-            "postdoc": 0,
-            "industry": 5,
-            "hospital": 0,
-            "institute": 2,
-            "study": 0,
-            "other": 0
-          },
-          "top_journals": "Life Sciences; Antioxidants; Scientific Reports"
-        },
-        "alumni_url": "https://molcelltoxicology.creatorlink.net/%EB%8F%99%EB%A3%8C%EB%93%A4",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "0000-0003-4472-5436",
       "retired": false,
       "url": "http://molcelltoxicology.creatorlink.net/",
@@ -35420,7 +35370,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.schong17.com/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -35722,7 +35672,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://smel.snu.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -35900,7 +35850,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://fluid.snu.ac.kr/people/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-6821-461X",
       "retired": false,
@@ -36212,7 +36162,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -36317,7 +36267,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-4455-3670",
       "retired": false,
@@ -36756,7 +36706,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://inchung.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-6274-3369",
       "retired": false,
@@ -36886,7 +36836,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biomolecule.snu.ac.kr/pagegenerater.asp?catalogid=hahnlab&language=ko&pagecode=sub02_03",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -36997,7 +36947,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-5959-6257",
       "retired": false,
@@ -37130,7 +37080,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Advanced Healthcare Materials; Biomaterials; ACS Applied Materials & Interfaces",
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3735-7727",
       "retired": false,
@@ -37233,7 +37183,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/kanglab/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-4350-5706",
       "retired": false,
@@ -37442,7 +37392,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3213-4965",
       "retired": false,
@@ -37662,7 +37612,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.mrmlab.org/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-6480-1929",
       "retired": false,
@@ -37734,7 +37684,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/joykim/en/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -37826,7 +37776,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cocila.net/people-2/alumni-2/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -37976,7 +37926,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/ysnoh/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -38485,7 +38435,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/jhseol/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -38748,7 +38698,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://shim.snu.ac.kr/team/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -38909,7 +38859,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -38970,7 +38920,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://biosci.snu.ac.kr/about/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -39224,7 +39174,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/jiyounglee/en/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -39343,7 +39293,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.nimlabsnu.com/team-1",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -39558,7 +39508,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://qbio.io/team/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9812-8015",
       "retired": false,
@@ -39824,7 +39774,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jooandlee-eco.weebly.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -40202,7 +40152,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/hyunlab/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9421-7061",
       "retired": false,
@@ -40333,7 +40283,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/ymib/lab-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -40638,7 +40588,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://phytolab.korea.ac.kr/phytolab/7054/subview.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-6191-4485",
       "retired": false,
@@ -40998,7 +40948,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.bongresearchgroup.kr/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-5026-0757",
       "retired": false,
@@ -41362,7 +41312,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://cfel.korea.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-8395-2573",
       "retired": false,
@@ -41584,7 +41534,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Cancer Research; Advanced Functional Materials; Nanoscale",
         "alumni_url": "https://bmel.korea.ac.kr/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7712-3373",
       "retired": false,
@@ -41922,7 +41872,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://catalyst.korea.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -42184,7 +42134,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://yanglaboratory.com/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-0299-3128",
       "retired": false,
@@ -42279,7 +42229,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://abruna.chem.cornell.edu/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-4833-3181",
       "retired": false,
@@ -43224,7 +43174,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/site/changwooklab/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -43288,7 +43238,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hleelab.korea.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-2267-9854",
       "retired": false,
@@ -43451,7 +43401,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/kt-lab-lung-development/our-team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -43546,7 +43496,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jolab.korea.ac.kr/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -43702,7 +43652,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -43801,7 +43751,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/tsclab/group-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -43873,7 +43823,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://faculty.korea.ac.kr/kufaculty/ibp/index.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-9372-1875",
       "retired": false,
@@ -44010,7 +43960,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cshwanglab.wixsite.com/homepage/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -44629,7 +44579,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jsshinlab.yonsei.ac.kr/lab-members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -44857,7 +44807,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://netbiolab.org/w/People",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3146-6180",
       "retired": false,
@@ -45031,7 +44981,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-8058-332X",
       "retired": false,
@@ -45163,7 +45113,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/yonsei.ac.kr/honglab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -45799,7 +45749,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://ncst.yonsei.ac.kr/members04.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -45884,7 +45834,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-1526-3343",
       "retired": false,
@@ -46010,7 +45960,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -46137,7 +46087,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-4963-7147",
       "retired": false,
@@ -46248,7 +46198,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/roelab-yonsei/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9994-3062",
       "retired": false,
@@ -46746,7 +46696,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://choilab.yonsei.ac.kr/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -46912,7 +46862,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://imil.yshonglab.com/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -47059,7 +47009,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "",
       "retired": false,
       "url": "https://medicine.yonsei.ac.kr/medicine/profile-view.do?empNo=eXVoczIwMjBAKUApMuAmikECEtFiVa%2FMDBFKNP0FbL8yG%2BOohljuMpaX2sU%3D",
-      "lab_url": "",
+      "lab_url": "http://sites.google.com/site/hyongbumkimlab/",
       "openalex_id": "",
       "identity": "verified",
       "score": 0,
@@ -47586,7 +47536,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/mfmt/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -47823,7 +47773,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Plant and Cell Physiology; The Plant Journal; Plant Cell Reports",
         "alumni_url": "http://mcsuh.sogang.ac.kr/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -48340,7 +48290,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/twkanggroup/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -48448,7 +48398,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ddssogang.wixsite.com/biomaterials/blank-2",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -48523,7 +48473,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.hjunkim-lab.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -48923,7 +48873,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.electrochemengrnd.com/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -51069,7 +51019,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/nsong-lab/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9182-1060",
       "retired": false,
@@ -51325,7 +51275,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.jhhanlab.com/team/lab-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3638-0581",
       "retired": false,
@@ -51434,11 +51384,53 @@ window.KOREA_BIO_MAP = {
         "X선 결정학·구조분석"
       ],
       "department": "KAIST 생명과학과",
-      "lab": {},
+      "lab": {
+        "alumni": 15.0,
+        "phd_graduates": 14.0,
+        "ms_graduates": 1.0,
+        "postdoc_alumni": 0.0,
+        "phd_years": 7.0,
+        "phd_years_est": 1.0,
+        "integrated_years_est": 0.0,
+        "ms_years_est": 0.0,
+        "stay_years_est": 0.0,
+        "students_with_papers": 15.0,
+        "papers_per_student": 0.1,
+        "first_author_per_student": 0.1,
+        "fwci_median": 5.0,
+        "top10_share": 0.5,
+        "careers": {
+          "faculty": 0,
+          "postdoc": 1,
+          "industry": 0,
+          "hospital": 0,
+          "institute": 0,
+          "study": 0,
+          "other": 1
+        },
+        "top_journals": "Experimental & Molecular Medicine",
+        "recent": {
+          "alumni": 8.0,
+          "phd_graduates": 8.0,
+          "ms_graduates": 0.0,
+          "postdoc_alumni": 0.0,
+          "phd_years": 7.0,
+          "phd_years_est": 1.0,
+          "integrated_years_est": 0.0,
+          "ms_years_est": 0.0,
+          "stay_years_est": 0.0,
+          "students_with_papers": 8.0,
+          "papers_per_student": 0.0,
+          "first_author_per_student": 0.0
+        },
+        "alumni_url": "https://sites.google.com/kaist.edu/eukaryotic-transcription-lab/home/members/alumni",
+        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
+        "as_of": "2026-12-17"
+      },
       "orcid": "0000-0003-4035-0438",
       "retired": false,
       "url": "https://bio.kaist.ac.kr/index.do?menuSeq=3344",
-      "lab_url": "",
+      "lab_url": "https://sites.google.com/kaist.edu/eukaryotic-transcription-lab",
       "openalex_id": "A5100347901",
       "identity": "probable",
       "score": 8,
@@ -51730,11 +51722,67 @@ window.KOREA_BIO_MAP = {
         "RNA 치료제·siRNA"
       ],
       "department": "KAIST 생명과학과",
-      "lab": {},
+      "lab": {
+        "alumni": 10.0,
+        "phd_graduates": 6.0,
+        "ms_graduates": 4.0,
+        "postdoc_alumni": 0.0,
+        "integrated_years": 8.0,
+        "ms_years": 1.5,
+        "phd_years_est": 0.0,
+        "integrated_years_est": 1.0,
+        "ms_years_est": 1.0,
+        "stay_years_est": 0.0,
+        "students_with_papers": 10.0,
+        "papers_per_student": 5.3,
+        "first_author_per_student": 2.2,
+        "fwci_median": 0.7,
+        "top10_share": 0.32,
+        "careers": {
+          "faculty": 0,
+          "postdoc": 0,
+          "industry": 0,
+          "hospital": 0,
+          "institute": 0,
+          "study": 0,
+          "other": 1
+        },
+        "top_journals": "Molecules and Cells; Leukemia; Nucleic Acids Research",
+        "recent": {
+          "alumni": 8.0,
+          "phd_graduates": 6.0,
+          "ms_graduates": 2.0,
+          "postdoc_alumni": 0.0,
+          "integrated_years": 8.0,
+          "ms_years": 1.5,
+          "phd_years_est": 0.0,
+          "integrated_years_est": 1.0,
+          "ms_years_est": 1.0,
+          "stay_years_est": 0.0,
+          "students_with_papers": 8.0,
+          "papers_per_student": 6.1,
+          "first_author_per_student": 2.8,
+          "fwci_median": 0.7,
+          "top10_share": 0.29,
+          "careers": {
+            "faculty": 0,
+            "postdoc": 0,
+            "industry": 0,
+            "hospital": 0,
+            "institute": 0,
+            "study": 0,
+            "other": 1
+          },
+          "top_journals": "Molecules and Cells; Leukemia; Nucleic Acids Research"
+        },
+        "alumni_url": "https://sites.google.com/view/thelimlab/members",
+        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
+        "as_of": "2026-12-17"
+      },
       "orcid": "0000-0001-8473-9272",
       "retired": false,
       "url": "https://bio.kaist.ac.kr/index.do?menuSeq=3344",
-      "lab_url": "",
+      "lab_url": "https://sites.google.com/view/thelimlab",
       "openalex_id": "A5038871139",
       "identity": "probable",
       "score": 3,
@@ -51947,7 +51995,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0002-2139-5596",
       "retired": false,
       "url": "https://bio.kaist.ac.kr/index.do?menuSeq=3344",
-      "lab_url": "",
+      "lab_url": "https://sites.google.com/site/neuralcircuitandbehaviorlab/",
       "openalex_id": "A5055397906",
       "identity": "probable",
       "score": 4,
@@ -52056,7 +52104,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0002-7246-9233",
       "retired": false,
       "url": "https://bio.kaist.ac.kr/index.do?menuSeq=3344",
-      "lab_url": "",
+      "lab_url": "https://ingiehonglab.org/",
       "openalex_id": "A5038912226",
       "identity": "probable",
       "score": 4,
@@ -52124,7 +52172,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bme.unist.ac.kr/interview/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -52236,7 +52284,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://single.unist.ac.kr/ourmembers/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-9311-0484",
       "retired": false,
@@ -52558,7 +52606,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.fruits-unist.com/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-6423-1834",
       "retired": false,
@@ -52612,7 +52660,53 @@ window.KOREA_BIO_MAP = {
         "형광·공초점 이미징"
       ],
       "department": "BIO",
-      "lab": {},
+      "lab": {
+        "alumni": 9.0,
+        "phd_graduates": 9.0,
+        "ms_graduates": 0.0,
+        "postdoc_alumni": 0.0,
+        "phd_years_est": 0.0,
+        "integrated_years_est": 0.0,
+        "ms_years_est": 0.0,
+        "stay_years_est": 0.0,
+        "students_with_papers": 9.0,
+        "papers_per_student": 0.0,
+        "first_author_per_student": 0.0,
+        "careers": {
+          "faculty": 1,
+          "postdoc": 0,
+          "industry": 0,
+          "hospital": 0,
+          "institute": 0,
+          "study": 0,
+          "other": 8
+        },
+        "recent": {
+          "alumni": 2.0,
+          "phd_graduates": 2.0,
+          "ms_graduates": 0.0,
+          "postdoc_alumni": 0.0,
+          "phd_years_est": 0.0,
+          "integrated_years_est": 0.0,
+          "ms_years_est": 0.0,
+          "stay_years_est": 0.0,
+          "students_with_papers": 2.0,
+          "papers_per_student": 0.0,
+          "first_author_per_student": 0.0,
+          "careers": {
+            "faculty": 1,
+            "postdoc": 0,
+            "industry": 0,
+            "hospital": 0,
+            "institute": 0,
+            "study": 0,
+            "other": 1
+          }
+        },
+        "alumni_url": "https://www.unist.ac.kr/chemistry/people/graduate.do",
+        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
+        "as_of": "2026-12-17"
+      },
       "orcid": "0000-0001-6306-7438",
       "retired": false,
       "url": "https://www.unist.ac.kr/chemistry/people/faculty.do?mode=view&profSeq=369",
@@ -52665,11 +52759,63 @@ window.KOREA_BIO_MAP = {
         "형광·공초점 이미징"
       ],
       "department": "BIO",
-      "lab": {},
+      "lab": {
+        "alumni": 11.0,
+        "phd_graduates": 11.0,
+        "ms_graduates": 0.0,
+        "postdoc_alumni": 0.0,
+        "phd_years_est": 0.0,
+        "integrated_years_est": 0.0,
+        "ms_years_est": 0.0,
+        "stay_years_est": 0.0,
+        "students_with_papers": 2.0,
+        "papers_per_student": 6.0,
+        "first_author_per_student": 2.0,
+        "fwci_median": 1.4,
+        "top10_share": 0.33,
+        "careers": {
+          "faculty": 1,
+          "postdoc": 2,
+          "industry": 0,
+          "hospital": 0,
+          "institute": 0,
+          "study": 2,
+          "other": 0
+        },
+        "top_journals": "eLife; Nature Communications; Methods in Enzymology",
+        "recent": {
+          "alumni": 2.0,
+          "phd_graduates": 2.0,
+          "ms_graduates": 0.0,
+          "postdoc_alumni": 0.0,
+          "phd_years_est": 0.0,
+          "integrated_years_est": 0.0,
+          "ms_years_est": 0.0,
+          "stay_years_est": 0.0,
+          "students_with_papers": 2.0,
+          "papers_per_student": 6.0,
+          "first_author_per_student": 2.0,
+          "fwci_median": 1.4,
+          "top10_share": 0.33,
+          "careers": {
+            "faculty": 0,
+            "postdoc": 0,
+            "industry": 0,
+            "hospital": 0,
+            "institute": 0,
+            "study": 2,
+            "other": 0
+          },
+          "top_journals": "eLife; Nature Communications; Methods in Enzymology"
+        },
+        "alumni_url": "https://duyoung.wixsite.com/minlab/our-group",
+        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
+        "as_of": "2026-12-17"
+      },
       "orcid": "0000-0002-2856-8082",
       "retired": false,
       "url": "https://www.unist.ac.kr/chemistry/people/faculty.do?mode=view&profSeq=370",
-      "lab_url": "",
+      "lab_url": "https://duyoung.wixsite.com/minlab",
       "openalex_id": "A5005548374",
       "identity": "probable",
       "score": 2,
@@ -52755,7 +52901,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/gslee2017/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -53006,7 +53152,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://lifesci.uos.ac.kr/jhlab_vil/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-1913-0027",
       "retired": false,
@@ -53114,7 +53260,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0003-0147-2424",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=4",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5004603769",
       "identity": "verified",
       "score": 3,
@@ -53162,7 +53308,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0002-9378-6502",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=4",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5102872674",
       "identity": "verified",
       "score": 1,
@@ -53215,7 +53361,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0001-8820-7310",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=4",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5084257804",
       "identity": "probable",
       "score": 5,
@@ -53263,7 +53409,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0003-0750-9996",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=4",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5088414166",
       "identity": "verified",
       "score": 1,
@@ -53318,7 +53464,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0003-3978-9902",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=4",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5026282905",
       "identity": "verified",
       "score": 1,
@@ -53372,7 +53518,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0002-2057-8534",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=7",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5100615233",
       "identity": "verified",
       "score": 5,
@@ -53420,7 +53566,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0001-5426-4050",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=7",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5058154415",
       "identity": "verified",
       "score": 0,
@@ -53474,7 +53620,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0001-6407-9959",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=6",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5101855584",
       "identity": "verified",
       "score": 4,
@@ -53528,7 +53674,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0001-6364-1284",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=6",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5100644392",
       "identity": "verified",
       "score": 6,
@@ -53578,7 +53724,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0003-0932-9112",
       "retired": false,
       "url": "https://med.sch.ac.kr/bbs/board.php?bo_table=spage_1&swr_1=6",
-      "lab_url": "http://homepage.sch.ac.kr/",
+      "lab_url": "https://home.sch.ac.kr/nursing/",
       "openalex_id": "A5047904425",
       "identity": "probable",
       "score": 0,
@@ -55219,7 +55365,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://plantstresslab.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5173-0500",
       "retired": false,
@@ -55729,7 +55875,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/ajoupathophysiology/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7078-2077",
       "retired": false,
@@ -56174,7 +56320,7 @@ window.KOREA_BIO_MAP = {
       "orcid": "0000-0003-0970-4496",
       "retired": false,
       "url": "https://cals.cnu.ac.kr/cals/intro/professor/professor.do",
-      "lab_url": "",
+      "lab_url": "https://sites.google.com/view/afhslab/home",
       "openalex_id": "A5054567472",
       "identity": "verified",
       "score": 11,
@@ -57684,7 +57830,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-8074-1006",
       "retired": false,
@@ -58310,7 +58456,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/myungsukkimlab/the-architects/gallery/alumni-friends",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5618-3040",
       "retired": false,
@@ -59254,7 +59400,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hwang.korea.ac.kr/page/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-6883-201X",
       "retired": false,
@@ -63191,7 +63337,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/pxslab/members/former-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0009-0007-0906-1888",
       "retired": false,
@@ -65837,7 +65983,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cocoanlab.github.io/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-7423-5422",
       "retired": false,
@@ -66151,7 +66297,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.affectiveneurosciencelab.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5886-8545",
       "retired": false,
@@ -67087,7 +67233,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/psyphylab/member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3098-5010",
       "retired": false,
@@ -68113,7 +68259,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://minyoungjung.com/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-9188-0549",
       "retired": false,
@@ -96142,7 +96288,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.funnanolab.org/current-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-9579-9414",
       "retired": false,
@@ -98816,7 +98962,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.kyobinkanglab.org/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3290-1017",
       "retired": false,
@@ -112198,7 +112344,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://tjkim77.wixsite.com/cmbl/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7678-0478",
       "retired": false,
@@ -112617,7 +112763,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/site/nanofablab/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7291-1020",
       "retired": false,
@@ -132296,7 +132442,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9742-3207",
       "retired": false,
@@ -132588,7 +132734,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cb.postech.ac.kr/lcb_postech/lec/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-0257-0547",
       "retired": false,
@@ -132959,7 +133105,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.irt.postech.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-3173-1856",
       "retired": false,
@@ -133124,7 +133270,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://jkimlab.postech.ac.kr/synbio/mem/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-2713-1006",
       "retired": false,
@@ -133285,7 +133431,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sbl.postech.ac.kr/sblmanager/mem/member.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-0705-0177",
       "retired": false,
@@ -133627,7 +133773,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cilab.postech.ac.kr/ci/abo/alumni-2.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-6714-2463",
       "retired": false,
@@ -133736,7 +133882,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://mnpsy.postech.ac.kr/mnpsy/mem/Alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-1023-7864",
       "retired": false,
@@ -135402,7 +135548,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/tneurolab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-0201-5401",
       "retired": false,
@@ -138345,7 +138491,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://ohyslab.com/sub2_1.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9039-2014",
       "retired": false,
@@ -138873,7 +139019,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/surglab/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9190-7876",
       "retired": false,
@@ -142985,7 +143131,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jnu-pharmacognosy.github.io/lab",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-0543-9138",
       "retired": false,
@@ -145344,7 +145490,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -145455,7 +145601,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.goneahn.com",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -145561,7 +145707,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -145720,7 +145866,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://kkim2014.wixsite.com/tissueeng/untitled-c3g8",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -145797,7 +145943,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/skkucbrl/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -145903,7 +146049,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/laboflim/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -146012,7 +146158,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -146126,7 +146272,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bmeel.snu.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -146377,7 +146523,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -147777,7 +147923,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -147914,7 +148060,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -147995,7 +148141,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hero.snu.ac.kr/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -149397,7 +149543,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://mipl.korea.ac.kr/people.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-7517-3967",
       "retired": false,
@@ -149452,62 +149598,7 @@ window.KOREA_BIO_MAP = {
         "단일세포 분석"
       ],
       "department": "바이오의공학부",
-      "lab": {
-        "alumni": 18.0,
-        "phd_graduates": 4.0,
-        "ms_graduates": 12.0,
-        "postdoc_alumni": 1.0,
-        "phd_years": 4.0,
-        "ms_years": 2.0,
-        "phd_years_est": 1.0,
-        "integrated_years_est": 0.0,
-        "ms_years_est": 1.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 16.0,
-        "papers_per_student": 1.9,
-        "first_author_per_student": 0.9,
-        "fwci_median": 1.7,
-        "top10_share": 0.48,
-        "careers": {
-          "faculty": 2,
-          "postdoc": 1,
-          "industry": 5,
-          "hospital": 0,
-          "institute": 1,
-          "study": 1,
-          "other": 8
-        },
-        "top_journals": "Lab on a Chip; Advanced Science; ACS Nano",
-        "recent": {
-          "alumni": 12.0,
-          "phd_graduates": 1.0,
-          "ms_graduates": 11.0,
-          "postdoc_alumni": 0.0,
-          "ms_years": 2.0,
-          "phd_years_est": 0.0,
-          "integrated_years_est": 0.0,
-          "ms_years_est": 1.0,
-          "stay_years_est": 0.0,
-          "students_with_papers": 12.0,
-          "papers_per_student": 1.6,
-          "first_author_per_student": 0.7,
-          "fwci_median": 1.2,
-          "top10_share": 0.33,
-          "careers": {
-            "faculty": 0,
-            "postdoc": 1,
-            "industry": 5,
-            "hospital": 0,
-            "institute": 0,
-            "study": 0,
-            "other": 6
-          },
-          "top_journals": "Lab on a Chip; Advanced Science; IEEE International Conference on Nano/Molecular Medicine and Engineering (NANOMED)"
-        },
-        "alumni_url": "https://www.aramchung.com/people.html",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "0000-0003-4984-0222",
       "retired": false,
       "url": "",
@@ -149996,7 +150087,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://chembio.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-1753-1433",
       "retired": false,
@@ -150216,7 +150307,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://seoklab.org/members.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-1419-9888",
       "retired": false,
@@ -150286,7 +150377,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://polynano.snu.ac.kr/members_all/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0001-8004-8204",
       "retired": false,
@@ -150489,7 +150580,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.leelab.snu.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-0153-1458",
       "retired": false,
@@ -150595,7 +150686,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://amglab.wixsite.com/eslee/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-1507-098X",
       "retired": false,
@@ -150757,7 +150848,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hglgroup.or.kr/index.php?hCode=PEOPLE_LIST&gubun=A",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-9982-4733",
       "retired": false,
@@ -150922,7 +151013,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://shjoo.snu.ac.kr/?page_id=20",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-8941-9662",
       "retired": false,
@@ -151073,7 +151164,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.syhonglab.com/복제-team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-0113-5276",
       "retired": false,
@@ -151129,7 +151220,63 @@ window.KOREA_BIO_MAP = {
         "초파리"
       ],
       "department": "Department of Life Sciences; 합성생물학전공",
-      "lab": {},
+      "lab": {
+        "alumni": 4.0,
+        "phd_graduates": 2.0,
+        "ms_graduates": 2.0,
+        "postdoc_alumni": 0.0,
+        "integrated_years": 6.0,
+        "ms_years": 2.4,
+        "phd_years_est": 0.0,
+        "integrated_years_est": 0.0,
+        "ms_years_est": 0.0,
+        "stay_years_est": 0.0,
+        "students_with_papers": 4.0,
+        "papers_per_student": 2.0,
+        "first_author_per_student": 1.0,
+        "fwci_median": 1.3,
+        "top10_share": 0.25,
+        "careers": {
+          "faculty": 0,
+          "postdoc": 0,
+          "industry": 0,
+          "hospital": 0,
+          "institute": 0,
+          "study": 0,
+          "other": 4
+        },
+        "top_journals": "OncoImmunology; Plant Communications; Acta Crystallographica Section A Foundations and Advances",
+        "recent": {
+          "alumni": 3.0,
+          "phd_graduates": 2.0,
+          "ms_graduates": 1.0,
+          "postdoc_alumni": 0.0,
+          "integrated_years": 6.0,
+          "ms_years": 2.5,
+          "phd_years_est": 0.0,
+          "integrated_years_est": 0.0,
+          "ms_years_est": 0.0,
+          "stay_years_est": 0.0,
+          "students_with_papers": 3.0,
+          "papers_per_student": 2.7,
+          "first_author_per_student": 1.3,
+          "fwci_median": 1.3,
+          "top10_share": 0.25,
+          "careers": {
+            "faculty": 0,
+            "postdoc": 0,
+            "industry": 0,
+            "hospital": 0,
+            "institute": 0,
+            "study": 0,
+            "other": 3
+          },
+          "top_journals": "OncoImmunology; Plant Communications; Acta Crystallographica Section A Foundations and Advances"
+        },
+        "alumni_url": "http://mskimlab.postech.ac.kr/mskim/mem/member.do",
+        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
+        "as_of": "2026-12-17"
+      },
       "orcid": "0000-0002-2369-9956",
       "retired": false,
       "url": "https://life.postech.ac.kr/html/major/professor.php",
@@ -151234,7 +151381,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://pscb.postech.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5884-5685",
       "retired": false,
@@ -151338,7 +151485,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/laboflim/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -151413,7 +151560,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.yhproteinlab.com/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -152143,7 +152290,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bestlaboratory.co.kr/people/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -152222,7 +152369,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hrkimlab.github.io/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -154372,7 +154519,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/mbd-lab/연구인력/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -154725,7 +154872,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jeeheon9.wixsite.com/jeong/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -157030,7 +157177,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://CIRlab.postech.ac.kr/CIRlab/mem/member.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -157347,7 +157494,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158020,7 +158167,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/kaist-bcbl/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158095,7 +158242,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://beee.kaist.ac.kr/home/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158201,7 +158348,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.pilnam.org/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158302,7 +158449,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://neuros.kaist.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158462,7 +158609,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ygparklab.org/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158678,7 +158825,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jhp.kaist.ac.kr/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -158837,59 +158984,7 @@ window.KOREA_BIO_MAP = {
         "GWAS·유전역학"
       ],
       "department": "바이오및뇌공학과",
-      "lab": {
-        "alumni": 39.0,
-        "phd_graduates": 17.0,
-        "ms_graduates": 21.0,
-        "postdoc_alumni": 1.0,
-        "phd_years_est": 0.0,
-        "integrated_years_est": 0.0,
-        "ms_years_est": 0.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 26.0,
-        "papers_per_student": 2.9,
-        "first_author_per_student": 1.3,
-        "fwci_median": 0.7,
-        "top10_share": 0.12,
-        "careers": {
-          "faculty": 1,
-          "postdoc": 1,
-          "industry": 22,
-          "hospital": 0,
-          "institute": 4,
-          "study": 0,
-          "other": 10
-        },
-        "top_journals": "BMC Bioinformatics; Data and Text Mining in Bioinformatics; Nucleic Acids Research",
-        "recent": {
-          "alumni": 6.0,
-          "phd_graduates": 4.0,
-          "ms_graduates": 2.0,
-          "postdoc_alumni": 0.0,
-          "phd_years_est": 0.0,
-          "integrated_years_est": 0.0,
-          "ms_years_est": 0.0,
-          "stay_years_est": 0.0,
-          "students_with_papers": 6.0,
-          "papers_per_student": 2.3,
-          "first_author_per_student": 0.8,
-          "fwci_median": 0.8,
-          "top10_share": 0.08,
-          "careers": {
-            "faculty": 0,
-            "postdoc": 1,
-            "industry": 2,
-            "hospital": 0,
-            "institute": 1,
-            "study": 0,
-            "other": 2
-          },
-          "top_journals": "International Journal of Molecular Sciences; BMC Bioinformatics; Cancers"
-        },
-        "alumni_url": "https://synbi.kaist.ac.kr/xe/page_BaFI55",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "",
       "retired": false,
       "url": "https://bioeng.kaist.ac.kr/",
@@ -159137,7 +159232,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://biophotonics.kaist.ac.kr/the-team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -159245,59 +159340,7 @@ window.KOREA_BIO_MAP = {
         "GWAS·유전역학"
       ],
       "department": "바이오및뇌공학과",
-      "lab": {
-        "alumni": 48.0,
-        "phd_graduates": 25.0,
-        "ms_graduates": 23.0,
-        "postdoc_alumni": 0.0,
-        "phd_years_est": 0.0,
-        "integrated_years_est": 0.0,
-        "ms_years_est": 0.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 37.0,
-        "papers_per_student": 4.2,
-        "first_author_per_student": 1.5,
-        "fwci_median": 0.7,
-        "top10_share": 0.17,
-        "careers": {
-          "faculty": 14,
-          "postdoc": 4,
-          "industry": 6,
-          "hospital": 1,
-          "institute": 7,
-          "study": 0,
-          "other": 11
-        },
-        "top_journals": "Alzheimer's & Dementia; Frontiers in Aging Neuroscience; IBRO Reports",
-        "recent": {
-          "alumni": 16.0,
-          "phd_graduates": 11.0,
-          "ms_graduates": 5.0,
-          "postdoc_alumni": 0.0,
-          "phd_years_est": 0.0,
-          "integrated_years_est": 0.0,
-          "ms_years_est": 0.0,
-          "stay_years_est": 0.0,
-          "students_with_papers": 16.0,
-          "papers_per_student": 4.3,
-          "first_author_per_student": 1.6,
-          "fwci_median": 0.8,
-          "top10_share": 0.16,
-          "careers": {
-            "faculty": 3,
-            "postdoc": 2,
-            "industry": 2,
-            "hospital": 0,
-            "institute": 4,
-            "study": 0,
-            "other": 5
-          },
-          "top_journals": "IBRO Reports; EJNMMI Research; Frontiers in Aging Neuroscience"
-        },
-        "alumni_url": "https://ibrain.kaist.ac.kr/alumni.html",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "",
       "retired": false,
       "url": "https://bioeng.kaist.ac.kr/",
@@ -159351,33 +159394,7 @@ window.KOREA_BIO_MAP = {
         "오가노이드"
       ],
       "department": "바이오및뇌공학과",
-      "lab": {
-        "alumni": 19.0,
-        "phd_graduates": 8.0,
-        "ms_graduates": 11.0,
-        "postdoc_alumni": 0.0,
-        "phd_years_est": 0.0,
-        "integrated_years_est": 0.0,
-        "ms_years_est": 0.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 5.0,
-        "papers_per_student": 0.4,
-        "first_author_per_student": 0.0,
-        "fwci_median": 0.3,
-        "top10_share": 0.0,
-        "careers": {
-          "faculty": 0,
-          "postdoc": 0,
-          "industry": 0,
-          "hospital": 0,
-          "institute": 0,
-          "study": 0,
-          "other": 11
-        },
-        "alumni_url": "https://sbie.kaist.ac.kr/people/associate-members/alumni/",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "",
       "retired": false,
       "url": "https://bioeng.kaist.ac.kr/",
@@ -159431,20 +159448,7 @@ window.KOREA_BIO_MAP = {
         "하이드로젤·스캐폴드"
       ],
       "department": "바이오및뇌공학과",
-      "lab": {
-        "alumni": 28.0,
-        "phd_graduates": 27.0,
-        "ms_graduates": 1.0,
-        "postdoc_alumni": 0.0,
-        "phd_years_est": 0.0,
-        "integrated_years_est": 0.0,
-        "ms_years_est": 0.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 0.0,
-        "alumni_url": "https://mcchoi.kaist.ac.kr/members/",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "",
       "retired": false,
       "url": "https://bioeng.kaist.ac.kr/",
@@ -159549,7 +159553,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://omics.kaist.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -159681,7 +159685,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Small",
         "alumni_url": "https://isml.kaist.ac.kr/contact-us/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -159785,7 +159789,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bmnd.kaist.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -159881,7 +159885,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sbml.kaist.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -159985,7 +159989,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -160109,7 +160113,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hgpark.kaist.ac.kr/?page_id=16",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -160435,7 +160439,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.nbl-hyu.com/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -160540,7 +160544,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -160616,7 +160620,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://agblab.iwinv.net/styled-3/styled-4/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -160780,59 +160784,7 @@ window.KOREA_BIO_MAP = {
         "엑소좀·세포외소포"
       ],
       "department": "생명공학과",
-      "lab": {
-        "alumni": 53.0,
-        "phd_graduates": 7.0,
-        "ms_graduates": 46.0,
-        "postdoc_alumni": 0.0,
-        "phd_years_est": 0.0,
-        "integrated_years_est": 0.0,
-        "ms_years_est": 0.0,
-        "stay_years_est": 0.0,
-        "students_with_papers": 53.0,
-        "papers_per_student": 2.3,
-        "first_author_per_student": 0.9,
-        "fwci_median": 1.0,
-        "top10_share": 0.3,
-        "careers": {
-          "faculty": 2,
-          "postdoc": 0,
-          "industry": 35,
-          "hospital": 2,
-          "institute": 2,
-          "study": 0,
-          "other": 3
-        },
-        "top_journals": "Journal of Industrial and Engineering Chemistry; Macromolecular Research; Journal of Controlled Release",
-        "recent": {
-          "alumni": 19.0,
-          "phd_graduates": 2.0,
-          "ms_graduates": 17.0,
-          "postdoc_alumni": 0.0,
-          "phd_years_est": 0.0,
-          "integrated_years_est": 0.0,
-          "ms_years_est": 0.0,
-          "stay_years_est": 0.0,
-          "students_with_papers": 19.0,
-          "papers_per_student": 1.8,
-          "first_author_per_student": 0.7,
-          "fwci_median": 1.1,
-          "top10_share": 0.18,
-          "careers": {
-            "faculty": 2,
-            "postdoc": 0,
-            "industry": 8,
-            "hospital": 0,
-            "institute": 1,
-            "study": 0,
-            "other": 0
-          },
-          "top_journals": "ACS Applied Materials & Interfaces; Small; Biomaterials Research"
-        },
-        "alumni_url": "https://anbc.hanyang.ac.kr/people/alumni.php",
-        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
-      },
+      "lab": {},
       "orcid": "",
       "retired": false,
       "url": "https://bioeng.hanyang.ac.kr/board/pages/sub0201.php?pgn=21",
@@ -160907,7 +160859,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/hanyang.ac.kr/limdh/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -161307,7 +161259,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://arakoh.wixsite.com/arakoh/lab-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -161467,7 +161419,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://imilab.postech.ac.kr/imi/mem/member.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -161568,7 +161520,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sungchulkim.org/members/formal-members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -161780,7 +161732,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://neuroimm.postech.ac.kr/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -162063,7 +162015,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://on-lab.postech.ac.kr/html/people/people.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -162193,7 +162145,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://yunje8.wixsite.com/sbclab/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -162341,7 +162293,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://choilab.postech.ac.kr/choilab/mem/alumni001.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "",
       "retired": false,
@@ -165181,7 +165133,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://mcnl.ewha.ac.kr/mcnl/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-5079-1504",
       "retired": false,
@@ -165366,7 +165318,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hankil.ewha.ac.kr/members/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0002-7780-159X",
       "retired": false,
@@ -165528,7 +165480,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/junlab/home/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       "orcid": "0000-0003-3912-250X",
       "retired": false,
@@ -267703,6 +267655,15 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
+      "source": "P2885",
+      "target": "P0179",
+      "type": "postdoc_mentor",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
       "source": "P0052",
       "target": "P1157",
       "type": "advisor_student",
@@ -268108,15 +268069,6 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
-      "source": "P2885",
-      "target": "P0179",
-      "type": "postdoc_mentor",
-      "paper_count": 0,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
       "source": "P2890",
       "target": "P0480",
       "type": "advisor_student",
@@ -268319,6 +268271,69 @@ window.KOREA_BIO_MAP = {
       "target": "P1711",
       "type": "advisor_student",
       "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P3173",
+      "type": "advisor_student",
+      "paper_count": 13,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P1323",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P0913",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P0885",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P2748",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P1181",
+      "type": "advisor_student",
+      "paper_count": 1,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P3001",
+      "type": "advisor_student",
+      "paper_count": 2,
       "verified": "alumni_page",
       "strength": 0.0,
       "last_year": 0
@@ -268918,51 +268933,6 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
-      "source": "P3064",
-      "target": "P1225",
-      "type": "advisor_student",
-      "paper_count": 2,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
-      "source": "P3064",
-      "target": "P1468",
-      "type": "advisor_student",
-      "paper_count": 9,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
-      "source": "P3064",
-      "target": "P1220",
-      "type": "advisor_student",
-      "paper_count": 10,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
-      "source": "P3064",
-      "target": "P1465",
-      "type": "advisor_student",
-      "paper_count": 5,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
-      "source": "P3065",
-      "target": "P0047",
-      "type": "advisor_student",
-      "paper_count": 2,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
       "source": "P3067",
       "target": "P1577",
       "type": "advisor_student",
@@ -269053,24 +269023,6 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
-      "source": "P3085",
-      "target": "P3178",
-      "type": "advisor_student",
-      "paper_count": 6,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
-      "source": "P3085",
-      "target": "P3179",
-      "type": "advisor_student",
-      "paper_count": 16,
-      "verified": "alumni_page",
-      "strength": 0.0,
-      "last_year": 0
-    },
-    {
       "source": "P3106",
       "target": "P3134",
       "type": "advisor_student",
@@ -269128,6 +269080,24 @@ window.KOREA_BIO_MAP = {
       "source": "P3106",
       "target": "P1146",
       "type": "postdoc_mentor",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P1009",
+      "target": "P1019",
+      "type": "advisor_student",
+      "paper_count": 14,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P1024",
+      "target": "P1220",
+      "type": "advisor_student",
       "paper_count": 0,
       "verified": "alumni_page",
       "strength": 0.0,

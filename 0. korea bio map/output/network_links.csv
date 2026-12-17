@@ -11196,52 +11196,52 @@ LIN000213,P2429,P2438,postdoc_mentor,3,https://doi.org/10.1292/jvms.68.1013,auto
 LIN000214,P1643,P1660,postdoc_mentor,3,https://doi.org/10.3892/ijo.2015.3123,auto,inferred from 3 first-author papers (2015-2015) with A as last author,,,,P1643,P1660
 LIN000215,P1022,P1285,postdoc_mentor,3,,auto,inferred from 3 first-author papers (2020-2022) with A as last author,,,,P1022,P1285
 LIN000216,P2884,P0433,advisor_student,3,https://doi.org/10.1039/c3cc41529e,auto,inferred from 3 first-author papers (2013-2018) with A as last author,,,,P2884,P0433
-ALU000001,P0052,P1157,advisor_student,,https://bama.snu.ac.kr/members/current,alumni_page,listed on the lab's alumni page (unknown),,,,P0052,P1157
-ALU000002,P0066,P2144,advisor_student,8,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (unknown, 2016)",,,,P0066,P2144
-ALU000003,P0066,P2763,postdoc_mentor,0,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (postdoc, 2021)",,,,P0066,P2763
-ALU000004,P0066,P1033,postdoc_mentor,10,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (postdoc, 2023)",,,,P0066,P1033
-ALU000005,P0113,P0085,advisor_student,28,http://drl.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,,P0113,P0085
-ALU000006,P0113,P1262,advisor_student,4,http://drl.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,,P0113,P1262
-ALU000007,P0245,P1459,advisor_student,23,https://sites.google.com/view/cau-smb/members/alumni,alumni_page,"listed on the lab's alumni page (phd, 2024)",,,,P0245,P1459
-ALU000008,P0291,P1923,advisor_student,,https://lab.minholee.net/members,alumni_page,listed on the lab's alumni page (phd),,,,P0291,P1923
-ALU000009,P0681,P1152,advisor_student,4,https://sites.google.com/site/kimlabknu/website-builder/events,alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P0681,P1152
-ALU000010,P0713,P1679,advisor_student,8,https://immprove.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (integrated, 2023)",,,,P0713,P1679
-ALU000011,P0713,P1305,postdoc_mentor,10,https://immprove.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (postdoc, 2014)",,,,P0713,P1305
-ALU000012,P0716,P0416,advisor_student,2,https://www.schong17.com/alumni,alumni_page,"listed on the lab's alumni page (ms, 2020)",,,,P0716,P0416
-ALU000013,P0748,P0657,advisor_student,29,(given by hand: P0748),alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0748,P0657
-ALU000014,P0748,P2714,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (phd),,,,P0748,P2714
-ALU000015,P0748,P0486,advisor_student,3,(given by hand: P0748),alumni_page,"listed on the lab's alumni page (ms, 2019)",,,,P0748,P0486
-ALU000016,P0748,P0128,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P0128
-ALU000017,P0748,P1089,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P1089
-ALU000018,P0748,P0586,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P0586
-ALU000019,P0748,P2408,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P2408
-ALU000020,P0748,P3007,postdoc_mentor,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (postdoc),,,,P0748,P3007
-ALU000021,P0757,P1262,advisor_student,,https://cocila.net/people-2/alumni-2/,alumni_page,listed on the lab's alumni page (ms),,,,P0757,P1262
-ALU000022,P0774,P1242,advisor_student,3,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (phd, 2023)",,,,P0774,P1242
-ALU000023,P0774,P1309,advisor_student,5,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (phd, 2023)",,,,P0774,P1309
-ALU000024,P0774,P3117,postdoc_mentor,8,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (postdoc, 2019)",,,,P0774,P3117
-ALU000025,P0774,P1220,postdoc_mentor,0,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (postdoc, 2019)",,,,P0774,P1220
-ALU000027,P0775,P2980,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2980
-ALU000028,P0775,P2981,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2981
-ALU000029,P0775,P0768,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P0768
-ALU000030,P0775,P2982,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2982
-ALU000031,P0775,P0778,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P0778
-ALU000032,P0775,P2983,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2983
-ALU000033,P0881,P1309,advisor_student,3,(given by hand: P0881),alumni_page,"listed on the lab's alumni page (ms, 2012)",,,,P0881,P1309
-ALU000034,P0881,P1703,advisor_student,1,(given by hand: P0881),alumni_page,"listed on the lab's alumni page (ms, 2013)",,,,P0881,P1703
-ALU000035,P0928,P1475,advisor_student,,https://sites.google.com/view/mfmt/members/alumni,alumni_page,listed on the lab's alumni page (ms),,,,P0928,P1475
-ALU000036,P1017,P1556,advisor_student,,https://single.unist.ac.kr/ourmembers/,alumni_page,listed on the lab's alumni page (integrated),,,,P1017,P1556
-ALU000037,P1312,P0666,advisor_student,0,https://minyoungjung.com/alumni/,alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P1312,P0666
-ALU000038,P1312,P2723,advisor_student,0,https://minyoungjung.com/alumni/,alumni_page,"listed on the lab's alumni page (unknown, 2025)",,,,P1312,P2723
-ALU000039,P2593,P2600,advisor_student,,https://sites.google.com/view/tneurolab/members,alumni_page,listed on the lab's alumni page (phd),,,,P2593,P2600
-ALU000040,P2740,P1666,advisor_student,2,https://jnu-pharmacognosy.github.io/lab,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,,P2740,P1666
-ALU000041,P2740,P1624,advisor_student,1,https://jnu-pharmacognosy.github.io/lab,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,,P2740,P1624
-ALU000042,P2740,P1320,advisor_student,2,https://jnu-pharmacognosy.github.io/lab,alumni_page,"listed on the lab's alumni page (ms, 2026)",,,,P2740,P1320
-ALU000043,P2884,P1155,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P1155
-ALU000044,P2884,P0009,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P0009
-ALU000045,P2884,P3086,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P3086
-ALU000047,P2884,P1242,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P1242
-ALU000048,P2885,P0179,postdoc_mentor,0,http://seolab.creatorlink.net/Alumni,alumni_page,"listed on the lab's alumni page (postdoc, 2023)",,,,P2885,P0179
+ALU000001,P2885,P0179,postdoc_mentor,0,http://seolab.creatorlink.net/Alumni,alumni_page,"listed on the lab's alumni page (postdoc, 2023)",,,,P2885,P0179
+ALU000002,P0052,P1157,advisor_student,,https://bama.snu.ac.kr/members/current,alumni_page,listed on the lab's alumni page (unknown),,,,P0052,P1157
+ALU000003,P0066,P2144,advisor_student,8,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (unknown, 2016)",,,,P0066,P2144
+ALU000004,P0066,P2763,postdoc_mentor,0,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (postdoc, 2021)",,,,P0066,P2763
+ALU000005,P0066,P1033,postdoc_mentor,10,https://sites.google.com/view/baelab/members,alumni_page,"listed on the lab's alumni page (postdoc, 2023)",,,,P0066,P1033
+ALU000006,P0113,P0085,advisor_student,28,http://drl.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,,P0113,P0085
+ALU000007,P0113,P1262,advisor_student,4,http://drl.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,,P0113,P1262
+ALU000008,P0245,P1459,advisor_student,23,https://sites.google.com/view/cau-smb/members/alumni,alumni_page,"listed on the lab's alumni page (phd, 2024)",,,,P0245,P1459
+ALU000009,P0291,P1923,advisor_student,,https://lab.minholee.net/members,alumni_page,listed on the lab's alumni page (phd),,,,P0291,P1923
+ALU000010,P0681,P1152,advisor_student,4,https://sites.google.com/site/kimlabknu/website-builder/events,alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P0681,P1152
+ALU000011,P0713,P1679,advisor_student,8,https://immprove.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (integrated, 2023)",,,,P0713,P1679
+ALU000012,P0713,P1305,postdoc_mentor,10,https://immprove.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (postdoc, 2014)",,,,P0713,P1305
+ALU000013,P0716,P0416,advisor_student,2,https://www.schong17.com/alumni,alumni_page,"listed on the lab's alumni page (ms, 2020)",,,,P0716,P0416
+ALU000014,P0748,P0657,advisor_student,29,(given by hand: P0748),alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0748,P0657
+ALU000015,P0748,P2714,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (phd),,,,P0748,P2714
+ALU000016,P0748,P0486,advisor_student,3,(given by hand: P0748),alumni_page,"listed on the lab's alumni page (ms, 2019)",,,,P0748,P0486
+ALU000017,P0748,P0128,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P0128
+ALU000018,P0748,P1089,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P1089
+ALU000019,P0748,P0586,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P0586
+ALU000020,P0748,P2408,advisor_student,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (ms),,,,P0748,P2408
+ALU000021,P0748,P3007,postdoc_mentor,,(given by hand: P0748),alumni_page,listed on the lab's alumni page (postdoc),,,,P0748,P3007
+ALU000022,P0757,P1262,advisor_student,,https://cocila.net/people-2/alumni-2/,alumni_page,listed on the lab's alumni page (ms),,,,P0757,P1262
+ALU000023,P0774,P1242,advisor_student,3,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (phd, 2023)",,,,P0774,P1242
+ALU000024,P0774,P1309,advisor_student,5,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (phd, 2023)",,,,P0774,P1309
+ALU000025,P0774,P3117,postdoc_mentor,8,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (postdoc, 2019)",,,,P0774,P3117
+ALU000026,P0774,P1220,postdoc_mentor,0,(given by hand: P0774),alumni_page,"listed on the lab's alumni page (postdoc, 2019)",,,,P0774,P1220
+ALU000028,P0775,P2980,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2980
+ALU000029,P0775,P2981,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2981
+ALU000030,P0775,P0768,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P0768
+ALU000031,P0775,P2982,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2982
+ALU000032,P0775,P0778,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P0778
+ALU000033,P0775,P2983,advisor_student,,https://biosci.snu.ac.kr/about/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P0775,P2983
+ALU000034,P0881,P1309,advisor_student,3,(given by hand: P0881),alumni_page,"listed on the lab's alumni page (ms, 2012)",,,,P0881,P1309
+ALU000035,P0881,P1703,advisor_student,1,(given by hand: P0881),alumni_page,"listed on the lab's alumni page (ms, 2013)",,,,P0881,P1703
+ALU000036,P0928,P1475,advisor_student,,https://sites.google.com/view/mfmt/members/alumni,alumni_page,listed on the lab's alumni page (ms),,,,P0928,P1475
+ALU000037,P1017,P1556,advisor_student,,https://single.unist.ac.kr/ourmembers/,alumni_page,listed on the lab's alumni page (integrated),,,,P1017,P1556
+ALU000038,P1312,P0666,advisor_student,0,https://minyoungjung.com/alumni/,alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P1312,P0666
+ALU000039,P1312,P2723,advisor_student,0,https://minyoungjung.com/alumni/,alumni_page,"listed on the lab's alumni page (unknown, 2025)",,,,P1312,P2723
+ALU000040,P2593,P2600,advisor_student,,https://sites.google.com/view/tneurolab/members,alumni_page,listed on the lab's alumni page (phd),,,,P2593,P2600
+ALU000041,P2740,P1666,advisor_student,2,https://jnu-pharmacognosy.github.io/lab,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,,P2740,P1666
+ALU000042,P2740,P1624,advisor_student,1,https://jnu-pharmacognosy.github.io/lab,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,,P2740,P1624
+ALU000043,P2740,P1320,advisor_student,2,https://jnu-pharmacognosy.github.io/lab,alumni_page,"listed on the lab's alumni page (ms, 2026)",,,,P2740,P1320
+ALU000044,P2884,P1155,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P1155
+ALU000045,P2884,P0009,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P0009
+ALU000046,P2884,P3086,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P3086
+ALU000048,P2884,P1242,advisor_student,,https://chembio.snu.ac.kr/alumni/,alumni_page,listed on the lab's alumni page (unknown),,,,P2884,P1242
 ALU000049,P2890,P0480,advisor_student,3,http://www.leelab.snu.ac.kr/alumni,alumni_page,"listed on the lab's alumni page (phd, 2021)",,,,P2890,P0480
 ALU000050,P2890,P1251,advisor_student,2,http://www.leelab.snu.ac.kr/alumni,alumni_page,"listed on the lab's alumni page (phd, 2021)",,,,P2890,P1251
 ALU000051,P2891,P1193,advisor_student,2,https://amglab.wixsite.com/eslee/alumni,alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P2891,P1193
@@ -11265,89 +11265,89 @@ ALU000074,P0007,P2768,advisor_student,19,http://scte.snu.ac.kr/index.php?hCode=S
 ALU000075,P0026,P1303,advisor_student,,https://sites.google.com/view/abdlab/members/alumni,alumni_page,listed on the lab's alumni page (phd),,,,P0026,P1303
 ALU000076,P0026,P1519,advisor_student,,https://sites.google.com/view/abdlab/members/alumni,alumni_page,listed on the lab's alumni page (phd),,,,P0026,P1519
 ALU000077,P0026,P1711,advisor_student,,https://sites.google.com/view/abdlab/members/alumni,alumni_page,listed on the lab's alumni page (phd),,,,P0026,P1711
-ALU000078,P0056,P0762,advisor_student,4,https://chahj72.wixsite.com/snucsl/blank-2,alumni_page,"listed on the lab's alumni page (unknown, 2022)",,,,P0056,P0762
-ALU000079,P0095,P1586,advisor_student,0,https://clarity.yonsei.ac.kr/people/alumni,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,,P0095,P1586
-ALU000080,P0095,P0963,advisor_student,2,https://clarity.yonsei.ac.kr/people/alumni,alumni_page,"listed on the lab's alumni page (integrated, 2021)",,,,P0095,P0963
-ALU000082,P0734,P3003,advisor_student,16,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P0734,P3003
-ALU000083,P0734,P3004,advisor_student,0,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (ms, 2007)",,,,P0734,P3004
-ALU000084,P0734,P0741,advisor_student,16,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (phd, 2007)",,,,P0734,P0741
-ALU000085,P0734,P3005,advisor_student,12,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (phd, 2005)",,,,P0734,P3005
-ALU000086,P0734,P3006,advisor_student,0,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (ms, 2001)",,,,P0734,P3006
-ALU000087,P0746,P2769,postdoc_mentor,5,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (postdoc, 2004)",,,,P0746,P2769
-ALU000088,P0746,P2770,advisor_student,0,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (phd, 2003)",,,,P0746,P2770
-ALU000089,P0746,P2771,advisor_student,1,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (phd, 2005)",,,,P0746,P2771
-ALU000092,P0746,P2773,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2773
-ALU000093,P0746,P0112,postdoc_mentor,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (postdoc),,,,P0746,P0112
-ALU000096,P0746,P2776,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2776
-ALU000097,P0746,P2777,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2777
-ALU000098,P0746,P2778,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2778
-ALU000099,P0746,P1162,advisor_student,25,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (phd, 2013)",,,,P0746,P1162
-ALU000100,P0746,P2779,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2779
-ALU000101,P0746,P2780,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2780
-ALU000102,P0746,P0702,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P0702
-ALU000103,P0752,P0938,postdoc_mentor,7,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2026)",,,,P0752,P0938
-ALU000104,P0752,P3017,postdoc_mentor,3,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2022)",,,,P0752,P3017
-ALU000105,P0752,P3018,postdoc_mentor,5,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2020)",,,,P0752,P3018
-ALU000106,P0752,P0785,advisor_student,11,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2018)",,,,P0752,P0785
-ALU000107,P0752,P3019,postdoc_mentor,4,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2017)",,,,P0752,P3019
-ALU000108,P0752,P3020,advisor_student,7,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0752,P3020
-ALU000109,P0752,P3021,advisor_student,7,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0752,P3021
-ALU000110,P0752,P2718,postdoc_mentor,1,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2015)",,,,P0752,P2718
-ALU000111,P0752,P3022,advisor_student,5,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P0752,P3022
-ALU000112,P0752,P3023,advisor_student,6,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2014)",,,,P0752,P3023
-ALU000113,P0752,P3024,postdoc_mentor,2,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2010)",,,,P0752,P3024
-ALU000114,P0752,P3025,advisor_student,10,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2009)",,,,P0752,P3025
-ALU000115,P0752,P3026,advisor_student,0,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (unknown, 2008)",,,,P0752,P3026
-ALU000116,P0752,P3027,postdoc_mentor,3,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2008)",,,,P0752,P3027
-ALU000117,P0752,P3028,advisor_student,0,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (unknown, 2007)",,,,P0752,P3028
-ALU000118,P0752,P3029,advisor_student,8,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2006)",,,,P0752,P3029
-ALU000124,P2532,P0015,advisor_student,36,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2017)",,,,P2532,P0015
-ALU000126,P2532,P2734,advisor_student,7,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2021)",,,,P2532,P2734
-ALU000127,P2532,P2735,advisor_student,10,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2023)",,,,P2532,P2735
-ALU000129,P2539,P1154,advisor_student,,https://cb.postech.ac.kr/lcb_postech/lec/alumni.do,alumni_page,listed on the lab's alumni page (unknown),,,,P2539,P1154
-ALU000130,P2548,P3108,advisor_student,4,http://jkimlab.postech.ac.kr/synbio/mem/alumni.do,alumni_page,"listed on the lab's alumni page (phd, 2025)",,,,P2548,P3108
-ALU000131,P2548,P1186,advisor_student,7,http://jkimlab.postech.ac.kr/synbio/mem/alumni.do,alumni_page,"listed on the lab's alumni page (phd, 2026)",,,,P2548,P1186
-ALU000132,P2560,P1536,advisor_student,,https://cilab.postech.ac.kr/ci/abo/alumni-2.do,alumni_page,listed on the lab's alumni page (integrated),,,,P2560,P1536
-ALU000135,P2795,P3090,advisor_student,1,(given by hand: P2795),alumni_page,"listed on the lab's alumni page (phd, 2014)",,,,P2795,P3090
-ALU000137,P2797,P3008,advisor_student,5,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (phd, 2022)",,,,P2797,P3008
-ALU000138,P2797,P1092,advisor_student,2,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (ms, 2015)",,,,P2797,P1092
-ALU000139,P2801,P2900,advisor_student,1,https://sites.google.com/view/laboflim/members/alumni,alumni_page,"listed on the lab's alumni page (ms, 2015)",,,,P2801,P2900
-ALU000140,P2804,P1276,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,,P2804,P1276
-ALU000141,P2804,P1268,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,,P2804,P1268
-ALU000142,P2808,P3009,advisor_student,11,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P2808,P3009
-ALU000143,P2808,P3010,postdoc_mentor,13,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2024)",,,,P2808,P3010
-ALU000144,P2808,P3011,postdoc_mentor,4,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2017)",,,,P2808,P3011
-ALU000145,P2839,P3012,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3012
-ALU000146,P2839,P3013,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3013
-ALU000148,P2839,P3015,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3015
-ALU000149,P2839,P3016,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3016
-ALU000150,P2839,P0179,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,,P2839,P0179
-ALU000151,P2839,P1891,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,,P2839,P1891
-ALU000152,P2841,P2800,advisor_student,,(given by hand: P2841),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P2841,P2800
-ALU000153,P2874,P0878,advisor_student,,http://mipl.korea.ac.kr/people.php,alumni_page,listed on the lab's alumni page (phd),,,,P2874,P0878
-ALU000154,P2886,P1635,advisor_student,,https://seoklab.org/members.html,alumni_page,listed on the lab's alumni page (ms),,,,P2886,P1635
-ALU000157,P2886,P1465,advisor_student,16,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (phd, 2016)",,,,P2886,P1465
-ALU000158,P2886,P1225,advisor_student,3,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (ms, 2011)",,,,P2886,P1225
-ALU000159,P3034,P1163,advisor_student,0,(given by hand: P3034),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P3034,P1163
-ALU000160,P3055,P2578,advisor_student,8,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P3055,P2578
-ALU000161,P3055,P2609,advisor_student,1,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (ms, 2012)",,,,P3055,P2609
-ALU000162,P3064,P1225,advisor_student,2,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,,P3064,P1225
-ALU000163,P3064,P1468,advisor_student,9,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)",,,,P3064,P1468
-ALU000164,P3064,P1220,advisor_student,10,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2021)",,,,P3064,P1220
-ALU000165,P3064,P1465,advisor_student,5,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2022)",,,,P3064,P1465
-ALU000166,P3065,P0047,advisor_student,2,https://sbie.kaist.ac.kr/people/associate-members/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2008)",,,,P3065,P0047
-ALU000167,P3067,P1577,advisor_student,7,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P3067,P1577
-ALU000168,P3067,P1297,advisor_student,14,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2023)",,,,P3067,P1297
-ALU000169,P3069,P0342,advisor_student,8,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,"listed on the lab's alumni page (ms, 2019)",,,,P3069,P0342
-ALU000170,P3069,P1220,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P1220
-ALU000171,P3069,P1174,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P1174
-ALU000172,P3069,P0753,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P0753
-ALU000173,P3069,P1224,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P1224
-ALU000174,P3070,P0631,advisor_student,0,https://bmnd.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (ms, 2016)",,,,P3070,P0631
-ALU000175,P3072,P0959,advisor_student,0,(given by hand: P3072),alumni_page,"listed on the lab's alumni page (ms, 2019)",,,,P3072,P0959
-ALU000176,P3081,P1584,advisor_student,,https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni,alumni_page,listed on the lab's alumni page (ms),,,,P3081,P1584
-ALU000177,P3085,P3178,advisor_student,6,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2024)",,,,P3085,P3178
-ALU000178,P3085,P3179,advisor_student,16,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2022)",,,,P3085,P3179
+ALU000078,P0040,P3173,advisor_student,13,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0040,P3173
+ALU000079,P0040,P1323,advisor_student,0,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2022)",,,,P0040,P1323
+ALU000080,P0040,P0913,advisor_student,0,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2022)",,,,P0040,P0913
+ALU000081,P0040,P0885,advisor_student,0,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2021)",,,,P0040,P0885
+ALU000082,P0040,P2748,advisor_student,0,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2021)",,,,P0040,P2748
+ALU000083,P0040,P1181,advisor_student,1,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2011)",,,,P0040,P1181
+ALU000084,P0040,P3001,advisor_student,2,https://molpathlab.snu.ac.kr/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2007)",,,,P0040,P3001
+ALU000085,P0056,P0762,advisor_student,4,https://chahj72.wixsite.com/snucsl/blank-2,alumni_page,"listed on the lab's alumni page (unknown, 2022)",,,,P0056,P0762
+ALU000086,P0095,P1586,advisor_student,0,https://clarity.yonsei.ac.kr/people/alumni,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,,P0095,P1586
+ALU000087,P0095,P0963,advisor_student,2,https://clarity.yonsei.ac.kr/people/alumni,alumni_page,"listed on the lab's alumni page (integrated, 2021)",,,,P0095,P0963
+ALU000089,P0734,P3003,advisor_student,16,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P0734,P3003
+ALU000090,P0734,P3004,advisor_student,0,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (ms, 2007)",,,,P0734,P3004
+ALU000091,P0734,P0741,advisor_student,16,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (phd, 2007)",,,,P0734,P0741
+ALU000092,P0734,P3005,advisor_student,12,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (phd, 2005)",,,,P0734,P3005
+ALU000093,P0734,P3006,advisor_student,0,(given by hand: P0734),alumni_page,"listed on the lab's alumni page (ms, 2001)",,,,P0734,P3006
+ALU000094,P0746,P2769,postdoc_mentor,5,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (postdoc, 2004)",,,,P0746,P2769
+ALU000095,P0746,P2770,advisor_student,0,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (phd, 2003)",,,,P0746,P2770
+ALU000096,P0746,P2771,advisor_student,1,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (phd, 2005)",,,,P0746,P2771
+ALU000099,P0746,P2773,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2773
+ALU000100,P0746,P0112,postdoc_mentor,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (postdoc),,,,P0746,P0112
+ALU000103,P0746,P2776,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2776
+ALU000104,P0746,P2777,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2777
+ALU000105,P0746,P2778,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2778
+ALU000106,P0746,P1162,advisor_student,25,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,"listed on the lab's alumni page (phd, 2013)",,,,P0746,P1162
+ALU000107,P0746,P2779,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2779
+ALU000108,P0746,P2780,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P2780
+ALU000109,P0746,P0702,advisor_student,,https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3,alumni_page,listed on the lab's alumni page (phd),,,,P0746,P0702
+ALU000110,P0752,P0938,postdoc_mentor,7,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2026)",,,,P0752,P0938
+ALU000111,P0752,P3017,postdoc_mentor,3,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2022)",,,,P0752,P3017
+ALU000112,P0752,P3018,postdoc_mentor,5,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2020)",,,,P0752,P3018
+ALU000113,P0752,P0785,advisor_student,11,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2018)",,,,P0752,P0785
+ALU000114,P0752,P3019,postdoc_mentor,4,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2017)",,,,P0752,P3019
+ALU000115,P0752,P3020,advisor_student,7,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0752,P3020
+ALU000116,P0752,P3021,advisor_student,7,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P0752,P3021
+ALU000117,P0752,P2718,postdoc_mentor,1,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2015)",,,,P0752,P2718
+ALU000118,P0752,P3022,advisor_student,5,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P0752,P3022
+ALU000119,P0752,P3023,advisor_student,6,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2014)",,,,P0752,P3023
+ALU000120,P0752,P3024,postdoc_mentor,2,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2010)",,,,P0752,P3024
+ALU000121,P0752,P3025,advisor_student,10,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2009)",,,,P0752,P3025
+ALU000122,P0752,P3026,advisor_student,0,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (unknown, 2008)",,,,P0752,P3026
+ALU000123,P0752,P3027,postdoc_mentor,3,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (postdoc, 2008)",,,,P0752,P3027
+ALU000124,P0752,P3028,advisor_student,0,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (unknown, 2007)",,,,P0752,P3028
+ALU000125,P0752,P3029,advisor_student,8,(given by hand: P0752),alumni_page,"listed on the lab's alumni page (phd, 2006)",,,,P0752,P3029
+ALU000131,P2532,P0015,advisor_student,36,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2017)",,,,P2532,P0015
+ALU000133,P2532,P2734,advisor_student,7,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2021)",,,,P2532,P2734
+ALU000134,P2532,P2735,advisor_student,10,https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do,alumni_page,"listed on the lab's alumni page (unknown, 2023)",,,,P2532,P2735
+ALU000136,P2539,P1154,advisor_student,,https://cb.postech.ac.kr/lcb_postech/lec/alumni.do,alumni_page,listed on the lab's alumni page (unknown),,,,P2539,P1154
+ALU000137,P2548,P3108,advisor_student,4,http://jkimlab.postech.ac.kr/synbio/mem/alumni.do,alumni_page,"listed on the lab's alumni page (phd, 2025)",,,,P2548,P3108
+ALU000138,P2548,P1186,advisor_student,7,http://jkimlab.postech.ac.kr/synbio/mem/alumni.do,alumni_page,"listed on the lab's alumni page (phd, 2026)",,,,P2548,P1186
+ALU000139,P2560,P1536,advisor_student,,https://cilab.postech.ac.kr/ci/abo/alumni-2.do,alumni_page,listed on the lab's alumni page (integrated),,,,P2560,P1536
+ALU000142,P2795,P3090,advisor_student,1,(given by hand: P2795),alumni_page,"listed on the lab's alumni page (phd, 2014)",,,,P2795,P3090
+ALU000144,P2797,P3008,advisor_student,5,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (phd, 2022)",,,,P2797,P3008
+ALU000145,P2797,P1092,advisor_student,2,(given by hand: P2797),alumni_page,"listed on the lab's alumni page (ms, 2015)",,,,P2797,P1092
+ALU000146,P2801,P2900,advisor_student,1,https://sites.google.com/view/laboflim/members/alumni,alumni_page,"listed on the lab's alumni page (ms, 2015)",,,,P2801,P2900
+ALU000147,P2804,P1276,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2023)",,,,P2804,P1276
+ALU000148,P2804,P1268,advisor_student,,https://bmeel.snu.ac.kr/people,alumni_page,"listed on the lab's alumni page (ms, 2025)",,,,P2804,P1268
+ALU000149,P2808,P3009,advisor_student,11,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P2808,P3009
+ALU000150,P2808,P3010,postdoc_mentor,13,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2024)",,,,P2808,P3010
+ALU000151,P2808,P3011,postdoc_mentor,4,(given by hand: P2808),alumni_page,"listed on the lab's alumni page (postdoc, 2017)",,,,P2808,P3011
+ALU000152,P2839,P3012,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3012
+ALU000153,P2839,P3013,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3013
+ALU000155,P2839,P3015,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3015
+ALU000156,P2839,P3016,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (phd),,,,P2839,P3016
+ALU000157,P2839,P0179,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,,P2839,P0179
+ALU000158,P2839,P1891,advisor_student,,(given by hand: P2839),alumni_page,listed on the lab's alumni page (ms),,,,P2839,P1891
+ALU000159,P2841,P2800,advisor_student,,(given by hand: P2841),alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P2841,P2800
+ALU000160,P2874,P0878,advisor_student,,http://mipl.korea.ac.kr/people.php,alumni_page,listed on the lab's alumni page (phd),,,,P2874,P0878
+ALU000161,P2886,P1635,advisor_student,,https://seoklab.org/members.html,alumni_page,listed on the lab's alumni page (ms),,,,P2886,P1635
+ALU000164,P2886,P1465,advisor_student,16,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (phd, 2016)",,,,P2886,P1465
+ALU000165,P2886,P1225,advisor_student,3,https://seoklab.org/members.html,alumni_page,"listed on the lab's alumni page (ms, 2011)",,,,P2886,P1225
+ALU000166,P3034,P1163,advisor_student,0,(given by hand: P3034),alumni_page,"listed on the lab's alumni page (unknown, 2024)",,,,P3034,P1163
+ALU000167,P3055,P2578,advisor_student,8,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (phd, 2015)",,,,P3055,P2578
+ALU000168,P3055,P2609,advisor_student,1,https://jhp.kaist.ac.kr/member/alumni,alumni_page,"listed on the lab's alumni page (ms, 2012)",,,,P3055,P2609
+ALU000169,P3067,P1577,advisor_student,7,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2017)",,,,P3067,P1577
+ALU000170,P3067,P1297,advisor_student,14,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2023)",,,,P3067,P1297
+ALU000171,P3069,P0342,advisor_student,8,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,"listed on the lab's alumni page (ms, 2019)",,,,P3069,P0342
+ALU000172,P3069,P1220,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P1220
+ALU000173,P3069,P1174,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P1174
+ALU000174,P3069,P0753,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P0753
+ALU000175,P3069,P1224,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3069,P1224
+ALU000176,P3070,P0631,advisor_student,0,https://bmnd.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (ms, 2016)",,,,P3070,P0631
+ALU000177,P3072,P0959,advisor_student,0,(given by hand: P3072),alumni_page,"listed on the lab's alumni page (ms, 2019)",,,,P3072,P0959
+ALU000178,P3081,P1584,advisor_student,,https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni,alumni_page,listed on the lab's alumni page (ms),,,,P3081,P1584
 ALU000179,P3106,P3134,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3106,P3134
 ALU000180,P3106,P3135,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3106,P3135
 ALU000181,P3106,P3136,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3106,P3136
@@ -11355,3 +11355,5 @@ ALU000182,P3106,P3137,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,
 ALU000183,P3106,P3138,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3106,P3138
 ALU000184,P3106,P3139,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown),,,,P3106,P3139
 ALU000185,P3106,P1146,postdoc_mentor,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (postdoc),,,,P3106,P1146
+ALU000186,P1009,P1019,advisor_student,14,https://sites.google.com/view/thelimlab/members,alumni_page,"listed on the lab's alumni page (integrated, 2025)",,,,P1009,P1019
+ALU000187,P1024,P1220,advisor_student,,https://duyoung.wixsite.com/minlab/our-group,alumni_page,listed on the lab's alumni page (phd),,,,P1024,P1220

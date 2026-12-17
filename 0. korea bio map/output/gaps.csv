@@ -593,6 +593,7 @@ P0709,이주용,Juyong Lee,Seoul National University,College of Pharmacy,졸업�
 P0710,이지연,Jeeyeon Lee,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0711,이호영,Ho Young Lee,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0712,정석재,Suk-Jae Chung,Seoul National University,College of Pharmacy,졸업생 정보 없음
+P0714,창동신,Tong-Shin Chang,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0715,한병우,Byung Woo Han,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0717,강종헌,,Seoul National University,Chemical and Biological Engineering,졸업생 정보 없음
 P0718,김대형,,Seoul National University,Chemical and Biological Engineering,졸업생 정보 없음
@@ -828,26 +829,22 @@ P0998,이경은,Kyung-Eun Lee,Chungbuk National University,약학대학,졸업�
 P0999,이미경,Mi Kyeong Lee,Chungbuk National University,약학대학,졸업생 정보 없음
 P1000,한상배,Sang-Bae Han,Chungbuk National University,약학대학,졸업생 정보 없음
 P1002,김은준,Eunjoon Kim,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1003,김재훈,Jaehoon Kim,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1004,김현우,Hyeonwoo Kim,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1005,김호민,Ho Min Kim,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1006,이규리,Gyu Rie Lee,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1007,이승희,Seung-Hee Lee,KAIST,KAIST 생명과학과,논문 프로필 없음; 졸업생 정보 없음
-P1008,이흥규,Heung Kyu Lee,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1009,임정훈,Chunghun Lim,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1010,전상용,Sangyong Jon,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1011,정원석,Won-Suk Chung,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1012,조성익,Sung Ik,KAIST,KAIST 생명과학과,졸업생 정보 없음
+P1004,김현우,Hyeonwoo Kim,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
+P1005,김호민,Ho Min Kim,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
+P1006,이규리,Gyu Rie Lee,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
+P1007,이승희,Seung-Hee Lee,KAIST,KAIST 생명과학과,논문 프로필 없음; 연구실 홈페이지 못 찾음
+P1008,이흥규,Heung Kyu Lee,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
+P1010,전상용,Sangyong Jon,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
+P1011,정원석,Won-Suk Chung,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
+P1012,조성익,Sung Ik,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
 P1013,한진희,Jin-Hee Han,KAIST,KAIST 생명과학과,졸업생 정보 없음
-P1014,허원도,Won Do Heo,KAIST,KAIST 생명과학과,졸업생 정보 없음
+P1014,허원도,Won Do Heo,KAIST,KAIST 생명과학과,연구실 홈페이지 못 찾음
 P1015,홍인기,Ingie Hong,KAIST,KAIST 생명과학과,졸업생 정보 없음
 P1018,박계명,Kyemyung Park,UNIST,바이오메디컬공학과,졸업생 정보 없음
 P1019,박종남,Jongnam Park,UNIST,바이오메디컬공학과,졸업생 정보 없음
 P1020,박찬영,Chan Young Park,UNIST,바이오메디컬공학과,졸업생 정보 없음
 P1021,임민혁,Min Hyuk Lim,UNIST,바이오메디컬공학과,졸업생 정보 없음
-P1023,김영삼,Yung Sam Kim,UNIST,BIO,졸업생 정보 없음
-P1024,민두영,Duyoung Min,UNIST,BIO,졸업생 정보 없음
-P1026,,Hosuk Sean Lee,Sogang University,생명과학,졸업생 정보 없음
+P1026,,Hosuk Sean Lee,Sogang University,생명과학,연구실 홈페이지 못 찾음
 P1027,박현성,Hyunsung Park,University of Seoul,전임교수,졸업생 정보 없음
 P1028,유권열,Kwon‐Yul Ryu,University of Seoul,전임교수,졸업생 정보 없음
 P1030,황홍익,Hongik Hwang,University of Seoul,전임교수,졸업생 정보 없음
@@ -909,7 +906,7 @@ P1087,박범진,Bum–Jin Park,Chungnam National University,농업생명과학�
 P1088,박병배,Byung Bae Park,Chungnam National University,농업생명과학대학,졸업생 정보 없음
 P1089,이동현,Donghyeon Lee,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
 P1090,한정수,Jeongsu Han,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
-P1091,용해인,Haein Yong,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
+P1091,용해인,Haein Yong,Chungnam National University,농업생명과학대학,졸업생 정보 없음
 P1092,함지연,Jiyeon Ham,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
 P1093,임다정,Dajeong Lim,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
 P1094,정성훈,Sunghoon Jung,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
@@ -927,8 +924,8 @@ P1105,이왕희,Wang-Hui Lee,Chungnam National University,농업생명과학대�
 P1106,이대현,Dae-Hyeon Lee,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
 P1107,한석호,Suk-Ho Han,Chungnam National University,농업생명과학대학,연구실 홈페이지 못 찾음
 P1108,김준범,June‐Bum Kim,Eulji University,의예과,졸업생 정보 없음
-P1109,최윤식,Yun-Sik Choi,Kyungsung University,약학대학,연구실 홈페이지 못 찾음
-P1110,이현지,Hyunji Lee,Kyungsung University,약학대학,연구실 홈페이지 못 찾음
+P1109,최윤식,Yun-Sik Choi,Kyungsung University,약학대학,졸업생 정보 없음
+P1110,이현지,Hyunji Lee,Kyungsung University,약학대학,졸업생 정보 없음
 P1111,서지영,Ji Young Seo,Eulji University,의예과,졸업생 정보 없음
 P1112,이은혜,Eun Hye Lee,Eulji University,의예과,졸업생 정보 없음
 P1113,강민정,Min‐Jung Kang,Korea Institute of Science and Technology,,연구실 홈페이지 못 찾음
@@ -2635,6 +2632,7 @@ P2870,유용상,,Korea University,바이오의공학부,연구실 페이지 미�
 P2871,윤대성,,Korea University,바이오의공학부,연구실 페이지 미확인
 P2872,윤명근,,Korea University,바이오의공학부,논문 프로필 없음; 연구실 페이지 미확인
 P2873,이규백,,Korea University,바이오의공학부,연구실 페이지 미확인
+P2875,정아람,Aram J. Chung,Korea University,바이오의공학부,졸업생 정보 없음
 P2876,정하욱,,Korea University,바이오의공학부,논문 프로필 없음; 연구실 페이지 미확인
 P2877,정호상,,Korea University,바이오의공학부,연구실 페이지 미확인
 P2878,천홍구,,Korea University,바이오의공학부,논문 프로필 없음; 연구실 페이지 미확인
@@ -2647,7 +2645,6 @@ P2889,신석민,Seokmin Shin,Seoul National University,화학부,졸업생 정�
 P2892,이현우,Hyun-Woo Rhee,Seoul National University,화학부,졸업생 정보 없음
 P2894,정택동,Taek Dong Chung,Seoul National University,화학부,졸업생 정보 없음
 P2896,홍병희,Byung Hee Hong,Seoul National University,화학부,졸업생 정보 없음
-P2898,김민성,Min‐Sung Kim,POSTECH,Department of Life Sciences; 합성생물학전공,졸업생 정보 없음
 P2902,이석찬,,Sungkyunkwan University,융합생명공학과,연구실 페이지 미확인
 P2903,권대혁,,Sungkyunkwan University,융합생명공학과,논문 프로필 없음; 연구실 페이지 미확인
 P2904,윤기정,,Sungkyunkwan University,융합생명공학과,논문 프로필 없음; 연구실 페이지 미확인
@@ -2795,10 +2792,14 @@ P3053,박은영,Eunyeong Park,KAIST,바이오및뇌공학과,졸업생 정보 �
 P3054,박제균,Je-Kyun Park,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3056,백민준,Min-Jun Baek,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3057,손성민,Sungmin Son,KAIST,바이오및뇌공학과,졸업생 정보 없음
+P3058,이관수,Kwan Soo Lee,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3059,이도헌,Doheon Lee,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3060,이혜선,,KAIST,바이오및뇌공학과,논문 프로필 없음; 졸업생 정보 없음
 P3061,장무석,Mooseok Jang,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3063,정아인,Ain Chung,KAIST,바이오및뇌공학과,졸업생 정보 없음
+P3064,정용,Yong Jeong,KAIST,바이오및뇌공학과,졸업생 정보 없음
+P3065,조광현,Kwang-Hyun Cho,KAIST,바이오및뇌공학과,졸업생 정보 없음
+P3066,최명철,Myung Chul Choi,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3068,하경호,Kyoung-Ho Ha,KAIST,바이오및뇌공학과,졸업생 정보 없음
 P3073,박지민,Jimin Park,KAIST,생명화학공학과,졸업생 정보 없음
 P3075,이진우,Jinwoo Lee,KAIST,,논문 프로필 없음; 졸업생 정보 없음
@@ -2808,6 +2809,7 @@ P3078,류성언,Seong Eon Ryu,Hanyang University,생명공학과,졸업생 정�
 P3079,윤채옥,Chae-Ok Yun,Hanyang University,생명공학과,졸업생 정보 없음
 P3083,임태연,Taiyoun Rhim,Hanyang University,생명공학과,졸업생 정보 없음
 P3084,신흥수,Heungsoo Shin,Hanyang University,생명공학과,졸업생 정보 없음
+P3085,이동윤,Dong Yun Lee,Hanyang University,생명공학과,졸업생 정보 없음
 P3087,김기수,Ki Su Kim,Hanyang University,생명공학과,연구실 홈페이지 못 찾음
 P3088,고지훈,Jihoon Ko,Hanyang University,생명공학과,졸업생 정보 없음
 P3089,김용희,Yong-Hee Kim,Hanyang University,생명공학과,졸업생 정보 없음

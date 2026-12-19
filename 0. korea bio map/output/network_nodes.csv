@@ -54,7 +54,7 @@ P0057,구자록,Ja-Lok Ku,Seoul National University,Graduate School of Biomedica
 P0058,권오빈,Obin Kwon,Seoul National University,Graduate School of Biomedical Sciences,Physiology,A5071455227,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=3&sc=y,0000-0002-3702-7202,verified,,3,0,0,0,0,3
 P0060,권용태,Yong Tae Kwon,Seoul National University,Graduate School of Biomedical Sciences,Molecular Biology,A5032827509;A5045191700;A5105300396,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=5&sc=y,0000-0002-8115-3150,verified,,9,0,0,0,0,9
 P0062,박상민,,Seoul National University,Graduate School of Biomedical Sciences,,,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=16&sc=y,0009-0000-2066-3096,verified,,0,0,0,0,0,0
-P0063,박성준,Seongjun Park,Seoul National University,Graduate School of Biomedical Sciences; Bioengineering,Materials Chemistry,A5100777271;A5017942353;A5122170080,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=70&sc=y,0000-0002-1981-9628,verified,,8,0,0,0,0,8
+P0063,박성준,Seongjun Park,Seoul National University,Graduate School of Biomedical Sciences; Bioengineering,Materials Chemistry,A5100777271;A5017942353;A5122170080,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=70&sc=y,0000-0002-1981-9628,verified,,9,0,0,0,0,9
 P0064,박정환,Jeong Hwan Park,Seoul National University,Graduate School of Biomedical Sciences,Epidemiology,A5100625452,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=67&sc=y,0000-0003-4522-9928,probable,,8,0,0,0,0,8
 P0065,방예지,Ye-Ji Bang,Seoul National University,Graduate School of Biomedical Sciences,Endocrinology,A5033060813,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=65&sc=y,0000-0003-4009-0824,verified,,2,0,0,0,0,2
 P0066,배상수,Sangsu Bae,Seoul National University,Graduate School of Biomedical Sciences,Molecular Biology,A5058387827;A5102523296;A5137650360,http://biomed.snu.ac.kr/research-faculty/faculty?mode=view&profidx=63&sc=y,0000-0003-3615-8566,verified,,22,0,0,0,0,22
@@ -678,7 +678,7 @@ P0742,정유성,Yousung Jung,Seoul National University,Chemical and Biological E
 P0743,정인,In Chung,Seoul National University,Chemical and Biological Engineering,고체화학 / 재료설계,A5064955538;A5122850699,http://inchung.snu.ac.kr/,0000-0001-6274-3369,verified,,4,0,0,0,0,4
 P0744,최장욱,Jang Wook Choi,Seoul National University,Chemical and Biological Engineering,전기화학 및 에너지공학,A5091329617;A5003256949,https://mest.snu.ac.kr/,0000-0001-8783-0901,verified,,4,0,0,0,0,4
 P0745,한지숙,Ji-Sook Hahn,Seoul National University,Chemical and Biological Engineering,미생물공학 및 합성생물학,A5023801774,https://cbe.snu.ac.kr/cbe/pgm/professorMng/list.do?menuNo=300015&profCate=66,,,,12,0,0,0,0,12
-P0746,현택환,Taeghwan Hyeon,Seoul National University,Chemical and Biological Engineering,기능성 무기 나노소재,A5025901845,https://nanomat.snu.ac.kr/,0000-0001-5959-6257,confirmed,,42,2,0,0,0,62
+P0746,현택환,Taeghwan Hyeon,Seoul National University,Chemical and Biological Engineering,기능성 무기 나노소재,A5025901845,https://nanomat.snu.ac.kr/,0000-0001-5959-6257,confirmed,,43,2,0,0,0,63
 P0747,홍무선,Moo Sun Hong,Seoul National University,Chemical and Biological Engineering,공정시스템 및 첨단제조공정,A5058991274,https://cbe.snu.ac.kr/cbe/pgm/professorMng/list.do?menuNo=300015&profCate=66,0000-0003-2274-5030,verified,,0,0,0,0,0,0
 P0748,황석연,,Seoul National University,Chemical and Biological Engineering,생체모사 소재 및 줄기세포공학,A5075710060,http://bmsce.snu.ac.kr/,0000-0003-3735-7727,verified,,20,0,0,0,0,20
 P0749,강찬희,Chanhee Kang,Seoul National University,School of Biological Sciences,스트레스 반응 및 노화,A5079132836,http://biosci.snu.ac.kr/kanglab,0000-0003-4350-5706,verified,,8,0,0,0,0,8
@@ -2446,7 +2446,7 @@ P2524,,Jaeseong Oh,Jeju National University,,"Endocrinology, Diabetes and Metabo
 P2525,김명철,Myung‐Chul Kim,Jeju National University,,Pulmonary and Respiratory Medicine,A5031160768,https://openalex.org/A5031160768,0000-0003-3389-1244,openalex_institution,,2,0,0,0,0,2
 P2526,,Heung Up Kim,Jeju National University,,Surgery,A5024288086,https://openalex.org/A5024288086,0000-0003-4827-2358,openalex_institution,,19,0,0,0,0,19
 P2527,,Sa‐Yoon Kang,Jeju National University,,Neurology,A5038313212,https://openalex.org/A5038313212,0000-0001-6755-089X,openalex_institution,,14,0,1,0,0,15
-P2528,박성민,Sung‐Min Park,POSTECH,Department of Mechanical Engineering,Biomedical Engineering,A5100400974,https://openalex.org/A5100400974,0000-0002-8359-8110,openalex_institution,,14,0,0,0,0,14
+P2528,박성민,Sung‐Min Park,POSTECH,Department of Mechanical Engineering,Biomedical Engineering,A5100400974,https://openalex.org/A5100400974,0000-0002-8359-8110,openalex_institution,,15,0,0,0,0,15
 P2529,류성호,Sung Ho Ryu,POSTECH,Department of Life Sciences,Molecular Biology,A5086899824,https://openalex.org/A5086899824,0000-0003-0913-3048,openalex_institution,,28,1,0,0,0,38
 P2530,김철홍,Chulhong Kim,POSTECH,Department of Mechanical Engineering,Biomedical Engineering,A5091718941,https://openalex.org/A5091718941,0000-0001-7249-1257,openalex_institution,,21,0,0,0,0,21
 P2531,조동우,Dong‐Woo Cho,POSTECH,Department of Mechanical Engineering,Biomedical Engineering,A5013808012,https://openalex.org/A5013808012,0000-0001-5869-4330,openalex_institution,,16,0,0,1,0,19
@@ -2713,7 +2713,7 @@ P2801,임용택,Yong Taik Lim,Sungkyunkwan University,나노공학과,Immunology
 P2802,강승균,,Seoul National University,바이오엔지니어링 협동과정,Electrical and Electronic Engineering,A5082059052,,,manual,,6,0,0,0,0,6
 P2803,강준호,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2804,강홍기,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
-P2805,고승환,,Seoul National University,바이오엔지니어링 협동과정,Electrical and Electronic Engineering,A5006823975,,,manual,,11,0,0,0,0,11
+P2805,고승환,,Seoul National University,바이오엔지니어링 협동과정,Electrical and Electronic Engineering,A5006823975,,,manual,,12,0,0,0,0,12
 P2806,권성훈,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2807,김경수,,Seoul National University,바이오엔지니어링 협동과정,Otorhinolaryngology,A5040980904,,,manual,,9,0,0,0,0,9
 P2808,김도년,,Seoul National University,바이오엔지니어링 협동과정,Molecular Biology,A5043035019,,,manual,,4,1,0,0,0,14
@@ -2735,7 +2735,7 @@ P2823,오세일,,Seoul National University,바이오엔지니어링 협동과정
 P2824,윤형진,,Seoul National University,바이오엔지니어링 협동과정,Nephrology,A5080473137,,,manual,,2,0,0,0,0,2
 P2825,이경호,,Seoul National University,바이오엔지니어링 협동과정,Oncology,A5100763487,,,manual,,10,0,0,0,0,10
 P2826,이규언,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
-P2827,이동헌,,Seoul National University,바이오엔지니어링 협동과정,Health Informatics,A5100436257,,,manual,,1,0,0,0,0,1
+P2827,이동헌,,Seoul National University,바이오엔지니어링 협동과정,Artificial Intelligence,A5100436257,,,manual,,1,0,0,0,0,1
 P2828,이상훈,,Seoul National University,바이오엔지니어링 협동과정,,,,,manual,,0,0,0,0,0,0
 P2829,이시욱,,Seoul National University,바이오엔지니어링 협동과정,Cell Biology,A5016945407,,,manual,,0,0,0,0,0,0
 P2830,최진욱,,Seoul National University,바이오엔지니어링 협동과정,Periodontics,A5057697189,,,manual,,0,0,0,0,0,0
@@ -3106,3 +3106,4 @@ P3195,정인경,Inkyung Jung,KAIST,KAIST 생명과학과,Molecular Biology,A5080
 P3196,조원기,Won-Ki Cho,KAIST,KAIST 생명과학과,Molecular Biology,A5089223715,https://bio.kaist.ac.kr/index.do?menuSeq=2767,0000-0001-9336-0686,probable,,2,0,0,0,0,2
 P3197,유희찬,Hee Chan Yoo,Chung-Ang University,규제약학과,Molecular Biology,A5114034368,https://pharm.cau.ac.kr/professor/?p_pfno=140,0000-0003-0554-3592,probable,,10,0,1,0,0,11
 P3198,유교상,Kyo-Sang Yoo,Eulji University,의예과; 병리학 (병리학 및 분자의학교실); 신경과학교실,Gastroenterology,A5124303891,https://medicine.eulji.ac.kr/?menuno=3416&id=9620&type=F&gubun=view,0000-0002-0614-5695,probable,,0,0,0,0,0,0
+P3199,손희수,Hee Su Sohn,Sejong University,,,,http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A,,alumni_page,,0,0,0,0,0,0

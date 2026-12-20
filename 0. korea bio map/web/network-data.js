@@ -83,7 +83,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bmie.snu.ac.kr/lab-members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -99,10 +99,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 4951,
+        "citations": 4967,
         "h_index": 40,
         "recent_papers": 35,
-        "recent_citations": 2716
+        "recent_citations": 2725
       }
     },
     {
@@ -195,7 +195,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://seolab.snu.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -211,10 +211,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 3846,
+        "citations": 3863,
         "h_index": 37,
         "recent_papers": 34,
-        "recent_citations": 1968
+        "recent_citations": 1976
       }
     },
     {
@@ -303,7 +303,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cgt.snu.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -319,10 +319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 11173,
+        "citations": 11204,
         "h_index": 20,
         "recent_papers": 14,
-        "recent_citations": 6653
+        "recent_citations": 6674
       }
     },
     {
@@ -390,7 +390,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -461,10 +461,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2340,
+        "citations": 2347,
         "h_index": 27,
         "recent_papers": 40,
-        "recent_citations": 1586
+        "recent_citations": 1592
       }
     },
     {
@@ -516,10 +516,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 272,
-        "citations": 5250,
-        "h_index": 39,
+        "citations": 5278,
+        "h_index": 40,
         "recent_papers": 77,
-        "recent_citations": 2596
+        "recent_citations": 2614
       }
     },
     {
@@ -608,7 +608,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://scte.snu.ac.kr/index.php?hCode=STAFF_LIST&gubun=A",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -624,10 +624,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 925,
-        "citations": 39855,
+        "citations": 39969,
         "h_index": 102,
         "recent_papers": 52,
-        "recent_citations": 10076
+        "recent_citations": 10109
       }
     },
     {
@@ -676,10 +676,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 35,
-        "citations": 1630,
+        "citations": 1636,
         "h_index": 21,
         "recent_papers": 10,
-        "recent_citations": 851
+        "recent_citations": 853
       }
     },
     {
@@ -730,10 +730,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 476,
+        "citations": 478,
         "h_index": 13,
         "recent_papers": 15,
-        "recent_citations": 451
+        "recent_citations": 453
       }
     },
     {
@@ -781,10 +781,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1915,
+        "citations": 1923,
         "h_index": 26,
         "recent_papers": 30,
-        "recent_citations": 1366
+        "recent_citations": 1373
       }
     },
     {
@@ -835,11 +835,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 83,
-        "citations": 4336,
+        "papers": 84,
+        "citations": 4359,
         "h_index": 42,
-        "recent_papers": 28,
-        "recent_citations": 2137
+        "recent_papers": 29,
+        "recent_citations": 2149
       }
     },
     {
@@ -890,10 +890,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 421,
-        "citations": 10116,
+        "citations": 10169,
         "h_index": 52,
         "recent_papers": 261,
-        "recent_citations": 8613
+        "recent_citations": 8662
       }
     },
     {
@@ -979,7 +979,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://sites.google.com/view/immunoinformatics-lab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -995,10 +995,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 312,
-        "citations": 10252,
+        "citations": 10291,
         "h_index": 45,
         "recent_papers": 46,
-        "recent_citations": 3736
+        "recent_citations": 3750
       }
     },
     {
@@ -1050,10 +1050,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 246,
-        "citations": 5695,
-        "h_index": 40,
+        "citations": 5711,
+        "h_index": 41,
         "recent_papers": 31,
-        "recent_citations": 1779
+        "recent_citations": 1783
       }
     },
     {
@@ -1102,10 +1102,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 1759,
+        "citations": 1766,
         "h_index": 21,
         "recent_papers": 8,
-        "recent_citations": 961
+        "recent_citations": 963
       }
     },
     {
@@ -1156,10 +1156,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 1839,
+        "citations": 1846,
         "h_index": 26,
         "recent_papers": 17,
-        "recent_citations": 872
+        "recent_citations": 877
       }
     },
     {
@@ -1209,7 +1209,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 618,
+        "citations": 619,
         "h_index": 14,
         "recent_papers": 10,
         "recent_citations": 309
@@ -1297,10 +1297,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 161,
-        "citations": 2677,
+        "citations": 2683,
         "h_index": 30,
         "recent_papers": 51,
-        "recent_citations": 1388
+        "recent_citations": 1393
       }
     },
     {
@@ -1352,10 +1352,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 293,
-        "citations": 12247,
+        "citations": 12293,
         "h_index": 61,
         "recent_papers": 43,
-        "recent_citations": 4574
+        "recent_citations": 4595
       }
     },
     {
@@ -1406,10 +1406,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 15857,
+        "citations": 15912,
         "h_index": 58,
         "recent_papers": 26,
-        "recent_citations": 4122
+        "recent_citations": 4141
       }
     },
     {
@@ -1460,10 +1460,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 197,
-        "citations": 10065,
+        "citations": 10109,
         "h_index": 51,
         "recent_papers": 24,
-        "recent_citations": 3320
+        "recent_citations": 3342
       }
     },
     {
@@ -1509,10 +1509,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 1235,
-        "h_index": 22,
+        "citations": 1239,
+        "h_index": 23,
         "recent_papers": 19,
-        "recent_citations": 699
+        "recent_citations": 702
       }
     },
     {
@@ -1564,10 +1564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 377,
-        "citations": 13315,
+        "citations": 13366,
         "h_index": 64,
         "recent_papers": 37,
-        "recent_citations": 4125
+        "recent_citations": 4144
       }
     },
     {
@@ -1624,7 +1624,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/abdlab/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -1640,10 +1640,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 8490,
+        "citations": 8520,
         "h_index": 54,
         "recent_papers": 38,
-        "recent_citations": 4758
+        "recent_citations": 4784
       }
     },
     {
@@ -1691,10 +1691,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 1448,
+        "citations": 1456,
         "h_index": 12,
         "recent_papers": 3,
-        "recent_citations": 594
+        "recent_citations": 597
       }
     },
     {
@@ -1746,10 +1746,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 437,
-        "citations": 29111,
+        "citations": 29233,
         "h_index": 74,
         "recent_papers": 90,
-        "recent_citations": 14899
+        "recent_citations": 14979
       }
     },
     {
@@ -1834,10 +1834,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 387,
-        "citations": 13247,
+        "citations": 13324,
         "h_index": 59,
         "recent_papers": 74,
-        "recent_citations": 6270
+        "recent_citations": 6321
       }
     },
     {
@@ -1888,10 +1888,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 793,
+        "citations": 795,
         "h_index": 13,
         "recent_papers": 4,
-        "recent_citations": 383
+        "recent_citations": 384
       }
     },
     {
@@ -1915,15 +1915,15 @@ window.KOREA_BIO_MAP = {
         "cysteine metabolism",
         "coenzyme Q10",
         "cysteine",
+        "Ubiquinone",
         "redox biomarkers",
         "non-small cell lung cancer",
-        "subcellular fractionation",
-        "lipid peroxidation"
+        "subcellular fractionation"
       ],
       "techniques": [
         "대사체·지질체",
-        "CAR-T·입양세포치료",
         "질량분석",
+        "CAR-T·입양세포치료",
         "유전자변형 마우스",
         "줄기세포·iPSC"
       ],
@@ -1943,10 +1943,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 3045,
+        "citations": 3054,
         "h_index": 27,
         "recent_papers": 28,
-        "recent_citations": 2225
+        "recent_citations": 2234
       }
     },
     {
@@ -1997,10 +1997,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 2468,
-        "h_index": 22,
+        "citations": 2475,
+        "h_index": 23,
         "recent_papers": 16,
-        "recent_citations": 1508
+        "recent_citations": 1513
       }
     },
     {
@@ -2051,10 +2051,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 183,
-        "citations": 10371,
+        "citations": 10412,
         "h_index": 57,
         "recent_papers": 20,
-        "recent_citations": 4348
+        "recent_citations": 4373
       }
     },
     {
@@ -2102,10 +2102,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1283,
+        "citations": 1285,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 802
+        "recent_citations": 804
       }
     },
     {
@@ -2156,10 +2156,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 3808,
-        "h_index": 33,
+        "citations": 3823,
+        "h_index": 34,
         "recent_papers": 42,
-        "recent_citations": 1769
+        "recent_citations": 1780
       }
     },
     {
@@ -2210,10 +2210,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 4259,
+        "citations": 4277,
         "h_index": 34,
         "recent_papers": 19,
-        "recent_citations": 722
+        "recent_citations": 724
       }
     },
     {
@@ -2251,39 +2251,44 @@ window.KOREA_BIO_MAP = {
       ],
       "department": "College of Pharmacy",
       "lab": {
-        "alumni": 7.0,
-        "phd_graduates": 2.0,
-        "ms_graduates": 0.0,
+        "alumni": 109.0,
+        "phd_graduates": 21.0,
+        "ms_graduates": 82.0,
         "postdoc_alumni": 3.0,
         "phd_years_est": 0.0,
         "integrated_years_est": 0.0,
         "ms_years_est": 0.0,
         "stay_years": 3.5,
         "stay_years_est": 1.0,
-        "students_with_papers": 1.0,
-        "papers_per_student": 0.0,
-        "first_author_per_student": 0.0,
+        "students_with_papers": 102.0,
+        "papers_per_student": 1.6,
+        "first_author_per_student": 0.5,
+        "fwci_median": 0.5,
+        "top10_share": 0.1,
         "careers": {
-          "faculty": 1,
+          "faculty": 2,
           "postdoc": 0,
           "industry": 0,
           "hospital": 0,
           "institute": 0,
           "study": 0,
-          "other": 6
+          "other": 27
         },
+        "top_journals": "Cancer Research; Breast Cancer Research; Frontiers in Oncology",
         "recent": {
-          "alumni": 1.0,
-          "phd_graduates": 1.0,
-          "ms_graduates": 0.0,
+          "alumni": 67.0,
+          "phd_graduates": 8.0,
+          "ms_graduates": 59.0,
           "postdoc_alumni": 0.0,
           "phd_years_est": 0.0,
           "integrated_years_est": 0.0,
           "ms_years_est": 0.0,
           "stay_years_est": 0.0,
-          "students_with_papers": 1.0,
-          "papers_per_student": 0.0,
-          "first_author_per_student": 0.0,
+          "students_with_papers": 67.0,
+          "papers_per_student": 1.6,
+          "first_author_per_student": 0.5,
+          "fwci_median": 0.4,
+          "top10_share": 0.06,
           "careers": {
             "faculty": 0,
             "postdoc": 0,
@@ -2292,11 +2297,12 @@ window.KOREA_BIO_MAP = {
             "institute": 0,
             "study": 0,
             "other": 1
-          }
+          },
+          "top_journals": "Cancer Research; Breast Cancer Research; Journal for ImmunoTherapy of Cancer"
         },
         "alumni_url": "https://molpathlab.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-0896-718X",
       "retired": false,
@@ -2312,10 +2318,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 202,
-        "citations": 10715,
+        "citations": 10750,
         "h_index": 54,
         "recent_papers": 35,
-        "recent_citations": 4022
+        "recent_citations": 4043
       }
     },
     {
@@ -2367,10 +2373,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 9492,
+        "citations": 9520,
         "h_index": 25,
         "recent_papers": 18,
-        "recent_citations": 2754
+        "recent_citations": 2766
       }
     },
     {
@@ -2420,11 +2426,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 602,
-        "citations": 21836,
+        "papers": 604,
+        "citations": 21924,
         "h_index": 54,
-        "recent_papers": 102,
-        "recent_citations": 7732
+        "recent_papers": 104,
+        "recent_citations": 7800
       }
     },
     {
@@ -2475,10 +2481,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 3156,
+        "citations": 3191,
         "h_index": 31,
         "recent_papers": 39,
-        "recent_citations": 1484
+        "recent_citations": 1515
       }
     },
     {
@@ -2529,10 +2535,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 7131,
+        "citations": 7174,
         "h_index": 42,
         "recent_papers": 21,
-        "recent_citations": 2436
+        "recent_citations": 2456
       }
     },
     {
@@ -2677,10 +2683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 2,
-        "citations": 80,
+        "citations": 81,
         "h_index": 2,
         "recent_papers": 0,
-        "recent_citations": 62
+        "recent_citations": 63
       }
     },
     {
@@ -2764,7 +2770,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 4.2,
         "first_author_per_student": 0.5,
         "fwci_median": 1.0,
-        "top10_share": 0.15,
+        "top10_share": 0.19,
         "careers": {
           "faculty": 0,
           "postdoc": 0,
@@ -2804,7 +2810,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bedds.snu.ac.kr/alumni.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-8093-043X",
       "retired": false,
@@ -2820,10 +2826,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 248,
-        "citations": 7958,
+        "citations": 8000,
         "h_index": 48,
         "recent_papers": 44,
-        "recent_citations": 3669
+        "recent_citations": 3699
       }
     },
     {
@@ -2877,7 +2883,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bama.snu.ac.kr/members/current",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0009-0000-2403-6241",
       "retired": false,
@@ -2945,10 +2951,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 3573,
+        "citations": 3605,
         "h_index": 25,
         "recent_papers": 11,
-        "recent_citations": 2299
+        "recent_citations": 2328
       }
     },
     {
@@ -2994,7 +3000,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 6,
-        "citations": 313,
+        "citations": 315,
         "h_index": 3,
         "recent_papers": 2,
         "recent_citations": 34
@@ -3048,10 +3054,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 279,
-        "citations": 9413,
+        "citations": 9474,
         "h_index": 47,
         "recent_papers": 43,
-        "recent_citations": 3382
+        "recent_citations": 3421
       }
     },
     {
@@ -3144,7 +3150,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://chahj72.wixsite.com/snucsl/blank-2",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-9277-2662",
       "retired": false,
@@ -3160,10 +3166,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 3579,
+        "citations": 3590,
         "h_index": 34,
         "recent_papers": 36,
-        "recent_citations": 1488
+        "recent_citations": 1495
       }
     },
     {
@@ -3213,11 +3219,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 256,
-        "citations": 9692,
+        "papers": 258,
+        "citations": 9718,
         "h_index": 39,
-        "recent_papers": 68,
-        "recent_citations": 3684
+        "recent_papers": 70,
+        "recent_citations": 3702
       }
     },
     {
@@ -3306,7 +3312,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://obinkwonlab.wixsite.com/website/personnel",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3702-7202",
       "retired": false,
@@ -3322,10 +3328,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1794,
+        "citations": 1809,
         "h_index": 22,
         "recent_papers": 20,
-        "recent_citations": 1194
+        "recent_citations": 1209
       }
     },
     {
@@ -3376,10 +3382,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 1009,
-        "citations": 22342,
+        "citations": 22450,
         "h_index": 57,
         "recent_papers": 294,
-        "recent_citations": 10001
+        "recent_citations": 10071
       }
     },
     {
@@ -3469,7 +3475,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-1981-9628",
       "retired": false,
@@ -3485,10 +3491,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 15072,
+        "citations": 15154,
         "h_index": 37,
         "recent_papers": 100,
-        "recent_citations": 12706
+        "recent_citations": 12778
       }
     },
     {
@@ -3540,10 +3546,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 4085,
+        "citations": 4096,
         "h_index": 31,
         "recent_papers": 51,
-        "recent_citations": 2761
+        "recent_citations": 2772
       }
     },
     {
@@ -3598,7 +3604,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.banglab.org/team-3",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-4009-0824",
       "retired": false,
@@ -3614,10 +3620,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 17,
-        "citations": 567,
+        "citations": 569,
         "h_index": 13,
         "recent_papers": 7,
-        "recent_citations": 401
+        "recent_citations": 403
       }
     },
     {
@@ -3670,7 +3676,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 4.7,
         "first_author_per_student": 0.5,
         "fwci_median": 1.2,
-        "top10_share": 0.35,
+        "top10_share": 0.37,
         "careers": {
           "faculty": 7,
           "postdoc": 3,
@@ -3698,7 +3704,7 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 6.2,
           "first_author_per_student": 0.6,
           "fwci_median": 1.2,
-          "top10_share": 0.34,
+          "top10_share": 0.36,
           "careers": {
             "faculty": 5,
             "postdoc": 3,
@@ -3712,7 +3718,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/baelab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3615-8566",
       "retired": false,
@@ -3728,10 +3734,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 244,
-        "citations": 23647,
+        "citations": 23824,
         "h_index": 42,
         "recent_papers": 92,
-        "recent_citations": 13183
+        "recent_citations": 13316
       }
     },
     {
@@ -3782,10 +3788,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 5936,
+        "citations": 5958,
         "h_index": 38,
         "recent_papers": 37,
-        "recent_citations": 2842
+        "recent_citations": 2858
       }
     },
     {
@@ -3836,10 +3842,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 4990,
+        "citations": 5011,
         "h_index": 33,
         "recent_papers": 17,
-        "recent_citations": 1214
+        "recent_citations": 1222
       }
     },
     {
@@ -3863,8 +3869,8 @@ window.KOREA_BIO_MAP = {
         "Fluorescence Resonance Energy Transfer",
         "Immunological Synapses",
         "Biosensing Techniques",
+        "fluorescent protein biosensors",
         "immunological synapse",
-        "genetically encoded biosensors",
         "bimolecular fluorescence complementation",
         "mutant huntingtin"
       ],
@@ -3891,10 +3897,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 2277,
+        "citations": 2292,
         "h_index": 24,
         "recent_papers": 15,
-        "recent_citations": 1027
+        "recent_citations": 1037
       }
     },
     {
@@ -3948,7 +3954,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.yeomlab.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5332-2658",
       "retired": false,
@@ -3964,10 +3970,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1342,
+        "citations": 1348,
         "h_index": 20,
         "recent_papers": 13,
-        "recent_citations": 577
+        "recent_citations": 580
       }
     },
     {
@@ -4017,10 +4023,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 2613,
+        "citations": 2619,
         "h_index": 18,
         "recent_papers": 17,
-        "recent_citations": 1775
+        "recent_citations": 1778
       }
     },
     {
@@ -4072,10 +4078,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 234,
-        "citations": 10160,
+        "citations": 10186,
         "h_index": 54,
         "recent_papers": 33,
-        "recent_citations": 4007
+        "recent_citations": 4027
       }
     },
     {
@@ -4132,7 +4138,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://nfi0829snu.wixsite.com/nfisnu/blank-4",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3446-7288",
       "retired": false,
@@ -4148,10 +4154,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 4939,
+        "citations": 4949,
         "h_index": 37,
         "recent_papers": 24,
-        "recent_citations": 1554
+        "recent_citations": 1557
       }
     },
     {
@@ -4202,10 +4208,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 13935,
-        "h_index": 40,
+        "citations": 13970,
+        "h_index": 41,
         "recent_papers": 9,
-        "recent_citations": 3010
+        "recent_citations": 3022
       }
     },
     {
@@ -4256,7 +4262,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 4.0,
         "papers_per_student": 2.2,
         "first_author_per_student": 0.0,
-        "fwci_median": 3.6,
+        "fwci_median": 3.8,
         "top10_share": 0.22,
         "careers": {
           "faculty": 0,
@@ -4281,7 +4287,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 4.0,
           "papers_per_student": 2.2,
           "first_author_per_student": 0.0,
-          "fwci_median": 3.6,
+          "fwci_median": 3.8,
           "top10_share": 0.22,
           "careers": {
             "faculty": 0,
@@ -4295,7 +4301,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.junglab.snu.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-2199-5292",
       "retired": false,
@@ -4311,10 +4317,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 5146,
+        "citations": 5161,
         "h_index": 29,
         "recent_papers": 13,
-        "recent_citations": 2631
+        "recent_citations": 2645
       }
     },
     {
@@ -4366,10 +4372,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 246,
-        "citations": 14820,
+        "citations": 14856,
         "h_index": 69,
         "recent_papers": 25,
-        "recent_citations": 4781
+        "recent_citations": 4792
       }
     },
     {
@@ -4455,8 +4461,8 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "Feeding Behavior",
-        "hypothalamus",
         "satiation",
+        "hypothalamus",
         "Obesity",
         "eating behaviour",
         "GLP-1 receptor agonists",
@@ -4486,10 +4492,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 7712,
+        "citations": 7752,
         "h_index": 42,
         "recent_papers": 40,
-        "recent_citations": 3699
+        "recent_citations": 3729
       }
     },
     {
@@ -4576,7 +4582,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://apel.snu.ac.kr/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7217-979X",
       "retired": false,
@@ -4592,10 +4598,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 1634,
+        "citations": 1642,
         "h_index": 20,
         "recent_papers": 23,
-        "recent_citations": 879
+        "recent_citations": 884
       }
     },
     {
@@ -4646,10 +4652,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 535,
+        "citations": 540,
         "h_index": 9,
         "recent_papers": 8,
-        "recent_citations": 497
+        "recent_citations": 502
       }
     },
     {
@@ -4700,10 +4706,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 4019,
+        "citations": 4030,
         "h_index": 32,
         "recent_papers": 13,
-        "recent_citations": 1833
+        "recent_citations": 1837
       }
     },
     {
@@ -4835,7 +4841,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://chembio.yonsei.ac.kr/members/former-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0009-0006-9699-5832",
       "retired": false,
@@ -4851,10 +4857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 881,
+        "citations": 885,
         "h_index": 14,
         "recent_papers": 4,
-        "recent_citations": 334
+        "recent_citations": 337
       }
     },
     {
@@ -4902,7 +4908,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 0.0,
         "alumni_url": "https://cancernetworklab.imweb.me/Team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-8570-5098",
       "retired": false,
@@ -4918,10 +4924,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 218,
-        "citations": 8615,
+        "citations": 8639,
         "h_index": 50,
         "recent_papers": 15,
-        "recent_citations": 2179
+        "recent_citations": 2184
       }
     },
     {
@@ -4970,10 +4976,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 548,
+        "citations": 552,
         "h_index": 13,
         "recent_papers": 12,
-        "recent_citations": 347
+        "recent_citations": 350
       }
     },
     {
@@ -5020,10 +5026,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 1124,
+        "citations": 1126,
         "h_index": 17,
         "recent_papers": 40,
-        "recent_citations": 826
+        "recent_citations": 828
       }
     },
     {
@@ -5068,10 +5074,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 1067,
+        "citations": 1070,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 719
+        "recent_citations": 720
       }
     },
     {
@@ -5160,7 +5166,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://clarity.yonsei.ac.kr/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-8408-5907",
       "retired": false,
@@ -5176,10 +5182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 3070,
+        "citations": 3080,
         "h_index": 22,
         "recent_papers": 44,
-        "recent_citations": 1964
+        "recent_citations": 1974
       }
     },
     {
@@ -5229,10 +5235,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 2764,
+        "citations": 2769,
         "h_index": 19,
         "recent_papers": 7,
-        "recent_citations": 1812
+        "recent_citations": 1815
       }
     },
     {
@@ -5283,10 +5289,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 1977,
+        "citations": 2004,
         "h_index": 25,
         "recent_papers": 16,
-        "recent_citations": 1109
+        "recent_citations": 1131
       }
     },
     {
@@ -5309,10 +5315,10 @@ window.KOREA_BIO_MAP = {
         "EPAS1",
         "histological remission",
         "HIF-2α",
+        "CTRP",
         "Amino Acid Transport System ASC",
         "Çorum",
-        "cysteine deficiency",
-        "Reactome"
+        "cysteine deficiency"
       ],
       "techniques": [
         "면역조직화학",
@@ -5334,10 +5340,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 2107,
+        "citations": 2113,
         "h_index": 19,
         "recent_papers": 7,
-        "recent_citations": 1351
+        "recent_citations": 1353
       }
     },
     {
@@ -5385,10 +5391,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 362,
-        "citations": 9166,
+        "citations": 9216,
         "h_index": 34,
         "recent_papers": 102,
-        "recent_citations": 3706
+        "recent_citations": 3730
       }
     },
     {
@@ -5477,7 +5483,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.yonsei-hanlab.com/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3372-7575",
       "retired": false,
@@ -5493,10 +5499,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 6983,
+        "citations": 7000,
         "h_index": 41,
         "recent_papers": 12,
-        "recent_citations": 3450
+        "recent_citations": 3464
       }
     },
     {
@@ -5547,10 +5553,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 4352,
+        "citations": 4369,
         "h_index": 33,
         "recent_papers": 10,
-        "recent_citations": 1191
+        "recent_citations": 1200
       }
     },
     {
@@ -5649,10 +5655,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 1948,
+        "citations": 1953,
         "h_index": 20,
         "recent_papers": 12,
-        "recent_citations": 810
+        "recent_citations": 811
       }
     },
     {
@@ -5701,10 +5707,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 855,
+        "citations": 861,
         "h_index": 18,
         "recent_papers": 21,
-        "recent_citations": 532
+        "recent_citations": 537
       }
     },
     {
@@ -5756,10 +5762,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 3388,
+        "citations": 3411,
         "h_index": 23,
         "recent_papers": 13,
-        "recent_citations": 1434
+        "recent_citations": 1446
       }
     },
     {
@@ -5811,10 +5817,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 8721,
+        "citations": 8758,
         "h_index": 50,
         "recent_papers": 81,
-        "recent_citations": 7312
+        "recent_citations": 7340
       }
     },
     {
@@ -5865,7 +5871,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/envitox-ku/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0009-0003-5060-7126",
       "retired": false,
@@ -5996,7 +6002,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://klab.snu.ac.kr/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0009-0008-7314-3105",
       "retired": false,
@@ -6060,10 +6066,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 1690,
+        "citations": 1702,
         "h_index": 18,
         "recent_papers": 79,
-        "recent_citations": 1326
+        "recent_citations": 1338
       }
     },
     {
@@ -6097,7 +6103,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 22.0,
         "papers_per_student": 7.5,
         "first_author_per_student": 2.1,
-        "fwci_median": 1.6,
+        "fwci_median": 1.7,
         "top10_share": 0.42,
         "careers": {
           "faculty": 2,
@@ -6121,7 +6127,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 16.0,
           "papers_per_student": 8.2,
           "first_author_per_student": 2.5,
-          "fwci_median": 1.6,
+          "fwci_median": 1.7,
           "top10_share": 0.41,
           "careers": {
             "faculty": 0,
@@ -6136,7 +6142,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://drl.snu.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -6200,11 +6206,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 214,
-        "citations": 5419,
+        "papers": 213,
+        "citations": 5429,
         "h_index": 40,
-        "recent_papers": 60,
-        "recent_citations": 2337
+        "recent_papers": 59,
+        "recent_citations": 2345
       }
     },
     {
@@ -6256,10 +6262,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 283,
-        "citations": 12177,
-        "h_index": 51,
+        "citations": 12221,
+        "h_index": 52,
         "recent_papers": 56,
-        "recent_citations": 5111
+        "recent_citations": 5146
       }
     },
     {
@@ -6325,7 +6331,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ux.snu.ac.kr/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -6390,10 +6396,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 158,
+        "citations": 162,
         "h_index": 8,
         "recent_papers": 22,
-        "recent_citations": 134
+        "recent_citations": 138
       }
     },
     {
@@ -6489,10 +6495,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 240,
+        "citations": 246,
         "h_index": 8,
         "recent_papers": 13,
-        "recent_citations": 239
+        "recent_citations": 245
       }
     },
     {
@@ -6577,10 +6583,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 239,
-        "citations": 4625,
+        "citations": 4636,
         "h_index": 41,
         "recent_papers": 8,
-        "recent_citations": 1427
+        "recent_citations": 1434
       }
     },
     {
@@ -6708,10 +6714,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 1411,
+        "citations": 1416,
         "h_index": 19,
         "recent_papers": 30,
-        "recent_citations": 677
+        "recent_citations": 680
       }
     },
     {
@@ -6805,10 +6811,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 1285,
+        "citations": 1291,
         "h_index": 20,
         "recent_papers": 11,
-        "recent_citations": 573
+        "recent_citations": 579
       }
     },
     {
@@ -6876,7 +6882,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 167,
+        "citations": 168,
         "h_index": 6,
         "recent_papers": 0,
         "recent_citations": 79
@@ -6962,7 +6968,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://kanglab.weebly.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3707-4989",
       "retired": false,
@@ -6978,10 +6984,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1186,
+        "citations": 1190,
         "h_index": 20,
         "recent_papers": 17,
-        "recent_citations": 720
+        "recent_citations": 723
       }
     },
     {
@@ -7068,7 +7074,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/neurogenetics-skku/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5275-5662",
       "retired": false,
@@ -7084,10 +7090,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 6100,
+        "citations": 6259,
         "h_index": 33,
         "recent_papers": 10,
-        "recent_citations": 3050
+        "recent_citations": 3194
       }
     },
     {
@@ -7134,10 +7140,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 5349,
+        "citations": 5357,
         "h_index": 33,
         "recent_papers": 31,
-        "recent_citations": 1510
+        "recent_citations": 1515
       }
     },
     {
@@ -7189,10 +7195,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 2721,
+        "citations": 2729,
         "h_index": 20,
         "recent_papers": 15,
-        "recent_citations": 1456
+        "recent_citations": 1460
       }
     },
     {
@@ -7242,10 +7248,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 3843,
+        "citations": 3860,
         "h_index": 31,
         "recent_papers": 24,
-        "recent_citations": 2089
+        "recent_citations": 2100
       }
     },
     {
@@ -7296,10 +7302,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 3615,
+        "citations": 3648,
         "h_index": 15,
         "recent_papers": 36,
-        "recent_citations": 2484
+        "recent_citations": 2499
       }
     },
     {
@@ -7349,11 +7355,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 669,
-        "citations": 26784,
-        "h_index": 73,
-        "recent_papers": 137,
-        "recent_citations": 12900
+        "papers": 668,
+        "citations": 26861,
+        "h_index": 74,
+        "recent_papers": 136,
+        "recent_citations": 12962
       }
     },
     {
@@ -7400,10 +7406,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1490,
+        "citations": 1499,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 945
+        "recent_citations": 951
       }
     },
     {
@@ -7448,10 +7454,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 2516,
+        "citations": 2527,
         "h_index": 17,
         "recent_papers": 12,
-        "recent_citations": 1083
+        "recent_citations": 1093
       }
     },
     {
@@ -7501,10 +7507,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 1359,
+        "citations": 1367,
         "h_index": 20,
         "recent_papers": 15,
-        "recent_citations": 1062
+        "recent_citations": 1069
       }
     },
     {
@@ -7552,10 +7558,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 2690,
+        "citations": 2698,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 1387
+        "recent_citations": 1393
       }
     },
     {
@@ -7614,7 +7620,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://onbae.hanyang.ac.kr/front/laboratory/Alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-0583-2116",
       "retired": false,
@@ -7630,10 +7636,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 265,
-        "citations": 28217,
+        "citations": 28367,
         "h_index": 44,
         "recent_papers": 58,
-        "recent_citations": 13213
+        "recent_citations": 13325
       }
     },
     {
@@ -7684,11 +7690,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 17,
-        "citations": 1910,
+        "papers": 18,
+        "citations": 1920,
         "h_index": 19,
-        "recent_papers": 5,
-        "recent_citations": 953
+        "recent_papers": 6,
+        "recent_citations": 958
       }
     },
     {
@@ -7816,7 +7822,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://pmm.hanyang.ac.kr/front/laboratory/Alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3908-8698",
       "retired": false,
@@ -7832,10 +7838,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 2453,
+        "citations": 2469,
         "h_index": 19,
         "recent_papers": 10,
-        "recent_citations": 598
+        "recent_citations": 603
       }
     },
     {
@@ -7962,7 +7968,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 4.3,
         "first_author_per_student": 0.8,
         "fwci_median": 1.3,
-        "top10_share": 0.43,
+        "top10_share": 0.37,
         "careers": {
           "faculty": 0,
           "postdoc": 0,
@@ -7986,12 +7992,12 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 3.1,
           "first_author_per_student": 0.4,
           "fwci_median": 1.1,
-          "top10_share": 0.57,
-          "top_journals": "Theranostics; Biomedicine & Pharmacotherapy; Cell Biology and Toxicology"
+          "top10_share": 0.43,
+          "top_journals": "Theranostics; Cell Biology and Toxicology; Biomedicine & Pharmacotherapy"
         },
         "alumni_url": "http://hyim.hanyang.ac.kr/front/laboratory/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7945-3472",
       "retired": false,
@@ -8007,10 +8013,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1929,
+        "citations": 1934,
         "h_index": 26,
         "recent_papers": 9,
-        "recent_citations": 880
+        "recent_citations": 881
       }
     },
     {
@@ -8061,10 +8067,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 680,
-        "citations": 38182,
+        "citations": 38463,
         "h_index": 74,
         "recent_papers": 83,
-        "recent_citations": 15557
+        "recent_citations": 15781
       }
     },
     {
@@ -8196,10 +8202,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 2194,
+        "citations": 2200,
         "h_index": 27,
         "recent_papers": 21,
-        "recent_citations": 1150
+        "recent_citations": 1154
       }
     },
     {
@@ -8301,10 +8307,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 1600,
+        "citations": 1604,
         "h_index": 21,
         "recent_papers": 10,
-        "recent_citations": 732
+        "recent_citations": 734
       }
     },
     {
@@ -8356,10 +8362,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1256,
+        "citations": 1257,
         "h_index": 21,
         "recent_papers": 14,
-        "recent_citations": 676
+        "recent_citations": 677
       }
     },
     {
@@ -8410,10 +8416,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 168,
-        "citations": 10422,
+        "citations": 10498,
         "h_index": 32,
         "recent_papers": 40,
-        "recent_citations": 3546
+        "recent_citations": 3586
       }
     },
     {
@@ -8463,10 +8469,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 203,
+        "citations": 204,
         "h_index": 8,
         "recent_papers": 1,
-        "recent_citations": 153
+        "recent_citations": 154
       }
     },
     {
@@ -8513,10 +8519,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 5407,
+        "citations": 5438,
         "h_index": 23,
         "recent_papers": 4,
-        "recent_citations": 718
+        "recent_citations": 721
       }
     },
     {
@@ -8596,10 +8602,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1934,
+        "citations": 1944,
         "h_index": 20,
         "recent_papers": 8,
-        "recent_citations": 678
+        "recent_citations": 687
       }
     },
     {
@@ -8650,10 +8656,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 205,
-        "citations": 6473,
+        "citations": 6511,
         "h_index": 40,
         "recent_papers": 15,
-        "recent_citations": 2568
+        "recent_citations": 2584
       }
     },
     {
@@ -8741,7 +8747,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.sysbioinfo.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4221-3421",
       "retired": false,
@@ -8843,7 +8849,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hanlab.squarespace.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-9261-4031",
       "retired": false,
@@ -8859,10 +8865,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 830,
+        "citations": 836,
         "h_index": 17,
         "recent_papers": 15,
-        "recent_citations": 370
+        "recent_citations": 373
       }
     },
     {
@@ -8911,10 +8917,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 1199,
+        "citations": 1204,
         "h_index": 17,
         "recent_papers": 16,
-        "recent_citations": 796
+        "recent_citations": 801
       }
     },
     {
@@ -8962,10 +8968,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 182,
-        "citations": 20362,
+        "citations": 20396,
         "h_index": 46,
         "recent_papers": 32,
-        "recent_citations": 10934
+        "recent_citations": 10956
       }
     },
     {
@@ -9016,10 +9022,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 3305,
+        "citations": 3330,
         "h_index": 21,
         "recent_papers": 1,
-        "recent_citations": 743
+        "recent_citations": 753
       }
     },
     {
@@ -9157,8 +9163,8 @@ window.KOREA_BIO_MAP = {
         "novel bacterial species",
         "Bacterial Typing Techniques",
         "Phylogeny",
-        "RNA, Ribosomal, 16S",
         "Nucleic Acid Hybridization",
+        "RNA, Ribosomal, 16S",
         "Skin Aging"
       ],
       "techniques": [
@@ -9184,10 +9190,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 244,
-        "citations": 6491,
+        "citations": 6521,
         "h_index": 41,
         "recent_papers": 45,
-        "recent_citations": 3315
+        "recent_citations": 3339
       }
     },
     {
@@ -9236,10 +9242,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 2676,
+        "citations": 2687,
         "h_index": 27,
         "recent_papers": 20,
-        "recent_citations": 1175
+        "recent_citations": 1184
       }
     },
     {
@@ -9290,10 +9296,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 10057,
+        "citations": 10082,
         "h_index": 43,
         "recent_papers": 4,
-        "recent_citations": 2814
+        "recent_citations": 2826
       }
     },
     {
@@ -9344,10 +9350,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 168,
-        "citations": 10216,
+        "citations": 10236,
         "h_index": 38,
         "recent_papers": 40,
-        "recent_citations": 3914
+        "recent_citations": 3930
       }
     },
     {
@@ -9394,11 +9400,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 16,
-        "citations": 216,
-        "h_index": 7,
+        "papers": 17,
+        "citations": 467,
+        "h_index": 8,
         "recent_papers": 10,
-        "recent_citations": 164
+        "recent_citations": 280
       }
     },
     {
@@ -9448,10 +9454,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1315,
+        "citations": 1316,
         "h_index": 20,
         "recent_papers": 15,
-        "recent_citations": 980
+        "recent_citations": 981
       }
     },
     {
@@ -9499,10 +9505,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 2039,
+        "citations": 2047,
         "h_index": 26,
         "recent_papers": 14,
-        "recent_citations": 1208
+        "recent_citations": 1213
       }
     },
     {
@@ -9550,10 +9556,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 2806,
+        "citations": 2817,
         "h_index": 29,
         "recent_papers": 38,
-        "recent_citations": 1644
+        "recent_citations": 1653
       }
     },
     {
@@ -9603,10 +9609,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 1266,
+        "citations": 1271,
         "h_index": 20,
         "recent_papers": 34,
-        "recent_citations": 1057
+        "recent_citations": 1062
       }
     },
     {
@@ -9657,10 +9663,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 245,
-        "citations": 16625,
+        "citations": 16729,
         "h_index": 48,
         "recent_papers": 43,
-        "recent_citations": 6472
+        "recent_citations": 6538
       }
     },
     {
@@ -9741,10 +9747,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2264,
+        "citations": 2270,
         "h_index": 28,
         "recent_papers": 28,
-        "recent_citations": 1160
+        "recent_citations": 1166
       }
     },
     {
@@ -9792,10 +9798,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 394,
-        "citations": 9470,
+        "citations": 9494,
         "h_index": 39,
         "recent_papers": 92,
-        "recent_citations": 4434
+        "recent_citations": 4456
       }
     },
     {
@@ -9879,7 +9885,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.khunp.com/team-3-1",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4657-5104",
       "retired": false,
@@ -9895,10 +9901,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 1382,
+        "citations": 1388,
         "h_index": 23,
         "recent_papers": 27,
-        "recent_citations": 851
+        "recent_citations": 857
       }
     },
     {
@@ -9950,10 +9956,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 8719,
+        "citations": 8759,
         "h_index": 44,
         "recent_papers": 19,
-        "recent_citations": 3762
+        "recent_citations": 3783
       }
     },
     {
@@ -10047,10 +10053,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 1,
-        "citations": 87,
+        "citations": 88,
         "h_index": 1,
         "recent_papers": 0,
-        "recent_citations": 63
+        "recent_citations": 64
       }
     },
     {
@@ -10135,10 +10141,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 2911,
+        "citations": 2929,
         "h_index": 29,
         "recent_papers": 18,
-        "recent_citations": 1795
+        "recent_citations": 1812
       }
     },
     {
@@ -10237,10 +10243,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 693,
-        "citations": 36471,
+        "citations": 36579,
         "h_index": 55,
         "recent_papers": 216,
-        "recent_citations": 17103
+        "recent_citations": 17193
       }
     },
     {
@@ -10289,10 +10295,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1837,
+        "citations": 1845,
         "h_index": 25,
         "recent_papers": 7,
-        "recent_citations": 993
+        "recent_citations": 998
       }
     },
     {
@@ -10343,10 +10349,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 733,
+        "citations": 739,
         "h_index": 13,
         "recent_papers": 14,
-        "recent_citations": 575
+        "recent_citations": 581
       }
     },
     {
@@ -10394,10 +10400,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 2360,
+        "citations": 2371,
         "h_index": 25,
         "recent_papers": 19,
-        "recent_citations": 1555
+        "recent_citations": 1563
       }
     },
     {
@@ -10448,11 +10454,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 1,
       "pubs": {
-        "papers": 34,
-        "citations": 4164,
-        "h_index": 25,
-        "recent_papers": 8,
-        "recent_citations": 2022
+        "papers": 35,
+        "citations": 4186,
+        "h_index": 26,
+        "recent_papers": 9,
+        "recent_citations": 2037
       }
     },
     {
@@ -10504,10 +10510,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 195,
-        "citations": 3211,
+        "citations": 3223,
         "h_index": 21,
         "recent_papers": 46,
-        "recent_citations": 1363
+        "recent_citations": 1371
       }
     },
     {
@@ -10559,10 +10565,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 1301,
-        "citations": 41695,
+        "citations": 41948,
         "h_index": 50,
         "recent_papers": 590,
-        "recent_citations": 31422
+        "recent_citations": 31663
       }
     },
     {
@@ -10662,10 +10668,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 177,
-        "citations": 3279,
+        "citations": 3299,
         "h_index": 30,
         "recent_papers": 14,
-        "recent_citations": 1233
+        "recent_citations": 1244
       }
     },
     {
@@ -10716,10 +10722,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 630,
-        "citations": 12462,
-        "h_index": 55,
+        "citations": 12533,
+        "h_index": 56,
         "recent_papers": 109,
-        "recent_citations": 5461
+        "recent_citations": 5511
       }
     },
     {
@@ -10764,10 +10770,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 89,
-        "citations": 2798,
+        "citations": 2804,
         "h_index": 31,
         "recent_papers": 35,
-        "recent_citations": 1248
+        "recent_citations": 1249
       }
     },
     {
@@ -10817,10 +10823,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 246,
-        "citations": 12120,
+        "citations": 12172,
         "h_index": 39,
         "recent_papers": 40,
-        "recent_citations": 6020
+        "recent_citations": 6062
       }
     },
     {
@@ -10844,8 +10850,8 @@ window.KOREA_BIO_MAP = {
         "crystal structure",
         "Acinetobacter baumannii",
         "Protein Conformation",
-        "Protein Domains",
         "Amino Acid Sequence",
+        "Protein Domains",
         "Catalytic Domain"
       ],
       "techniques": [
@@ -10871,10 +10877,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 247,
-        "citations": 6274,
+        "citations": 6301,
         "h_index": 39,
         "recent_papers": 85,
-        "recent_citations": 2594
+        "recent_citations": 2614
       }
     },
     {
@@ -10925,10 +10931,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 4531,
+        "citations": 4546,
         "h_index": 39,
         "recent_papers": 15,
-        "recent_citations": 1479
+        "recent_citations": 1486
       }
     },
     {
@@ -10979,10 +10985,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 3971,
+        "citations": 3983,
         "h_index": 33,
         "recent_papers": 7,
-        "recent_citations": 869
+        "recent_citations": 875
       }
     },
     {
@@ -11032,10 +11038,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 3281,
+        "citations": 3287,
         "h_index": 34,
         "recent_papers": 37,
-        "recent_citations": 1440
+        "recent_citations": 1443
       }
     },
     {
@@ -11086,10 +11092,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1074,
+        "citations": 1081,
         "h_index": 17,
         "recent_papers": 7,
-        "recent_citations": 579
+        "recent_citations": 584
       }
     },
     {
@@ -11175,7 +11181,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/dongkyulee-cau/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4787-4448",
       "retired": false,
@@ -11191,10 +11197,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 2125,
+        "citations": 2131,
         "h_index": 26,
         "recent_papers": 33,
-        "recent_citations": 1014
+        "recent_citations": 1020
       }
     },
     {
@@ -11241,10 +11247,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 336,
-        "h_index": 9,
+        "citations": 342,
+        "h_index": 10,
         "recent_papers": 9,
-        "recent_citations": 274
+        "recent_citations": 280
       }
     },
     {
@@ -11295,10 +11301,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 3153,
+        "citations": 3196,
         "h_index": 31,
         "recent_papers": 28,
-        "recent_citations": 1860
+        "recent_citations": 1898
       }
     },
     {
@@ -11345,10 +11351,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 169,
+        "citations": 170,
         "h_index": 7,
         "recent_papers": 0,
-        "recent_citations": 26
+        "recent_citations": 27
       }
     },
     {
@@ -11393,10 +11399,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 180,
+        "citations": 182,
         "h_index": 7,
         "recent_papers": 9,
-        "recent_citations": 134
+        "recent_citations": 136
       }
     },
     {
@@ -11447,10 +11453,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 250,
-        "citations": 3569,
+        "citations": 3590,
         "h_index": 30,
         "recent_papers": 93,
-        "recent_citations": 2132
+        "recent_citations": 2150
       }
     },
     {
@@ -11501,10 +11507,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 3926,
+        "citations": 3953,
         "h_index": 35,
         "recent_papers": 14,
-        "recent_citations": 1216
+        "recent_citations": 1230
       }
     },
     {
@@ -11572,7 +11578,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/jbcho/people/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-8295-8084",
       "retired": false,
@@ -11588,10 +11594,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 571,
+        "citations": 572,
         "h_index": 12,
         "recent_papers": 5,
-        "recent_citations": 343
+        "recent_citations": 344
       }
     },
     {
@@ -11642,10 +11648,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 11786,
+        "citations": 11830,
         "h_index": 30,
         "recent_papers": 50,
-        "recent_citations": 5648
+        "recent_citations": 5672
       }
     },
     {
@@ -11693,10 +11699,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 2801,
+        "citations": 2813,
         "h_index": 22,
         "recent_papers": 20,
-        "recent_citations": 1758
+        "recent_citations": 1769
       }
     },
     {
@@ -11747,10 +11753,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 4231,
+        "citations": 4256,
         "h_index": 32,
         "recent_papers": 23,
-        "recent_citations": 1355
+        "recent_citations": 1365
       }
     },
     {
@@ -11797,10 +11803,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 4228,
+        "citations": 4248,
         "h_index": 37,
         "recent_papers": 37,
-        "recent_citations": 2357
+        "recent_citations": 2375
       }
     },
     {
@@ -11851,10 +11857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 198,
-        "citations": 10104,
+        "citations": 10160,
         "h_index": 46,
         "recent_papers": 52,
-        "recent_citations": 5631
+        "recent_citations": 5680
       }
     },
     {
@@ -11901,7 +11907,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 3.0,
         "papers_per_student": 3.3,
         "first_author_per_student": 0.0,
-        "fwci_median": 2.2,
+        "fwci_median": 2.5,
         "top10_share": 0.2,
         "careers": {
           "faculty": 0,
@@ -11925,7 +11931,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 3.0,
           "papers_per_student": 3.3,
           "first_author_per_student": 0.0,
-          "fwci_median": 2.2,
+          "fwci_median": 2.5,
           "top10_share": 0.2,
           "careers": {
             "faculty": 0,
@@ -11939,7 +11945,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/cau-rnp/lab-members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4480-4524",
       "retired": false,
@@ -11955,10 +11961,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 2204,
+        "citations": 2221,
         "h_index": 27,
         "recent_papers": 33,
-        "recent_citations": 1690
+        "recent_citations": 1706
       }
     },
     {
@@ -11979,12 +11985,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "pluripotent stem cells",
         "regenerative medicine",
+        "Long QT Syndrome",
+        "cardiotoxicity",
+        "Myocytes, Cardiac",
         "Translational Research, Biomedical",
         "Stem Cell Transplantation",
-        "GC-1 cells",
-        "Spermatogonia",
-        "Long QT Syndrome",
-        "Stem Cells"
+        "GC-1 cells"
       ],
       "techniques": [
         "줄기세포·iPSC",
@@ -12045,7 +12051,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cauacelab.modoo.link/xj072ezl",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-1858-0261",
       "retired": false,
@@ -12061,10 +12067,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 414,
-        "citations": 19263,
+        "citations": 19323,
         "h_index": 38,
         "recent_papers": 105,
-        "recent_citations": 5982
+        "recent_citations": 6012
       }
     },
     {
@@ -12148,10 +12154,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 1954,
-        "citations": 34143,
+        "citations": 34284,
         "h_index": 54,
         "recent_papers": 377,
-        "recent_citations": 19461
+        "recent_citations": 19563
       }
     },
     {
@@ -12202,10 +12208,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 210,
-        "citations": 7086,
-        "h_index": 49,
+        "citations": 7117,
+        "h_index": 50,
         "recent_papers": 52,
-        "recent_citations": 3153
+        "recent_citations": 3171
       }
     },
     {
@@ -12256,10 +12262,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 2315,
+        "citations": 2320,
         "h_index": 28,
         "recent_papers": 20,
-        "recent_citations": 796
+        "recent_citations": 800
       }
     },
     {
@@ -12310,10 +12316,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 166,
-        "citations": 4811,
+        "citations": 4821,
         "h_index": 39,
         "recent_papers": 84,
-        "recent_citations": 3432
+        "recent_citations": 3436
       }
     },
     {
@@ -12363,10 +12369,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 149,
-        "citations": 7721,
+        "citations": 7773,
         "h_index": 54,
         "recent_papers": 22,
-        "recent_citations": 3633
+        "recent_citations": 3678
       }
     },
     {
@@ -12416,11 +12422,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 274,
-        "citations": 8997,
+        "papers": 275,
+        "citations": 9039,
         "h_index": 53,
-        "recent_papers": 51,
-        "recent_citations": 3103
+        "recent_papers": 52,
+        "recent_citations": 3132
       }
     },
     {
@@ -12516,10 +12522,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1009,
+        "citations": 1018,
         "h_index": 18,
         "recent_papers": 18,
-        "recent_citations": 799
+        "recent_citations": 808
       }
     },
     {
@@ -12568,10 +12574,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1137,
+        "citations": 1143,
         "h_index": 16,
         "recent_papers": 27,
-        "recent_citations": 774
+        "recent_citations": 780
       }
     },
     {
@@ -12619,10 +12625,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1954,
+        "citations": 1966,
         "h_index": 16,
         "recent_papers": 14,
-        "recent_citations": 962
+        "recent_citations": 972
       }
     },
     {
@@ -12646,9 +12652,9 @@ window.KOREA_BIO_MAP = {
         "twitching motility",
         "bacterial virulence",
         "watermelon",
-        "biofilm formation",
         "Xanthomonas axonopodis pv. glycines",
-        "Xanthomonas oryzae pv. oryzae"
+        "biofilm formation",
+        "exopolysaccharide production"
       ],
       "techniques": [
         "단백체",
@@ -12670,10 +12676,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 4392,
+        "citations": 4404,
         "h_index": 25,
         "recent_papers": 22,
-        "recent_citations": 1776
+        "recent_citations": 1782
       }
     },
     {
@@ -12721,10 +12727,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2079,
+        "citations": 2083,
         "h_index": 28,
         "recent_papers": 35,
-        "recent_citations": 1253
+        "recent_citations": 1257
       }
     },
     {
@@ -12803,7 +12809,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/pmblcau/home/lab-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3348-4948",
       "retired": false,
@@ -12819,10 +12825,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 4950,
+        "citations": 4968,
         "h_index": 26,
         "recent_papers": 35,
-        "recent_citations": 2061
+        "recent_citations": 2071
       }
     },
     {
@@ -12871,10 +12877,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 16,
-        "citations": 700,
+        "citations": 706,
         "h_index": 11,
         "recent_papers": 4,
-        "recent_citations": 588
+        "recent_citations": 594
       }
     },
     {
@@ -12963,7 +12969,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/cau-smb/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-2803-753X",
       "retired": false,
@@ -12979,10 +12985,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 232,
-        "citations": 8828,
-        "h_index": 49,
+        "citations": 8865,
+        "h_index": 50,
         "recent_papers": 25,
-        "recent_citations": 2501
+        "recent_citations": 2524
       }
     },
     {
@@ -13033,10 +13039,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 3332,
+        "citations": 3351,
         "h_index": 28,
         "recent_papers": 11,
-        "recent_citations": 2437
+        "recent_citations": 2455
       }
     },
     {
@@ -13234,10 +13240,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 807,
-        "h_index": 14,
+        "citations": 812,
+        "h_index": 15,
         "recent_papers": 16,
-        "recent_citations": 653
+        "recent_citations": 658
       }
     },
     {
@@ -13288,10 +13294,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 3470,
+        "citations": 3499,
         "h_index": 32,
         "recent_papers": 13,
-        "recent_citations": 1531
+        "recent_citations": 1550
       }
     },
     {
@@ -13342,10 +13348,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 2517,
+        "citations": 2530,
         "h_index": 28,
         "recent_papers": 16,
-        "recent_citations": 1430
+        "recent_citations": 1437
       }
     },
     {
@@ -13396,10 +13402,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 8026,
+        "citations": 8082,
         "h_index": 48,
         "recent_papers": 36,
-        "recent_citations": 3741
+        "recent_citations": 3790
       }
     },
     {
@@ -13450,10 +13456,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 448,
-        "citations": 4996,
+        "citations": 5021,
         "h_index": 19,
         "recent_papers": 191,
-        "recent_citations": 1656
+        "recent_citations": 1669
       }
     },
     {
@@ -13504,10 +13510,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 187,
-        "citations": 5596,
+        "citations": 5623,
         "h_index": 40,
         "recent_papers": 26,
-        "recent_citations": 1890
+        "recent_citations": 1904
       }
     },
     {
@@ -13554,10 +13560,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 869,
+        "citations": 876,
         "h_index": 15,
         "recent_papers": 11,
-        "recent_citations": 376
+        "recent_citations": 383
       }
     },
     {
@@ -13608,10 +13614,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 304,
-        "citations": 7562,
+        "citations": 7592,
         "h_index": 47,
         "recent_papers": 66,
-        "recent_citations": 3671
+        "recent_citations": 3691
       }
     },
     {
@@ -13656,10 +13662,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 163,
+        "citations": 164,
         "h_index": 6,
         "recent_papers": 0,
-        "recent_citations": 57
+        "recent_citations": 58
       }
     },
     {
@@ -13704,10 +13710,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 397,
+        "citations": 399,
         "h_index": 11,
         "recent_papers": 4,
-        "recent_citations": 166
+        "recent_citations": 168
       }
     },
     {
@@ -13758,10 +13764,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 15487,
+        "citations": 15551,
         "h_index": 41,
         "recent_papers": 10,
-        "recent_citations": 2823
+        "recent_citations": 2834
       }
     },
     {
@@ -13958,10 +13964,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 760,
+        "citations": 770,
         "h_index": 12,
         "recent_papers": 18,
-        "recent_citations": 373
+        "recent_citations": 382
       }
     },
     {
@@ -14012,10 +14018,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2395,
+        "citations": 2397,
         "h_index": 28,
         "recent_papers": 25,
-        "recent_citations": 1053
+        "recent_citations": 1054
       }
     },
     {
@@ -14067,10 +14073,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 2569,
+        "citations": 2582,
         "h_index": 29,
         "recent_papers": 19,
-        "recent_citations": 1192
+        "recent_citations": 1201
       }
     },
     {
@@ -14169,10 +14175,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 371,
+        "citations": 373,
         "h_index": 9,
         "recent_papers": 25,
-        "recent_citations": 279
+        "recent_citations": 281
       }
     },
     {
@@ -14304,10 +14310,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 2958,
+        "citations": 2969,
         "h_index": 29,
         "recent_papers": 12,
-        "recent_citations": 1063
+        "recent_citations": 1070
       }
     },
     {
@@ -14353,7 +14359,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 3,
-        "citations": 72,
+        "citations": 73,
         "h_index": 3,
         "recent_papers": 1,
         "recent_citations": 48
@@ -14404,10 +14410,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1957,
+        "citations": 1967,
         "h_index": 20,
         "recent_papers": 7,
-        "recent_citations": 762
+        "recent_citations": 771
       }
     },
     {
@@ -14458,10 +14464,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 2855,
+        "citations": 2875,
         "h_index": 28,
         "recent_papers": 7,
-        "recent_citations": 1197
+        "recent_citations": 1212
       }
     },
     {
@@ -14545,10 +14551,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 271,
-        "citations": 9538,
+        "citations": 9572,
         "h_index": 48,
         "recent_papers": 19,
-        "recent_citations": 2239
+        "recent_citations": 2255
       }
     },
     {
@@ -14593,10 +14599,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 1305,
+        "citations": 1309,
         "h_index": 19,
         "recent_papers": 2,
-        "recent_citations": 331
+        "recent_citations": 334
       }
     },
     {
@@ -14647,10 +14653,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 303,
-        "citations": 6266,
+        "citations": 6284,
         "h_index": 41,
         "recent_papers": 71,
-        "recent_citations": 3375
+        "recent_citations": 3390
       }
     },
     {
@@ -14700,10 +14706,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 2644,
+        "citations": 2664,
         "h_index": 21,
         "recent_papers": 9,
-        "recent_citations": 1820
+        "recent_citations": 1838
       }
     },
     {
@@ -14753,10 +14759,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 2758,
-        "citations": 50640,
-        "h_index": 57,
+        "citations": 50860,
+        "h_index": 58,
         "recent_papers": 987,
-        "recent_citations": 34416
+        "recent_citations": 34612
       }
     },
     {
@@ -14801,10 +14807,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1719,
+        "citations": 1740,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 1005
+        "recent_citations": 1023
       }
     },
     {
@@ -14852,10 +14858,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 2141,
+        "citations": 2147,
         "h_index": 22,
         "recent_papers": 5,
-        "recent_citations": 580
+        "recent_citations": 582
       }
     },
     {
@@ -14905,10 +14911,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 2037,
+        "citations": 2046,
         "h_index": 28,
         "recent_papers": 7,
-        "recent_citations": 763
+        "recent_citations": 769
       }
     },
     {
@@ -14959,10 +14965,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 273,
-        "citations": 6162,
-        "h_index": 38,
+        "citations": 6194,
+        "h_index": 39,
         "recent_papers": 20,
-        "recent_citations": 2465
+        "recent_citations": 2489
       }
     },
     {
@@ -15009,10 +15015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 2101,
+        "citations": 2128,
         "h_index": 25,
         "recent_papers": 20,
-        "recent_citations": 1367
+        "recent_citations": 1394
       }
     },
     {
@@ -15057,10 +15063,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 292,
+        "citations": 294,
         "h_index": 10,
         "recent_papers": 17,
-        "recent_citations": 246
+        "recent_citations": 247
       }
     },
     {
@@ -15111,10 +15117,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 2370,
+        "citations": 2378,
         "h_index": 29,
         "recent_papers": 5,
-        "recent_citations": 742
+        "recent_citations": 746
       }
     },
     {
@@ -15171,7 +15177,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/dgu-janglab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-2470-8137",
       "retired": false,
@@ -15187,10 +15193,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 46502,
+        "citations": 46838,
         "h_index": 31,
         "recent_papers": 13,
-        "recent_citations": 13308
+        "recent_citations": 13494
       }
     },
     {
@@ -15332,7 +15338,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://lab.minholee.net/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-0168-9546",
       "retired": false,
@@ -15348,10 +15354,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 5880,
+        "citations": 5926,
         "h_index": 35,
         "recent_papers": 43,
-        "recent_citations": 2253
+        "recent_citations": 2278
       }
     },
     {
@@ -15398,10 +15404,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 524,
+        "citations": 532,
         "h_index": 12,
         "recent_papers": 18,
-        "recent_citations": 309
+        "recent_citations": 315
       }
     },
     {
@@ -15499,10 +15505,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 851,
+        "citations": 862,
         "h_index": 15,
         "recent_papers": 40,
-        "recent_citations": 828
+        "recent_citations": 839
       }
     },
     {
@@ -15552,10 +15558,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 987,
+        "citations": 992,
         "h_index": 14,
         "recent_papers": 28,
-        "recent_citations": 545
+        "recent_citations": 550
       }
     },
     {
@@ -15639,10 +15645,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 8146,
+        "citations": 8173,
         "h_index": 39,
         "recent_papers": 37,
-        "recent_citations": 3941
+        "recent_citations": 3957
       }
     },
     {
@@ -15687,7 +15693,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 732,
+        "citations": 733,
         "h_index": 17,
         "recent_papers": 2,
         "recent_citations": 314
@@ -15740,10 +15746,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 2199,
+        "citations": 2207,
         "h_index": 25,
         "recent_papers": 15,
-        "recent_citations": 1351
+        "recent_citations": 1359
       }
     },
     {
@@ -15839,10 +15845,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 1363,
+        "citations": 1365,
         "h_index": 22,
         "recent_papers": 13,
-        "recent_citations": 933
+        "recent_citations": 935
       }
     },
     {
@@ -15892,10 +15898,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 595,
+        "citations": 599,
         "h_index": 12,
         "recent_papers": 17,
-        "recent_citations": 400
+        "recent_citations": 404
       }
     },
     {
@@ -15940,10 +15946,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 8,
-        "citations": 150,
+        "citations": 151,
         "h_index": 5,
         "recent_papers": 2,
-        "recent_citations": 134
+        "recent_citations": 135
       }
     },
     {
@@ -16044,10 +16050,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 3119,
+        "citations": 3131,
         "h_index": 30,
         "recent_papers": 39,
-        "recent_citations": 1323
+        "recent_citations": 1332
       }
     },
     {
@@ -16092,10 +16098,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 1604,
+        "citations": 1612,
         "h_index": 21,
         "recent_papers": 15,
-        "recent_citations": 763
+        "recent_citations": 770
       }
     },
     {
@@ -16184,10 +16190,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 2360,
+        "citations": 2372,
         "h_index": 26,
         "recent_papers": 30,
-        "recent_citations": 1728
+        "recent_citations": 1739
       }
     },
     {
@@ -16320,10 +16326,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 202,
-        "citations": 3678,
+        "citations": 3690,
         "h_index": 33,
         "recent_papers": 35,
-        "recent_citations": 2265
+        "recent_citations": 2275
       }
     },
     {
@@ -16419,10 +16425,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 1438,
+        "citations": 1450,
         "h_index": 17,
         "recent_papers": 8,
-        "recent_citations": 1034
+        "recent_citations": 1046
       }
     },
     {
@@ -16474,10 +16480,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 162,
-        "citations": 26945,
+        "citations": 27111,
         "h_index": 66,
         "recent_papers": 22,
-        "recent_citations": 7459
+        "recent_citations": 7580
       }
     },
     {
@@ -16576,10 +16582,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 327,
+        "citations": 328,
         "h_index": 12,
         "recent_papers": 14,
-        "recent_citations": 212
+        "recent_citations": 213
       }
     },
     {
@@ -16710,10 +16716,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 2147,
+        "citations": 2153,
         "h_index": 26,
         "recent_papers": 31,
-        "recent_citations": 1507
+        "recent_citations": 1513
       }
     },
     {
@@ -16738,9 +16744,9 @@ window.KOREA_BIO_MAP = {
         "pancreatic cancer",
         "febrile neutropenia",
         "liposomal irinotecan",
-        "5-fluorouracil/leucovorin",
-        "pegfilgrastim",
-        "pan-KRAS inhibitors"
+        "daraxonrasib",
+        "pancreatic ductal adenocarcinoma",
+        "5-fluorouracil/leucovorin"
       ],
       "techniques": [],
       "department": "의과대학",
@@ -16758,11 +16764,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 10,
-        "citations": 111,
+        "papers": 11,
+        "citations": 113,
         "h_index": 4,
-        "recent_papers": 7,
-        "recent_citations": 108
+        "recent_papers": 8,
+        "recent_citations": 110
       }
     },
     {
@@ -16812,10 +16818,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 352,
-        "citations": 11634,
+        "citations": 11698,
         "h_index": 38,
         "recent_papers": 102,
-        "recent_citations": 5568
+        "recent_citations": 5618
       }
     },
     {
@@ -16867,10 +16873,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 179,
-        "citations": 2877,
+        "citations": 2886,
         "h_index": 30,
         "recent_papers": 32,
-        "recent_citations": 1169
+        "recent_citations": 1175
       }
     },
     {
@@ -16916,10 +16922,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 367,
+        "citations": 368,
         "h_index": 11,
         "recent_papers": 8,
-        "recent_citations": 188
+        "recent_citations": 189
       }
     },
     {
@@ -16965,10 +16971,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 678,
+        "citations": 681,
         "h_index": 13,
         "recent_papers": 4,
-        "recent_citations": 323
+        "recent_citations": 325
       }
     },
     {
@@ -17019,10 +17025,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 1385,
+        "citations": 1392,
         "h_index": 22,
         "recent_papers": 10,
-        "recent_citations": 470
+        "recent_citations": 475
       }
     },
     {
@@ -17072,10 +17078,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1675,
+        "citations": 1681,
         "h_index": 19,
         "recent_papers": 9,
-        "recent_citations": 704
+        "recent_citations": 707
       }
     },
     {
@@ -17127,10 +17133,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 1182,
+        "citations": 1190,
         "h_index": 18,
         "recent_papers": 16,
-        "recent_citations": 507
+        "recent_citations": 513
       }
     },
     {
@@ -17182,10 +17188,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 201,
-        "citations": 3654,
+        "citations": 3685,
         "h_index": 32,
         "recent_papers": 54,
-        "recent_citations": 1286
+        "recent_citations": 1299
       }
     },
     {
@@ -17235,10 +17241,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1380,
+        "citations": 1387,
         "h_index": 21,
         "recent_papers": 19,
-        "recent_citations": 599
+        "recent_citations": 605
       }
     },
     {
@@ -17371,10 +17377,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 881,
-        "citations": 19415,
+        "citations": 19498,
         "h_index": 54,
         "recent_papers": 104,
-        "recent_citations": 8178
+        "recent_citations": 8231
       }
     },
     {
@@ -17395,7 +17401,7 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Dental Pulp Cavity",
         "Molar",
-        "root canal obturation",
+        "Root Canal Obturation",
         "AH Plus",
         "Root Canal Filling Materials",
         "resin-based sealers",
@@ -17423,10 +17429,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 1732,
+        "citations": 1744,
         "h_index": 22,
         "recent_papers": 7,
-        "recent_citations": 970
+        "recent_citations": 980
       }
     },
     {
@@ -17478,10 +17484,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 170,
-        "citations": 3919,
-        "h_index": 28,
+        "citations": 3926,
+        "h_index": 29,
         "recent_papers": 41,
-        "recent_citations": 2142
+        "recent_citations": 2146
       }
     },
     {
@@ -17527,10 +17533,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 1362,
+        "citations": 1366,
         "h_index": 19,
         "recent_papers": 9,
-        "recent_citations": 724
+        "recent_citations": 728
       }
     },
     {
@@ -17562,8 +17568,8 @@ window.KOREA_BIO_MAP = {
       "techniques": [
         "MRI·PET 영상",
         "머신러닝·AI",
-        "차세대 시퀀싱(NGS)",
         "임상시험",
+        "차세대 시퀀싱(NGS)",
         "면역조직화학"
       ],
       "department": "의과대학",
@@ -17582,10 +17588,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 175,
-        "citations": 3915,
+        "citations": 3929,
         "h_index": 29,
         "recent_papers": 31,
-        "recent_citations": 1425
+        "recent_citations": 1433
       }
     },
     {
@@ -17633,10 +17639,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 16,
-        "citations": 143,
+        "citations": 145,
         "h_index": 8,
         "recent_papers": 6,
-        "recent_citations": 103
+        "recent_citations": 105
       }
     },
     {
@@ -17685,10 +17691,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 586,
+        "citations": 590,
         "h_index": 15,
         "recent_papers": 17,
-        "recent_citations": 382
+        "recent_citations": 386
       }
     },
     {
@@ -17740,10 +17746,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 312,
-        "citations": 6752,
+        "citations": 6797,
         "h_index": 41,
         "recent_papers": 87,
-        "recent_citations": 3604
+        "recent_citations": 3645
       }
     },
     {
@@ -17791,10 +17797,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 2185,
-        "h_index": 25,
+        "citations": 2193,
+        "h_index": 26,
         "recent_papers": 19,
-        "recent_citations": 1082
+        "recent_citations": 1088
       }
     },
     {
@@ -17878,10 +17884,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 2212,
+        "citations": 2221,
         "h_index": 27,
         "recent_papers": 26,
-        "recent_citations": 947
+        "recent_citations": 952
       }
     },
     {
@@ -17929,10 +17935,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 929,
+        "citations": 931,
         "h_index": 16,
         "recent_papers": 9,
-        "recent_citations": 480
+        "recent_citations": 481
       }
     },
     {
@@ -17980,10 +17986,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 515,
+        "citations": 519,
         "h_index": 13,
         "recent_papers": 25,
-        "recent_citations": 385
+        "recent_citations": 388
       }
     },
     {
@@ -18031,10 +18037,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 2128,
+        "citations": 2143,
         "h_index": 26,
         "recent_papers": 3,
-        "recent_citations": 872
+        "recent_citations": 885
       }
     },
     {
@@ -18119,10 +18125,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 160,
-        "citations": 3526,
+        "citations": 3542,
         "h_index": 26,
         "recent_papers": 14,
-        "recent_citations": 1714
+        "recent_citations": 1722
       }
     },
     {
@@ -18174,10 +18180,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 183,
-        "citations": 3849,
-        "h_index": 32,
+        "citations": 3860,
+        "h_index": 33,
         "recent_papers": 33,
-        "recent_citations": 1725
+        "recent_citations": 1732
       }
     },
     {
@@ -18223,7 +18229,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 995,
+        "citations": 996,
         "h_index": 17,
         "recent_papers": 12,
         "recent_citations": 317
@@ -18275,10 +18281,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 1243,
+        "citations": 1249,
         "h_index": 21,
         "recent_papers": 19,
-        "recent_citations": 549
+        "recent_citations": 553
       }
     },
     {
@@ -18329,10 +18335,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 1300,
+        "citations": 1304,
         "h_index": 22,
         "recent_papers": 9,
-        "recent_citations": 615
+        "recent_citations": 616
       }
     },
     {
@@ -18381,10 +18387,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 2553,
+        "citations": 2565,
         "h_index": 17,
         "recent_papers": 7,
-        "recent_citations": 1298
+        "recent_citations": 1304
       }
     },
     {
@@ -18516,10 +18522,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 229,
-        "citations": 8448,
+        "citations": 8478,
         "h_index": 52,
         "recent_papers": 8,
-        "recent_citations": 1839
+        "recent_citations": 1853
       }
     },
     {
@@ -18566,10 +18572,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 1577,
+        "citations": 1581,
         "h_index": 25,
         "recent_papers": 4,
-        "recent_citations": 539
+        "recent_citations": 540
       }
     },
     {
@@ -18619,10 +18625,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 224,
-        "citations": 8100,
+        "citations": 8122,
         "h_index": 37,
         "recent_papers": 38,
-        "recent_citations": 3396
+        "recent_citations": 3404
       }
     },
     {
@@ -18674,10 +18680,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 1441,
+        "citations": 1444,
         "h_index": 21,
         "recent_papers": 29,
-        "recent_citations": 902
+        "recent_citations": 905
       }
     },
     {
@@ -18776,10 +18782,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 616,
+        "citations": 636,
         "h_index": 7,
         "recent_papers": 28,
-        "recent_citations": 374
+        "recent_citations": 394
       }
     },
     {
@@ -18828,10 +18834,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 437,
+        "citations": 440,
         "h_index": 12,
         "recent_papers": 8,
-        "recent_citations": 254
+        "recent_citations": 257
       }
     },
     {
@@ -18910,10 +18916,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 465,
+        "citations": 467,
         "h_index": 11,
         "recent_papers": 11,
-        "recent_citations": 189
+        "recent_citations": 190
       }
     },
     {
@@ -18961,10 +18967,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 427,
+        "citations": 440,
         "h_index": 12,
         "recent_papers": 27,
-        "recent_citations": 412
+        "recent_citations": 425
       }
     },
     {
@@ -19009,10 +19015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 888,
+        "citations": 896,
         "h_index": 13,
         "recent_papers": 21,
-        "recent_citations": 474
+        "recent_citations": 482
       }
     },
     {
@@ -19062,10 +19068,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 654,
+        "citations": 656,
         "h_index": 14,
         "recent_papers": 21,
-        "recent_citations": 299
+        "recent_citations": 301
       }
     },
     {
@@ -19159,10 +19165,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 615,
+        "citations": 618,
         "h_index": 12,
         "recent_papers": 6,
-        "recent_citations": 347
+        "recent_citations": 350
       }
     },
     {
@@ -19214,10 +19220,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 2697,
-        "citations": 47289,
+        "citations": 47571,
         "h_index": 47,
         "recent_papers": 1481,
-        "recent_citations": 34053
+        "recent_citations": 34275
       }
     },
     {
@@ -19263,10 +19269,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 17,
-        "citations": 474,
+        "citations": 477,
         "h_index": 9,
         "recent_papers": 7,
-        "recent_citations": 358
+        "recent_citations": 361
       }
     },
     {
@@ -19311,10 +19317,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 274,
+        "citations": 280,
         "h_index": 7,
         "recent_papers": 36,
-        "recent_citations": 264
+        "recent_citations": 270
       }
     },
     {
@@ -19393,10 +19399,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 806,
+        "citations": 808,
         "h_index": 15,
         "recent_papers": 3,
-        "recent_citations": 279
+        "recent_citations": 280
       }
     },
     {
@@ -19447,10 +19453,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 240,
-        "citations": 5068,
+        "citations": 5081,
         "h_index": 40,
         "recent_papers": 25,
-        "recent_citations": 2104
+        "recent_citations": 2115
       }
     },
     {
@@ -19530,10 +19536,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 1474,
+        "citations": 1480,
         "h_index": 16,
         "recent_papers": 84,
-        "recent_citations": 1108
+        "recent_citations": 1112
       }
     },
     {
@@ -19584,10 +19590,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 9920,
+        "citations": 9950,
         "h_index": 36,
         "recent_papers": 44,
-        "recent_citations": 3888
+        "recent_citations": 3910
       }
     },
     {
@@ -19636,10 +19642,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 648,
+        "citations": 654,
         "h_index": 14,
         "recent_papers": 8,
-        "recent_citations": 525
+        "recent_citations": 530
       }
     },
     {
@@ -19737,10 +19743,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 487,
+        "citations": 489,
         "h_index": 13,
         "recent_papers": 2,
-        "recent_citations": 128
+        "recent_citations": 129
       }
     },
     {
@@ -19786,10 +19792,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 510,
+        "citations": 516,
         "h_index": 14,
         "recent_papers": 5,
-        "recent_citations": 377
+        "recent_citations": 381
       }
     },
     {
@@ -19840,10 +19846,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 3980,
+        "citations": 3996,
         "h_index": 34,
         "recent_papers": 20,
-        "recent_citations": 1409
+        "recent_citations": 1420
       }
     },
     {
@@ -19893,10 +19899,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 517,
+        "citations": 518,
         "h_index": 12,
         "recent_papers": 11,
-        "recent_citations": 355
+        "recent_citations": 356
       }
     },
     {
@@ -20030,10 +20036,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 5585,
+        "citations": 5609,
         "h_index": 41,
         "recent_papers": 12,
-        "recent_citations": 2979
+        "recent_citations": 2997
       }
     },
     {
@@ -20082,10 +20088,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 276,
-        "citations": 13710,
-        "h_index": 43,
+        "citations": 13772,
+        "h_index": 44,
         "recent_papers": 76,
-        "recent_citations": 5642
+        "recent_citations": 5680
       }
     },
     {
@@ -20132,10 +20138,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 1474,
+        "citations": 1482,
         "h_index": 13,
         "recent_papers": 0,
-        "recent_citations": 241
+        "recent_citations": 242
       }
     },
     {
@@ -20184,7 +20190,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 663,
+        "citations": 666,
         "h_index": 14,
         "recent_papers": 13,
         "recent_citations": 430
@@ -20269,10 +20275,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 2768,
+        "citations": 2779,
         "h_index": 28,
         "recent_papers": 14,
-        "recent_citations": 1370
+        "recent_citations": 1375
       }
     },
     {
@@ -20323,10 +20329,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 12662,
+        "citations": 12693,
         "h_index": 51,
         "recent_papers": 15,
-        "recent_citations": 3066
+        "recent_citations": 3076
       }
     },
     {
@@ -20353,7 +20359,7 @@ window.KOREA_BIO_MAP = {
         "internal hernia",
         "Postoperative Complications",
         "regional chemotherapy",
-        "laparoscopic distal gastrectomy"
+        "gastric cancer"
       ],
       "techniques": [],
       "department": "의과대학",
@@ -20372,10 +20378,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 900,
+        "citations": 902,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 612
+        "recent_citations": 614
       }
     },
     {
@@ -20454,10 +20460,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 1614,
+        "citations": 1621,
         "h_index": 22,
         "recent_papers": 15,
-        "recent_citations": 773
+        "recent_citations": 777
       }
     },
     {
@@ -20509,10 +20515,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 210,
-        "citations": 4243,
+        "citations": 4268,
         "h_index": 35,
         "recent_papers": 53,
-        "recent_citations": 2277
+        "recent_citations": 2298
       }
     },
     {
@@ -20564,10 +20570,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 314,
-        "citations": 6613,
+        "citations": 6634,
         "h_index": 44,
         "recent_papers": 31,
-        "recent_citations": 2833
+        "recent_citations": 2852
       }
     },
     {
@@ -20615,7 +20621,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 4,
-        "citations": 275,
+        "citations": 276,
         "h_index": 4,
         "recent_papers": 1,
         "recent_citations": 116
@@ -20666,10 +20672,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 2103,
+        "citations": 2128,
         "h_index": 24,
         "recent_papers": 61,
-        "recent_citations": 1189
+        "recent_citations": 1211
       }
     },
     {
@@ -20767,10 +20773,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 2040,
+        "citations": 2048,
         "h_index": 27,
         "recent_papers": 23,
-        "recent_citations": 1224
+        "recent_citations": 1230
       }
     },
     {
@@ -20822,10 +20828,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 3756,
+        "citations": 3768,
         "h_index": 35,
         "recent_papers": 7,
-        "recent_citations": 1034
+        "recent_citations": 1036
       }
     },
     {
@@ -20875,10 +20881,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 581,
-        "citations": 10344,
+        "citations": 10384,
         "h_index": 25,
         "recent_papers": 356,
-        "recent_citations": 8696
+        "recent_citations": 8724
       }
     },
     {
@@ -20924,10 +20930,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 267,
+        "citations": 268,
         "h_index": 6,
         "recent_papers": 7,
-        "recent_citations": 188
+        "recent_citations": 189
       }
     },
     {
@@ -20978,10 +20984,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 6986,
+        "citations": 7030,
         "h_index": 39,
         "recent_papers": 15,
-        "recent_citations": 4198
+        "recent_citations": 4236
       }
     },
     {
@@ -21060,10 +21066,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 403,
+        "citations": 404,
         "h_index": 6,
         "recent_papers": 16,
-        "recent_citations": 239
+        "recent_citations": 240
       }
     },
     {
@@ -21160,10 +21166,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 1110,
+        "citations": 1118,
         "h_index": 19,
         "recent_papers": 32,
-        "recent_citations": 648
+        "recent_citations": 655
       }
     },
     {
@@ -21213,10 +21219,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 438,
-        "citations": 15408,
+        "citations": 15481,
         "h_index": 47,
         "recent_papers": 64,
-        "recent_citations": 7624
+        "recent_citations": 7679
       }
     },
     {
@@ -21267,10 +21273,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 1259,
+        "citations": 1266,
         "h_index": 20,
         "recent_papers": 28,
-        "recent_citations": 543
+        "recent_citations": 547
       }
     },
     {
@@ -21316,10 +21322,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 488,
+        "citations": 493,
         "h_index": 10,
         "recent_papers": 14,
-        "recent_citations": 209
+        "recent_citations": 212
       }
     },
     {
@@ -21365,10 +21371,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 503,
+        "citations": 505,
         "h_index": 11,
         "recent_papers": 13,
-        "recent_citations": 290
+        "recent_citations": 291
       }
     },
     {
@@ -21469,10 +21475,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1624,
+        "citations": 1631,
         "h_index": 20,
         "recent_papers": 7,
-        "recent_citations": 1005
+        "recent_citations": 1012
       }
     },
     {
@@ -21497,9 +21503,9 @@ window.KOREA_BIO_MAP = {
         "Chlorthalidone",
         "Ventricular Remodeling",
         "Ventricular Dysfunction, Left",
-        "diastolic dysfunction",
         "Ventricular Function, Left",
-        "epicardial adipose tissue"
+        "epicardial adipose tissue",
+        "mitral valve replacement"
       ],
       "techniques": [
         "머신러닝·AI",
@@ -21521,10 +21527,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 2282,
+        "citations": 2287,
         "h_index": 24,
         "recent_papers": 16,
-        "recent_citations": 1331
+        "recent_citations": 1335
       }
     },
     {
@@ -21624,10 +21630,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 204,
+        "citations": 205,
         "h_index": 8,
         "recent_papers": 13,
-        "recent_citations": 179
+        "recent_citations": 180
       }
     },
     {
@@ -21647,8 +21653,8 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "Health Status Disparities",
-        "workplace violence",
         "long working hours",
+        "workplace violence",
         "Socioeconomic Factors",
         "usual source of care",
         "Health Services Accessibility",
@@ -21672,10 +21678,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 2028,
+        "citations": 2038,
         "h_index": 24,
         "recent_papers": 14,
-        "recent_citations": 755
+        "recent_citations": 762
       }
     },
     {
@@ -21725,10 +21731,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 1080,
+        "citations": 1093,
         "h_index": 18,
         "recent_papers": 17,
-        "recent_citations": 627
+        "recent_citations": 637
       }
     },
     {
@@ -21777,10 +21783,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 743,
+        "citations": 744,
         "h_index": 14,
         "recent_papers": 17,
-        "recent_citations": 306
+        "recent_citations": 307
       }
     },
     {
@@ -21830,7 +21836,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 369,
+        "citations": 370,
         "h_index": 12,
         "recent_papers": 10,
         "recent_citations": 223
@@ -21882,10 +21888,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 298,
+        "citations": 299,
         "h_index": 11,
         "recent_papers": 8,
-        "recent_citations": 206
+        "recent_citations": 207
       }
     },
     {
@@ -21935,10 +21941,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 1440,
+        "citations": 1448,
         "h_index": 23,
         "recent_papers": 28,
-        "recent_citations": 916
+        "recent_citations": 923
       }
     },
     {
@@ -21988,10 +21994,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 190,
-        "citations": 3419,
+        "citations": 3436,
         "h_index": 33,
         "recent_papers": 38,
-        "recent_citations": 1469
+        "recent_citations": 1482
       }
     },
     {
@@ -22042,10 +22048,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 2221,
-        "h_index": 25,
+        "citations": 2231,
+        "h_index": 26,
         "recent_papers": 32,
-        "recent_citations": 1785
+        "recent_citations": 1795
       }
     },
     {
@@ -22094,10 +22100,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 7172,
+        "citations": 7217,
         "h_index": 28,
         "recent_papers": 32,
-        "recent_citations": 4449
+        "recent_citations": 4493
       }
     },
     {
@@ -22147,10 +22153,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2477,
-        "h_index": 32,
+        "citations": 2487,
+        "h_index": 33,
         "recent_papers": 10,
-        "recent_citations": 598
+        "recent_citations": 604
       }
     },
     {
@@ -22223,8 +22229,8 @@ window.KOREA_BIO_MAP = {
         "BRCA2 Protein",
         "myelodysplastic syndrome",
         "Leukemia, Myeloid, Acute",
-        "BRCA1 Protein",
-        "Genetic Testing"
+        "Genetic Testing",
+        "BRCA1 Protein"
       ],
       "techniques": [
         "RNA-seq·전사체",
@@ -22249,10 +22255,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 1945,
+        "citations": 1953,
         "h_index": 19,
         "recent_papers": 15,
-        "recent_citations": 408
+        "recent_citations": 413
       }
     },
     {
@@ -22303,10 +22309,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1571,
+        "citations": 1575,
         "h_index": 22,
         "recent_papers": 22,
-        "recent_citations": 688
+        "recent_citations": 690
       }
     },
     {
@@ -22331,9 +22337,9 @@ window.KOREA_BIO_MAP = {
         "Mammaplasty",
         "medical malpractice litigation",
         "breast reconstruction",
+        "Plastic Surgery Procedures",
         "immediate breast reconstruction",
-        "direct-to-implant reconstruction",
-        "Breast Implantation"
+        "direct-to-implant reconstruction"
       ],
       "techniques": [],
       "department": "의과대학",
@@ -22352,10 +22358,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 287,
+        "citations": 289,
         "h_index": 9,
         "recent_papers": 14,
-        "recent_citations": 197
+        "recent_citations": 199
       }
     },
     {
@@ -22403,10 +22409,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 2070,
+        "citations": 2080,
         "h_index": 27,
         "recent_papers": 24,
-        "recent_citations": 923
+        "recent_citations": 931
       }
     },
     {
@@ -22454,10 +22460,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 400,
+        "citations": 402,
         "h_index": 9,
         "recent_papers": 26,
-        "recent_citations": 317
+        "recent_citations": 318
       }
     },
     {
@@ -22559,10 +22565,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 3034,
+        "citations": 3042,
         "h_index": 31,
         "recent_papers": 8,
-        "recent_citations": 995
+        "recent_citations": 1000
       }
     },
     {
@@ -22607,10 +22613,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 13,
-        "citations": 260,
+        "citations": 262,
         "h_index": 9,
         "recent_papers": 0,
-        "recent_citations": 159
+        "recent_citations": 160
       }
     },
     {
@@ -22688,10 +22694,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 6,
-        "citations": 122,
+        "citations": 124,
         "h_index": 5,
         "recent_papers": 1,
-        "recent_citations": 74
+        "recent_citations": 76
       }
     },
     {
@@ -22736,10 +22742,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 906,
+        "citations": 907,
         "h_index": 20,
         "recent_papers": 6,
-        "recent_citations": 431
+        "recent_citations": 432
       }
     },
     {
@@ -22790,10 +22796,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 2702,
+        "citations": 2733,
         "h_index": 16,
         "recent_papers": 13,
-        "recent_citations": 1650
+        "recent_citations": 1670
       }
     },
     {
@@ -22844,10 +22850,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 1461,
+        "citations": 1470,
         "h_index": 23,
         "recent_papers": 16,
-        "recent_citations": 551
+        "recent_citations": 558
       }
     },
     {
@@ -22898,10 +22904,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1619,
+        "citations": 1625,
         "h_index": 20,
         "recent_papers": 12,
-        "recent_citations": 903
+        "recent_citations": 907
       }
     },
     {
@@ -22948,10 +22954,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 1714,
-        "h_index": 18,
+        "citations": 1722,
+        "h_index": 19,
         "recent_papers": 11,
-        "recent_citations": 1312
+        "recent_citations": 1319
       }
     },
     {
@@ -23002,10 +23008,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 4862,
+        "citations": 4871,
         "h_index": 36,
         "recent_papers": 16,
-        "recent_citations": 3550
+        "recent_citations": 3557
       }
     },
     {
@@ -23086,10 +23092,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1481,
+        "citations": 1484,
         "h_index": 16,
         "recent_papers": 1,
-        "recent_citations": 334
+        "recent_citations": 333
       }
     },
     {
@@ -23188,10 +23194,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 3521,
+        "citations": 3536,
         "h_index": 33,
         "recent_papers": 12,
-        "recent_citations": 951
+        "recent_citations": 957
       }
     },
     {
@@ -23291,10 +23297,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 5689,
+        "citations": 5750,
         "h_index": 32,
         "recent_papers": 19,
-        "recent_citations": 1698
+        "recent_citations": 1715
       }
     },
     {
@@ -23345,10 +23351,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 4968,
+        "citations": 4992,
         "h_index": 34,
         "recent_papers": 15,
-        "recent_citations": 1916
+        "recent_citations": 1927
       }
     },
     {
@@ -23400,10 +23406,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 914,
+        "citations": 917,
         "h_index": 15,
         "recent_papers": 21,
-        "recent_citations": 622
+        "recent_citations": 623
       }
     },
     {
@@ -23486,10 +23492,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1584,
+        "citations": 1591,
         "h_index": 22,
         "recent_papers": 2,
-        "recent_citations": 366
+        "recent_citations": 369
       }
     },
     {
@@ -23540,10 +23546,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 745,
-        "citations": 16806,
+        "citations": 16866,
         "h_index": 42,
         "recent_papers": 90,
-        "recent_citations": 6261
+        "recent_citations": 6297
       }
     },
     {
@@ -23595,10 +23601,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 146,
-        "citations": 4340,
+        "citations": 4350,
         "h_index": 34,
         "recent_papers": 14,
-        "recent_citations": 1346
+        "recent_citations": 1352
       }
     },
     {
@@ -23647,10 +23653,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 1785,
+        "citations": 1793,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 1390
+        "recent_citations": 1397
       }
     },
     {
@@ -23677,7 +23683,7 @@ window.KOREA_BIO_MAP = {
         "NFKB2",
         "Ovarian Neoplasms",
         "platinum-resistant ovarian cancer",
-        "cediranib"
+        "homologous recombination deficiency"
       ],
       "techniques": [
         "차세대 시퀀싱(NGS)",
@@ -23702,10 +23708,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 6937,
+        "citations": 6956,
         "h_index": 34,
         "recent_papers": 23,
-        "recent_citations": 3957
+        "recent_citations": 3971
       }
     },
     {
@@ -23732,7 +23738,7 @@ window.KOREA_BIO_MAP = {
         "durable clinical benefit",
         "tumor immune microenvironment",
         "bevacizumab",
-        "gene regulatory networks"
+        "Chemokine CXCL9"
       ],
       "techniques": [
         "RNA-seq·전사체",
@@ -23757,10 +23763,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 3472,
+        "citations": 3485,
         "h_index": 28,
         "recent_papers": 34,
-        "recent_citations": 1888
+        "recent_citations": 1895
       }
     },
     {
@@ -23811,10 +23817,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 4718,
+        "citations": 4729,
         "h_index": 37,
         "recent_papers": 21,
-        "recent_citations": 2092
+        "recent_citations": 2101
       }
     },
     {
@@ -23865,10 +23871,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 1778,
+        "citations": 1784,
         "h_index": 23,
         "recent_papers": 4,
-        "recent_citations": 860
+        "recent_citations": 863
       }
     },
     {
@@ -23916,10 +23922,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 3046,
+        "citations": 3053,
         "h_index": 30,
         "recent_papers": 19,
-        "recent_citations": 971
+        "recent_citations": 972
       }
     },
     {
@@ -23970,10 +23976,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 3130,
+        "citations": 3143,
         "h_index": 31,
         "recent_papers": 20,
-        "recent_citations": 1188
+        "recent_citations": 1194
       }
     },
     {
@@ -24053,10 +24059,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 754,
+        "citations": 757,
         "h_index": 16,
         "recent_papers": 13,
-        "recent_citations": 364
+        "recent_citations": 366
       }
     },
     {
@@ -24108,10 +24114,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 1025,
+        "citations": 1028,
         "h_index": 18,
         "recent_papers": 12,
-        "recent_citations": 550
+        "recent_citations": 552
       }
     },
     {
@@ -24162,10 +24168,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 188,
-        "citations": 10279,
+        "citations": 10319,
         "h_index": 51,
         "recent_papers": 18,
-        "recent_citations": 2597
+        "recent_citations": 2614
       }
     },
     {
@@ -24212,10 +24218,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 17,
-        "citations": 308,
+        "citations": 312,
         "h_index": 11,
         "recent_papers": 6,
-        "recent_citations": 164
+        "recent_citations": 168
       }
     },
     {
@@ -24262,10 +24268,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 3498,
+        "citations": 3512,
         "h_index": 32,
         "recent_papers": 8,
-        "recent_citations": 1847
+        "recent_citations": 1858
       }
     },
     {
@@ -24315,10 +24321,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 2951,
+        "citations": 2968,
         "h_index": 30,
         "recent_papers": 21,
-        "recent_citations": 1548
+        "recent_citations": 1561
       }
     },
     {
@@ -24363,10 +24369,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 652,
+        "citations": 658,
         "h_index": 14,
         "recent_papers": 10,
-        "recent_citations": 422
+        "recent_citations": 427
       }
     },
     {
@@ -24416,10 +24422,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 2477,
+        "citations": 2490,
         "h_index": 22,
         "recent_papers": 31,
-        "recent_citations": 1235
+        "recent_citations": 1248
       }
     },
     {
@@ -24467,10 +24473,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 251,
+        "citations": 252,
         "h_index": 8,
         "recent_papers": 9,
-        "recent_citations": 229
+        "recent_citations": 230
       }
     },
     {
@@ -24515,10 +24521,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 982,
+        "citations": 988,
         "h_index": 12,
         "recent_papers": 11,
-        "recent_citations": 591
+        "recent_citations": 596
       }
     },
     {
@@ -24568,10 +24574,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 2620,
+        "citations": 2636,
         "h_index": 31,
         "recent_papers": 11,
-        "recent_citations": 971
+        "recent_citations": 979
       }
     },
     {
@@ -24616,10 +24622,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 1031,
+        "citations": 1033,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 328
+        "recent_citations": 330
       }
     },
     {
@@ -24670,10 +24676,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 2724,
+        "citations": 2737,
         "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 825
+        "recent_citations": 830
       }
     },
     {
@@ -24723,7 +24729,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 3174,
+        "citations": 3180,
         "h_index": 28,
         "recent_papers": 4,
         "recent_citations": 574
@@ -24902,10 +24908,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2448,
+        "citations": 2462,
         "h_index": 27,
         "recent_papers": 17,
-        "recent_citations": 799
+        "recent_citations": 813
       }
     },
     {
@@ -25004,10 +25010,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 769,
+        "citations": 773,
         "h_index": 16,
         "recent_papers": 21,
-        "recent_citations": 511
+        "recent_citations": 514
       }
     },
     {
@@ -25052,7 +25058,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 229,
+        "citations": 230,
         "h_index": 9,
         "recent_papers": 0,
         "recent_citations": 86
@@ -25103,10 +25109,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 411,
+        "citations": 415,
         "h_index": 12,
         "recent_papers": 5,
-        "recent_citations": 226
+        "recent_citations": 229
       }
     },
     {
@@ -25155,10 +25161,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1601,
+        "citations": 1606,
         "h_index": 13,
         "recent_papers": 3,
-        "recent_citations": 649
+        "recent_citations": 653
       }
     },
     {
@@ -25209,10 +25215,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1022,
+        "citations": 1024,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 383
+        "recent_citations": 384
       }
     },
     {
@@ -25262,10 +25268,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 453,
+        "citations": 455,
         "h_index": 12,
         "recent_papers": 7,
-        "recent_citations": 218
+        "recent_citations": 219
       }
     },
     {
@@ -25363,10 +25369,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 1384,
+        "citations": 1390,
         "h_index": 23,
         "recent_papers": 15,
-        "recent_citations": 1133
+        "recent_citations": 1139
       }
     },
     {
@@ -25414,7 +25420,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 460,
+        "citations": 461,
         "h_index": 10,
         "recent_papers": 8,
         "recent_citations": 217
@@ -25514,10 +25520,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1507,
+        "citations": 1514,
         "h_index": 11,
         "recent_papers": 18,
-        "recent_citations": 1143
+        "recent_citations": 1150
       }
     },
     {
@@ -25615,10 +25621,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 2163,
+        "citations": 2170,
         "h_index": 25,
         "recent_papers": 42,
-        "recent_citations": 1625
+        "recent_citations": 1631
       }
     },
     {
@@ -25667,10 +25673,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 2526,
+        "citations": 2539,
         "h_index": 28,
         "recent_papers": 52,
-        "recent_citations": 2090
+        "recent_citations": 2102
       }
     },
     {
@@ -25765,10 +25771,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 6,
-        "citations": 70,
+        "citations": 71,
         "h_index": 5,
         "recent_papers": 5,
-        "recent_citations": 69
+        "recent_citations": 70
       }
     },
     {
@@ -25814,10 +25820,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 330,
+        "citations": 332,
         "h_index": 9,
         "recent_papers": 27,
-        "recent_citations": 302
+        "recent_citations": 304
       }
     },
     {
@@ -25868,10 +25874,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 243,
-        "citations": 5869,
+        "citations": 5891,
         "h_index": 42,
         "recent_papers": 82,
-        "recent_citations": 3401
+        "recent_citations": 3419
       }
     },
     {
@@ -25922,10 +25928,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 2972,
+        "citations": 2990,
         "h_index": 22,
         "recent_papers": 21,
-        "recent_citations": 1481
+        "recent_citations": 1494
       }
     },
     {
@@ -25973,10 +25979,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 963,
+        "citations": 965,
         "h_index": 14,
         "recent_papers": 17,
-        "recent_citations": 346
+        "recent_citations": 347
       }
     },
     {
@@ -26003,7 +26009,7 @@ window.KOREA_BIO_MAP = {
         "Endovascular Procedures",
         "mechanical thrombectomy",
         "Registries",
-        "stroke recurrence"
+        "Brain Ischemia"
       ],
       "techniques": [
         "MRI·PET 영상",
@@ -26026,10 +26032,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 358,
-        "citations": 7335,
+        "citations": 7362,
         "h_index": 24,
         "recent_papers": 208,
-        "recent_citations": 5352
+        "recent_citations": 5379
       }
     },
     {
@@ -26079,11 +26085,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 166,
-        "citations": 6182,
+        "papers": 167,
+        "citations": 6217,
         "h_index": 39,
-        "recent_papers": 54,
-        "recent_citations": 3444
+        "recent_papers": 55,
+        "recent_citations": 3468
       }
     },
     {
@@ -26131,10 +26137,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 2313,
+        "citations": 2315,
         "h_index": 21,
         "recent_papers": 6,
-        "recent_citations": 737
+        "recent_citations": 739
       }
     },
     {
@@ -26181,10 +26187,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 2119,
+        "citations": 2125,
         "h_index": 25,
         "recent_papers": 25,
-        "recent_citations": 760
+        "recent_citations": 763
       }
     },
     {
@@ -26229,10 +26235,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 3,
-        "citations": 40,
+        "citations": 41,
         "h_index": 2,
         "recent_papers": 1,
-        "recent_citations": 26
+        "recent_citations": 27
       }
     },
     {
@@ -26282,10 +26288,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 2922,
+        "citations": 2934,
         "h_index": 29,
         "recent_papers": 5,
-        "recent_citations": 484
+        "recent_citations": 487
       }
     },
     {
@@ -26336,10 +26342,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 2063,
+        "citations": 2077,
         "h_index": 21,
         "recent_papers": 2,
-        "recent_citations": 546
+        "recent_citations": 556
       }
     },
     {
@@ -26390,10 +26396,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 711,
-        "citations": 16024,
+        "citations": 16092,
         "h_index": 42,
         "recent_papers": 306,
-        "recent_citations": 6642
+        "recent_citations": 6692
       }
     },
     {
@@ -26438,10 +26444,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 346,
+        "citations": 347,
         "h_index": 6,
         "recent_papers": 4,
-        "recent_citations": 196
+        "recent_citations": 197
       }
     },
     {
@@ -26492,10 +26498,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 2400,
+        "citations": 2409,
         "h_index": 25,
         "recent_papers": 11,
-        "recent_citations": 1700
+        "recent_citations": 1706
       }
     },
     {
@@ -26590,10 +26596,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 942,
+        "citations": 945,
         "h_index": 17,
         "recent_papers": 13,
-        "recent_citations": 720
+        "recent_citations": 723
       }
     },
     {
@@ -26644,10 +26650,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 1208,
+        "citations": 1212,
         "h_index": 17,
         "recent_papers": 43,
-        "recent_citations": 980
+        "recent_citations": 984
       }
     },
     {
@@ -26697,10 +26703,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 448,
-        "citations": 13160,
+        "citations": 13232,
         "h_index": 29,
         "recent_papers": 152,
-        "recent_citations": 8352
+        "recent_citations": 8416
       }
     },
     {
@@ -26747,10 +26753,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1545,
+        "citations": 1553,
         "h_index": 21,
         "recent_papers": 10,
-        "recent_citations": 735
+        "recent_citations": 743
       }
     },
     {
@@ -26798,10 +26804,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 972,
-        "citations": 23607,
+        "citations": 23735,
         "h_index": 73,
         "recent_papers": 232,
-        "recent_citations": 13139
+        "recent_citations": 13248
       }
     },
     {
@@ -26851,10 +26857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 1043,
+        "citations": 1054,
         "h_index": 15,
         "recent_papers": 16,
-        "recent_citations": 653
+        "recent_citations": 662
       }
     },
     {
@@ -26903,10 +26909,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 8733,
+        "citations": 8801,
         "h_index": 40,
         "recent_papers": 73,
-        "recent_citations": 5399
+        "recent_citations": 5458
       }
     },
     {
@@ -27035,10 +27041,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1250,
+        "citations": 1252,
         "h_index": 18,
         "recent_papers": 14,
-        "recent_citations": 720
+        "recent_citations": 722
       }
     },
     {
@@ -27096,7 +27102,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.dkucblab.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3420-8446",
       "retired": false,
@@ -27112,10 +27118,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 3894,
+        "citations": 3909,
         "h_index": 24,
         "recent_papers": 14,
-        "recent_citations": 2430
+        "recent_citations": 2441
       }
     },
     {
@@ -27215,10 +27221,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 4871,
+        "citations": 4913,
         "h_index": 37,
         "recent_papers": 33,
-        "recent_citations": 2319
+        "recent_citations": 2349
       }
     },
     {
@@ -27263,10 +27269,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 6,
-        "citations": 43,
+        "citations": 44,
         "h_index": 2,
         "recent_papers": 5,
-        "recent_citations": 40
+        "recent_citations": 41
       }
     },
     {
@@ -27318,10 +27324,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 396,
-        "citations": 17322,
+        "citations": 17357,
         "h_index": 72,
         "recent_papers": 30,
-        "recent_citations": 4596
+        "recent_citations": 4618
       }
     },
     {
@@ -27368,10 +27374,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 803,
+        "citations": 809,
         "h_index": 18,
         "recent_papers": 18,
-        "recent_citations": 583
+        "recent_citations": 589
       }
     },
     {
@@ -27422,10 +27428,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 1207,
+        "citations": 1212,
         "h_index": 17,
         "recent_papers": 12,
-        "recent_citations": 589
+        "recent_citations": 594
       }
     },
     {
@@ -27473,10 +27479,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 736,
+        "citations": 742,
         "h_index": 16,
         "recent_papers": 13,
-        "recent_citations": 508
+        "recent_citations": 514
       }
     },
     {
@@ -27572,10 +27578,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 412,
+        "citations": 414,
         "h_index": 11,
         "recent_papers": 7,
-        "recent_citations": 178
+        "recent_citations": 180
       }
     },
     {
@@ -27625,10 +27631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 1407,
+        "citations": 1413,
         "h_index": 22,
         "recent_papers": 8,
-        "recent_citations": 813
+        "recent_citations": 818
       }
     },
     {
@@ -27677,10 +27683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 2223,
+        "citations": 2233,
         "h_index": 26,
         "recent_papers": 5,
-        "recent_citations": 707
+        "recent_citations": 712
       }
     },
     {
@@ -27730,10 +27736,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 1575,
+        "citations": 1580,
         "h_index": 17,
         "recent_papers": 1,
-        "recent_citations": 272
+        "recent_citations": 275
       }
     },
     {
@@ -27826,10 +27832,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 539,
+        "citations": 540,
         "h_index": 10,
         "recent_papers": 2,
-        "recent_citations": 165
+        "recent_citations": 166
       }
     },
     {
@@ -27928,10 +27934,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 7640,
+        "citations": 7682,
         "h_index": 30,
         "recent_papers": 14,
-        "recent_citations": 4498
+        "recent_citations": 4528
       }
     },
     {
@@ -28011,10 +28017,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 671,
+        "citations": 673,
         "h_index": 15,
         "recent_papers": 24,
-        "recent_citations": 543
+        "recent_citations": 545
       }
     },
     {
@@ -28060,10 +28066,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 8,
-        "citations": 191,
+        "citations": 192,
         "h_index": 2,
         "recent_papers": 7,
-        "recent_citations": 190
+        "recent_citations": 191
       }
     },
     {
@@ -28142,10 +28148,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 174,
+        "citations": 176,
         "h_index": 6,
         "recent_papers": 4,
-        "recent_citations": 78
+        "recent_citations": 80
       }
     },
     {
@@ -28196,10 +28202,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 3377,
+        "citations": 3385,
         "h_index": 25,
         "recent_papers": 29,
-        "recent_citations": 1732
+        "recent_citations": 1738
       }
     },
     {
@@ -28280,10 +28286,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1258,
+        "citations": 1263,
         "h_index": 18,
         "recent_papers": 16,
-        "recent_citations": 641
+        "recent_citations": 645
       }
     },
     {
@@ -28415,8 +28421,8 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 374,
-        "h_index": 10,
+        "citations": 375,
+        "h_index": 11,
         "recent_papers": 6,
         "recent_citations": 144
       }
@@ -28464,10 +28470,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 564,
-        "h_index": 7,
+        "citations": 566,
+        "h_index": 8,
         "recent_papers": 6,
-        "recent_citations": 240
+        "recent_citations": 242
       }
     },
     {
@@ -28519,10 +28525,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 158,
-        "citations": 4096,
+        "citations": 4112,
         "h_index": 36,
         "recent_papers": 36,
-        "recent_citations": 1516
+        "recent_citations": 1523
       }
     },
     {
@@ -28571,7 +28577,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 557,
+        "citations": 558,
         "h_index": 12,
         "recent_papers": 23,
         "recent_citations": 336
@@ -28625,10 +28631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 3533,
+        "citations": 3547,
         "h_index": 22,
         "recent_papers": 6,
-        "recent_citations": 668
+        "recent_citations": 674
       }
     },
     {
@@ -28680,10 +28686,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 2293,
+        "citations": 2305,
         "h_index": 25,
         "recent_papers": 38,
-        "recent_citations": 1439
+        "recent_citations": 1448
       }
     },
     {
@@ -28729,10 +28735,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 95,
-        "citations": 1597,
+        "citations": 1602,
         "h_index": 20,
         "recent_papers": 24,
-        "recent_citations": 717
+        "recent_citations": 721
       }
     },
     {
@@ -28883,10 +28889,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 3261,
+        "citations": 3271,
         "h_index": 33,
         "recent_papers": 16,
-        "recent_citations": 1054
+        "recent_citations": 1058
       }
     },
     {
@@ -28986,10 +28992,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1347,
+        "citations": 1351,
         "h_index": 19,
         "recent_papers": 4,
-        "recent_citations": 402
+        "recent_citations": 404
       }
     },
     {
@@ -29040,10 +29046,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 3771,
+        "citations": 3782,
         "h_index": 34,
         "recent_papers": 15,
-        "recent_citations": 2079
+        "recent_citations": 2090
       }
     },
     {
@@ -29111,7 +29117,7 @@ window.KOREA_BIO_MAP = {
       "position": "교수",
       "company": "",
       "keywords": [
-        "eosinophilic esophagitis",
+        "Eosinophilic Esophagitis",
         "foreign body ingestion",
         "spontaneous passage",
         "peripheral eosinophil count",
@@ -29137,10 +29143,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 358,
+        "citations": 359,
         "h_index": 11,
         "recent_papers": 11,
-        "recent_citations": 159
+        "recent_citations": 160
       }
     },
     {
@@ -29188,10 +29194,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 687,
+        "citations": 690,
         "h_index": 10,
         "recent_papers": 7,
-        "recent_citations": 363
+        "recent_citations": 366
       }
     },
     {
@@ -29239,10 +29245,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 746,
+        "citations": 747,
         "h_index": 17,
         "recent_papers": 3,
-        "recent_citations": 332
+        "recent_citations": 333
       }
     },
     {
@@ -29293,10 +29299,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 716,
+        "citations": 718,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 252
+        "recent_citations": 254
       }
     },
     {
@@ -29347,10 +29353,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2899,
+        "citations": 2907,
         "h_index": 22,
         "recent_papers": 7,
-        "recent_citations": 792
+        "recent_citations": 797
       }
     },
     {
@@ -29398,10 +29404,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 3985,
+        "citations": 4004,
         "h_index": 34,
         "recent_papers": 30,
-        "recent_citations": 2135
+        "recent_citations": 2147
       }
     },
     {
@@ -29449,10 +29455,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 44,
-        "citations": 1926,
+        "citations": 1935,
         "h_index": 20,
         "recent_papers": 3,
-        "recent_citations": 598
+        "recent_citations": 605
       }
     },
     {
@@ -29498,7 +29504,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 273,
+        "citations": 274,
         "h_index": 7,
         "recent_papers": 6,
         "recent_citations": 96
@@ -29549,7 +29555,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 992,
+        "citations": 994,
         "h_index": 11,
         "recent_papers": 14,
         "recent_citations": 446
@@ -29598,10 +29604,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 352,
+        "citations": 353,
         "h_index": 9,
         "recent_papers": 5,
-        "recent_citations": 170
+        "recent_citations": 171
       }
     },
     {
@@ -29696,10 +29702,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 419,
+        "citations": 420,
         "h_index": 9,
         "recent_papers": 6,
-        "recent_citations": 224
+        "recent_citations": 225
       }
     },
     {
@@ -29747,10 +29753,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 11,
-        "citations": 185,
+        "citations": 187,
         "h_index": 5,
         "recent_papers": 0,
-        "recent_citations": 85
+        "recent_citations": 87
       }
     },
     {
@@ -29812,7 +29818,9 @@ window.KOREA_BIO_MAP = {
         "treatment-free remission",
         "peritoneal cancer index"
       ],
-      "techniques": [],
+      "techniques": [
+        "임상시험"
+      ],
       "department": "의과대학",
       "lab": {},
       "orcid": "0000-0002-3552-5988",
@@ -29829,10 +29837,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 2348,
+        "citations": 2354,
         "h_index": 21,
         "recent_papers": 15,
-        "recent_citations": 765
+        "recent_citations": 768
       }
     },
     {
@@ -29881,10 +29889,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 518,
+        "citations": 523,
         "h_index": 8,
         "recent_papers": 7,
-        "recent_citations": 175
+        "recent_citations": 176
       }
     },
     {
@@ -29932,10 +29940,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 394,
+        "citations": 395,
         "h_index": 11,
         "recent_papers": 8,
-        "recent_citations": 233
+        "recent_citations": 234
       }
     },
     {
@@ -29988,7 +29996,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 1052,
+        "citations": 1053,
         "h_index": 19,
         "recent_papers": 19,
         "recent_citations": 529
@@ -30040,10 +30048,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 1588,
+        "citations": 1594,
         "h_index": 14,
         "recent_papers": 42,
-        "recent_citations": 1080
+        "recent_citations": 1086
       }
     },
     {
@@ -30089,10 +30097,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 231,
+        "citations": 232,
         "h_index": 8,
         "recent_papers": 7,
-        "recent_citations": 155
+        "recent_citations": 156
       }
     },
     {
@@ -30193,10 +30201,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 1068,
+        "citations": 1078,
         "h_index": 17,
         "recent_papers": 22,
-        "recent_citations": 698
+        "recent_citations": 708
       }
     },
     {
@@ -30297,10 +30305,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 219,
-        "citations": 3786,
+        "citations": 3811,
         "h_index": 32,
         "recent_papers": 54,
-        "recent_citations": 1799
+        "recent_citations": 1818
       }
     },
     {
@@ -30348,10 +30356,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 513,
+        "citations": 516,
         "h_index": 13,
         "recent_papers": 6,
-        "recent_citations": 318
+        "recent_citations": 321
       }
     },
     {
@@ -30400,10 +30408,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 280,
+        "citations": 281,
         "h_index": 11,
         "recent_papers": 17,
-        "recent_citations": 220
+        "recent_citations": 221
       }
     },
     {
@@ -30432,9 +30440,7 @@ window.KOREA_BIO_MAP = {
         "pulmonary artery pseudoaneurysm",
         "portal vein recanalization"
       ],
-      "techniques": [
-        "MRI·PET 영상"
-      ],
+      "techniques": [],
       "department": "의과대학",
       "lab": {},
       "orcid": "0000-0001-8941-3482",
@@ -30451,10 +30457,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 191,
+        "citations": 192,
         "h_index": 8,
         "recent_papers": 8,
-        "recent_citations": 85
+        "recent_citations": 86
       }
     },
     {
@@ -30554,10 +30560,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 1275,
+        "citations": 1282,
         "h_index": 15,
         "recent_papers": 4,
-        "recent_citations": 354
+        "recent_citations": 357
       }
     },
     {
@@ -30609,10 +30615,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 204,
-        "citations": 2880,
+        "citations": 2890,
         "h_index": 28,
         "recent_papers": 35,
-        "recent_citations": 1262
+        "recent_citations": 1269
       }
     },
     {
@@ -30762,10 +30768,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 1474,
+        "citations": 1478,
         "h_index": 22,
         "recent_papers": 25,
-        "recent_citations": 1023
+        "recent_citations": 1028
       }
     },
     {
@@ -30815,10 +30821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 38,
-        "citations": 415,
+        "citations": 417,
         "h_index": 12,
         "recent_papers": 27,
-        "recent_citations": 320
+        "recent_citations": 322
       }
     },
     {
@@ -30915,10 +30921,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 331,
+        "citations": 335,
         "h_index": 9,
         "recent_papers": 8,
-        "recent_citations": 292
+        "recent_citations": 296
       }
     },
     {
@@ -30964,10 +30970,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 13,
-        "citations": 670,
-        "h_index": 9,
+        "citations": 675,
+        "h_index": 10,
         "recent_papers": 9,
-        "recent_citations": 387
+        "recent_citations": 391
       }
     },
     {
@@ -31015,10 +31021,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 147,
+        "citations": 148,
         "h_index": 7,
         "recent_papers": 15,
-        "recent_citations": 113
+        "recent_citations": 114
       }
     },
     {
@@ -31117,10 +31123,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1028,
+        "citations": 1040,
         "h_index": 14,
         "recent_papers": 37,
-        "recent_citations": 992
+        "recent_citations": 1004
       }
     },
     {
@@ -31166,10 +31172,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 278,
+        "citations": 279,
         "h_index": 7,
         "recent_papers": 5,
-        "recent_citations": 244
+        "recent_citations": 245
       }
     },
     {
@@ -31215,10 +31221,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 208,
+        "citations": 209,
         "h_index": 7,
         "recent_papers": 15,
-        "recent_citations": 177
+        "recent_citations": 178
       }
     },
     {
@@ -31269,10 +31275,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 6982,
+        "citations": 7013,
         "h_index": 45,
         "recent_papers": 19,
-        "recent_citations": 3485
+        "recent_citations": 3510
       }
     },
     {
@@ -31372,10 +31378,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 1309,
+        "citations": 1314,
         "h_index": 18,
         "recent_papers": 2,
-        "recent_citations": 370
+        "recent_citations": 372
       }
     },
     {
@@ -31462,7 +31468,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/kooslaborotory/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-6804-741X",
       "retired": false,
@@ -31478,10 +31484,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 3867,
+        "citations": 3876,
         "h_index": 28,
         "recent_papers": 19,
-        "recent_citations": 1766
+        "recent_citations": 1772
       }
     },
     {
@@ -31565,7 +31571,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/fsdlab/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-8564-6999",
       "retired": false,
@@ -31581,10 +31587,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 295,
-        "citations": 6646,
+        "citations": 6670,
         "h_index": 26,
         "recent_papers": 184,
-        "recent_citations": 5350
+        "recent_citations": 5368
       }
     },
     {
@@ -31629,10 +31635,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 330,
+        "citations": 335,
         "h_index": 12,
         "recent_papers": 13,
-        "recent_citations": 316
+        "recent_citations": 321
       }
     },
     {
@@ -31680,10 +31686,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 1011,
+        "citations": 1014,
         "h_index": 18,
         "recent_papers": 20,
-        "recent_citations": 680
+        "recent_citations": 682
       }
     },
     {
@@ -31731,10 +31737,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 776,
+        "citations": 779,
         "h_index": 15,
         "recent_papers": 11,
-        "recent_citations": 665
+        "recent_citations": 667
       }
     },
     {
@@ -31781,10 +31787,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 675,
+        "citations": 680,
         "h_index": 15,
         "recent_papers": 16,
-        "recent_citations": 515
+        "recent_citations": 520
       }
     },
     {
@@ -31833,10 +31839,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1762,
+        "citations": 1769,
         "h_index": 17,
         "recent_papers": 9,
-        "recent_citations": 498
+        "recent_citations": 501
       }
     },
     {
@@ -31937,10 +31943,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 501,
+        "citations": 502,
         "h_index": 10,
         "recent_papers": 13,
-        "recent_citations": 308
+        "recent_citations": 309
       }
     },
     {
@@ -32031,7 +32037,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/drewkimlab/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7656-9920",
       "retired": false,
@@ -32047,10 +32053,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 164,
-        "citations": 4544,
+        "citations": 4565,
         "h_index": 34,
         "recent_papers": 23,
-        "recent_citations": 1957
+        "recent_citations": 1975
       }
     },
     {
@@ -32148,7 +32154,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 581,
+        "citations": 583,
         "h_index": 12,
         "recent_papers": 11,
         "recent_citations": 414
@@ -32196,7 +32202,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 206,
+        "citations": 207,
         "h_index": 3,
         "recent_papers": 0,
         "recent_citations": 73
@@ -32247,10 +32253,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 1320,
+        "citations": 1323,
         "h_index": 12,
         "recent_papers": 42,
-        "recent_citations": 981
+        "recent_citations": 984
       }
     },
     {
@@ -32329,10 +32335,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1112,
+        "citations": 1114,
         "h_index": 14,
         "recent_papers": 17,
-        "recent_citations": 415
+        "recent_citations": 417
       }
     },
     {
@@ -32383,10 +32389,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 3488,
+        "citations": 3499,
         "h_index": 34,
         "recent_papers": 21,
-        "recent_citations": 1625
+        "recent_citations": 1633
       }
     },
     {
@@ -32433,10 +32439,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 2491,
+        "citations": 2519,
         "h_index": 28,
         "recent_papers": 25,
-        "recent_citations": 1398
+        "recent_citations": 1417
       }
     },
     {
@@ -32531,10 +32537,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 196,
-        "h_index": 6,
+        "citations": 199,
+        "h_index": 7,
         "recent_papers": 8,
-        "recent_citations": 79
+        "recent_citations": 82
       }
     },
     {
@@ -32585,10 +32591,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 244,
-        "citations": 14314,
+        "citations": 14372,
         "h_index": 47,
         "recent_papers": 24,
-        "recent_citations": 4842
+        "recent_citations": 4866
       }
     },
     {
@@ -32640,10 +32646,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 2441,
+        "citations": 2450,
         "h_index": 28,
         "recent_papers": 10,
-        "recent_citations": 588
+        "recent_citations": 589
       }
     },
     {
@@ -32690,10 +32696,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 2077,
+        "citations": 2085,
         "h_index": 21,
         "recent_papers": 5,
-        "recent_citations": 491
+        "recent_citations": 493
       }
     },
     {
@@ -32777,10 +32783,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 7442,
+        "citations": 7463,
         "h_index": 46,
         "recent_papers": 36,
-        "recent_citations": 3103
+        "recent_citations": 3119
       }
     },
     {
@@ -32803,8 +32809,8 @@ window.KOREA_BIO_MAP = {
         "Saccharomyces cerevisiae",
         "Saccharomyces cerevisiae Proteins",
         "Histones",
-        "histone ubiquitination",
         "post-translational modification",
+        "histone ubiquitination",
         "replicative lifespan",
         "Gene Expression Regulation, Fungal"
       ],
@@ -32866,7 +32872,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/knu-lme/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3367-9887",
       "retired": false,
@@ -32882,10 +32888,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 966,
+        "citations": 969,
         "h_index": 17,
         "recent_papers": 17,
-        "recent_citations": 772
+        "recent_citations": 775
       }
     },
     {
@@ -32965,10 +32971,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 933,
+        "citations": 935,
         "h_index": 14,
         "recent_papers": 10,
-        "recent_citations": 498
+        "recent_citations": 501
       }
     },
     {
@@ -33019,10 +33025,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 1774,
+        "citations": 1778,
         "h_index": 25,
         "recent_papers": 16,
-        "recent_citations": 1008
+        "recent_citations": 1009
       }
     },
     {
@@ -33109,7 +33115,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/knu-leb/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4342-1863",
       "retired": false,
@@ -33124,11 +33130,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 64,
-        "citations": 1276,
+        "papers": 65,
+        "citations": 1282,
         "h_index": 19,
-        "recent_papers": 32,
-        "recent_citations": 841
+        "recent_papers": 33,
+        "recent_citations": 847
       }
     },
     {
@@ -33176,10 +33182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 2410,
-        "h_index": 22,
+        "citations": 2422,
+        "h_index": 23,
         "recent_papers": 14,
-        "recent_citations": 1456
+        "recent_citations": 1466
       }
     },
     {
@@ -33228,10 +33234,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 2570,
+        "citations": 2584,
         "h_index": 22,
         "recent_papers": 50,
-        "recent_citations": 1934
+        "recent_citations": 1948
       }
     },
     {
@@ -33322,7 +33328,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/site/kimlabknu/website-builder/events",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-5855-643X",
       "retired": false,
@@ -33338,10 +33344,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 4843,
+        "citations": 4856,
         "h_index": 38,
         "recent_papers": 33,
-        "recent_citations": 2231
+        "recent_citations": 2241
       }
     },
     {
@@ -33371,8 +33377,8 @@ window.KOREA_BIO_MAP = {
       ],
       "techniques": [
         "RNA-seq·전사체",
-        "후성유전 분석",
         "단백체",
+        "후성유전 분석",
         "질량분석",
         "차세대 시퀀싱(NGS)"
       ],
@@ -33392,10 +33398,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 5918,
+        "citations": 5930,
         "h_index": 23,
         "recent_papers": 40,
-        "recent_citations": 3188
+        "recent_citations": 3200
       }
     },
     {
@@ -33442,7 +33448,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 442,
+        "citations": 443,
         "h_index": 12,
         "recent_papers": 23,
         "recent_citations": 345
@@ -33537,7 +33543,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://skjung05.wixsite.com/knu-lab/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-0956-7367",
       "retired": false,
@@ -33553,10 +33559,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 4290,
-        "h_index": 36,
+        "citations": 4304,
+        "h_index": 37,
         "recent_papers": 49,
-        "recent_citations": 2164
+        "recent_citations": 2175
       }
     },
     {
@@ -33607,10 +33613,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 261,
-        "citations": 7363,
+        "citations": 7384,
         "h_index": 45,
         "recent_papers": 93,
-        "recent_citations": 3312
+        "recent_citations": 3328
       }
     },
     {
@@ -33659,11 +33665,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 198,
-        "citations": 14272,
+        "papers": 200,
+        "citations": 14356,
         "h_index": 43,
-        "recent_papers": 46,
-        "recent_citations": 5252
+        "recent_papers": 48,
+        "recent_citations": 5294
       }
     },
     {
@@ -33710,10 +33716,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 930,
-        "citations": 5472,
+        "citations": 5481,
         "h_index": 18,
         "recent_papers": 102,
-        "recent_citations": 2595
+        "recent_citations": 2604
       }
     },
     {
@@ -33762,10 +33768,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 732,
+        "citations": 735,
         "h_index": 16,
         "recent_papers": 17,
-        "recent_citations": 560
+        "recent_citations": 563
       }
     },
     {
@@ -33816,10 +33822,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 3842,
+        "citations": 3851,
         "h_index": 36,
         "recent_papers": 25,
-        "recent_citations": 1466
+        "recent_citations": 1470
       }
     },
     {
@@ -33870,10 +33876,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 307,
-        "citations": 14474,
+        "citations": 14574,
         "h_index": 64,
         "recent_papers": 36,
-        "recent_citations": 5125
+        "recent_citations": 5204
       }
     },
     {
@@ -33924,10 +33930,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 430,
-        "citations": 13197,
+        "citations": 13253,
         "h_index": 58,
         "recent_papers": 42,
-        "recent_citations": 3055
+        "recent_citations": 3084
       }
     },
     {
@@ -34052,7 +34058,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://klit.snu.ac.kr/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -34068,10 +34074,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 4511,
+        "citations": 4532,
         "h_index": 32,
         "recent_papers": 13,
-        "recent_citations": 1885
+        "recent_citations": 1898
       }
     },
     {
@@ -34122,10 +34128,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 207,
-        "citations": 35086,
+        "citations": 35394,
         "h_index": 82,
         "recent_papers": 14,
-        "recent_citations": 16666
+        "recent_citations": 16909
       }
     },
     {
@@ -34176,10 +34182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 4701,
+        "citations": 4731,
         "h_index": 35,
         "recent_papers": 14,
-        "recent_citations": 1851
+        "recent_citations": 1871
       }
     },
     {
@@ -34230,10 +34236,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 5405,
+        "citations": 5429,
         "h_index": 42,
         "recent_papers": 40,
-        "recent_citations": 2381
+        "recent_citations": 2393
       }
     },
     {
@@ -34331,7 +34337,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "한국분석과학회 학술대회; Analytical Chemistry; Nano Today",
         "alumni_url": "https://jmsong.snu.ac.kr/pagegenerater.asp?catalogid=jmsong&language=ko&pagecode=sub02_02_02",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9896-5892",
       "retired": false,
@@ -34347,10 +34353,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 9188,
+        "citations": 9230,
         "h_index": 36,
         "recent_papers": 17,
-        "recent_citations": 2722
+        "recent_citations": 2747
       }
     },
     {
@@ -34399,10 +34405,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 1208,
+        "citations": 1214,
         "h_index": 18,
         "recent_papers": 19,
-        "recent_citations": 922
+        "recent_citations": 927
       }
     },
     {
@@ -34453,10 +34459,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 10944,
+        "citations": 10989,
         "h_index": 48,
         "recent_papers": 67,
-        "recent_citations": 4339
+        "recent_citations": 4362
       }
     },
     {
@@ -34507,10 +34513,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 263,
-        "citations": 17485,
+        "citations": 17569,
         "h_index": 71,
         "recent_papers": 30,
-        "recent_citations": 5981
+        "recent_citations": 6041
       }
     },
     {
@@ -34560,10 +34566,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 7551,
+        "citations": 7573,
         "h_index": 27,
         "recent_papers": 16,
-        "recent_citations": 2122
+        "recent_citations": 2132
       }
     },
     {
@@ -34614,10 +34620,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 453,
-        "citations": 17337,
+        "citations": 17382,
         "h_index": 66,
         "recent_papers": 57,
-        "recent_citations": 6173
+        "recent_citations": 6200
       }
     },
     {
@@ -34668,10 +34674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 6248,
+        "citations": 6274,
         "h_index": 38,
         "recent_papers": 15,
-        "recent_citations": 1869
+        "recent_citations": 1885
       }
     },
     {
@@ -34751,10 +34757,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 580,
+        "citations": 584,
         "h_index": 12,
         "recent_papers": 12,
-        "recent_citations": 409
+        "recent_citations": 413
       }
     },
     {
@@ -34806,10 +34812,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 406,
-        "citations": 13507,
+        "citations": 13549,
         "h_index": 62,
         "recent_papers": 22,
-        "recent_citations": 3713
+        "recent_citations": 3734
       }
     },
     {
@@ -34894,10 +34900,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 3362,
+        "citations": 3385,
         "h_index": 33,
         "recent_papers": 37,
-        "recent_citations": 2048
+        "recent_citations": 2067
       }
     },
     {
@@ -34948,10 +34954,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 2138,
+        "citations": 2141,
         "h_index": 25,
         "recent_papers": 12,
-        "recent_citations": 822
+        "recent_citations": 824
       }
     },
     {
@@ -35002,10 +35008,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 287,
-        "citations": 14349,
+        "citations": 14395,
         "h_index": 64,
         "recent_papers": 29,
-        "recent_citations": 4370
+        "recent_citations": 4394
       }
     },
     {
@@ -35056,10 +35062,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 184,
-        "citations": 7919,
+        "citations": 7957,
         "h_index": 43,
         "recent_papers": 12,
-        "recent_citations": 1741
+        "recent_citations": 1767
       }
     },
     {
@@ -35083,9 +35089,9 @@ window.KOREA_BIO_MAP = {
         "T-Lymphocytes, Helper-Inducer",
         "Autoimmunity",
         "Germinal Center",
+        "follicular regulatory T cells",
         "IL-27",
-        "Interleukin-17",
-        "Th2 Cells"
+        "Interleukin-17"
       ],
       "techniques": [
         "유전자변형 마우스",
@@ -35149,7 +35155,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://immprove.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -35164,11 +35170,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 109,
-        "citations": 17684,
+        "papers": 110,
+        "citations": 17757,
         "h_index": 51,
-        "recent_papers": 19,
-        "recent_citations": 5115
+        "recent_papers": 20,
+        "recent_citations": 5145
       }
     },
     {
@@ -35204,7 +35210,63 @@ window.KOREA_BIO_MAP = {
         "유세포분석"
       ],
       "department": "College of Pharmacy",
-      "lab": {},
+      "lab": {
+        "alumni": 28.0,
+        "phd_graduates": 3.0,
+        "ms_graduates": 16.0,
+        "postdoc_alumni": 2.0,
+        "integrated_years": 4.0,
+        "ms_years": 1.5,
+        "phd_years_est": 0.0,
+        "integrated_years_est": 1.0,
+        "ms_years_est": 1.0,
+        "stay_years_est": 0.0,
+        "students_with_papers": 19.0,
+        "papers_per_student": 2.1,
+        "first_author_per_student": 0.4,
+        "fwci_median": 1.1,
+        "top10_share": 0.26,
+        "careers": {
+          "faculty": 0,
+          "postdoc": 0,
+          "industry": 19,
+          "hospital": 0,
+          "institute": 2,
+          "study": 0,
+          "other": 2
+        },
+        "top_journals": "Life Sciences; Antioxidants; Scientific Reports",
+        "recent": {
+          "alumni": 10.0,
+          "phd_graduates": 1.0,
+          "ms_graduates": 8.0,
+          "postdoc_alumni": 1.0,
+          "integrated_years": 8.0,
+          "ms_years": 1.0,
+          "phd_years_est": 0.0,
+          "integrated_years_est": 1.0,
+          "ms_years_est": 1.0,
+          "stay_years_est": 0.0,
+          "students_with_papers": 9.0,
+          "papers_per_student": 3.1,
+          "first_author_per_student": 0.6,
+          "fwci_median": 1.1,
+          "top10_share": 0.29,
+          "careers": {
+            "faculty": 0,
+            "postdoc": 0,
+            "industry": 5,
+            "hospital": 0,
+            "institute": 2,
+            "study": 0,
+            "other": 0
+          },
+          "top_journals": "Life Sciences; Antioxidants; Scientific Reports"
+        },
+        "alumni_url": "https://molcelltoxicology.creatorlink.net/%EB%8F%99%EB%A3%8C%EB%93%A4",
+        "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
+        "as_of": "2026-12-20"
+      },
       "orcid": "0000-0003-4472-5436",
       "retired": false,
       "url": "http://molcelltoxicology.creatorlink.net/",
@@ -35219,10 +35281,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 6024,
+        "citations": 6055,
         "h_index": 31,
         "recent_papers": 20,
-        "recent_citations": 1057
+        "recent_citations": 1068
       }
     },
     {
@@ -35273,10 +35335,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 3736,
+        "citations": 3757,
         "h_index": 31,
         "recent_papers": 19,
-        "recent_citations": 1524
+        "recent_citations": 1537
       }
     },
     {
@@ -35365,7 +35427,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.schong17.com/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -35381,10 +35443,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1597,
-        "h_index": 24,
+        "citations": 1603,
+        "h_index": 25,
         "recent_papers": 25,
-        "recent_citations": 997
+        "recent_citations": 999
       }
     },
     {
@@ -35431,10 +35493,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 2358,
+        "citations": 2362,
         "h_index": 24,
         "recent_papers": 25,
-        "recent_citations": 1196
+        "recent_citations": 1200
       }
     },
     {
@@ -35486,10 +35548,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 192,
-        "citations": 56090,
+        "citations": 56275,
         "h_index": 104,
         "recent_papers": 68,
-        "recent_citations": 27261
+        "recent_citations": 27369
       }
     },
     {
@@ -35536,10 +35598,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 259,
-        "citations": 11650,
+        "citations": 11672,
         "h_index": 52,
         "recent_papers": 80,
-        "recent_citations": 5784
+        "recent_citations": 5797
       }
     },
     {
@@ -35667,7 +35729,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://smel.snu.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -35727,10 +35789,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1095,
+        "citations": 1098,
         "h_index": 22,
         "recent_papers": 4,
-        "recent_citations": 686
+        "recent_citations": 688
       }
     },
     {
@@ -35845,7 +35907,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://fluid.snu.ac.kr/people/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-6821-461X",
       "retired": false,
@@ -35861,10 +35923,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 3712,
-        "h_index": 30,
+        "citations": 3716,
+        "h_index": 31,
         "recent_papers": 40,
-        "recent_citations": 1823
+        "recent_citations": 1826
       }
     },
     {
@@ -35975,10 +36037,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 1,
-        "citations": 68,
+        "citations": 69,
         "h_index": 1,
         "recent_papers": 0,
-        "recent_citations": 12
+        "recent_citations": 13
       }
     },
     {
@@ -36157,7 +36219,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -36173,10 +36235,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 7677,
+        "citations": 7707,
         "h_index": 28,
         "recent_papers": 23,
-        "recent_citations": 2422
+        "recent_citations": 2439
       }
     },
     {
@@ -36262,7 +36324,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-4455-3670",
       "retired": false,
@@ -36331,10 +36393,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1097,
+        "citations": 1100,
         "h_index": 19,
         "recent_papers": 18,
-        "recent_citations": 759
+        "recent_citations": 761
       }
     },
     {
@@ -36416,10 +36478,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 26821,
+        "citations": 26882,
         "h_index": 64,
         "recent_papers": 34,
-        "recent_citations": 7764
+        "recent_citations": 7794
       }
     },
     {
@@ -36470,10 +36532,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 228,
-        "citations": 8364,
+        "citations": 8399,
         "h_index": 44,
         "recent_papers": 108,
-        "recent_citations": 5620
+        "recent_citations": 5646
       }
     },
     {
@@ -36557,10 +36619,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 704,
-        "citations": 11204,
+        "citations": 11221,
         "h_index": 58,
         "recent_papers": 55,
-        "recent_citations": 4404
+        "recent_citations": 4411
       }
     },
     {
@@ -36643,10 +36705,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 285,
-        "citations": 35381,
+        "citations": 35488,
         "h_index": 89,
         "recent_papers": 66,
-        "recent_citations": 17161
+        "recent_citations": 17228
       }
     },
     {
@@ -36701,7 +36763,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://inchung.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-6274-3369",
       "retired": false,
@@ -36717,10 +36779,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 270,
-        "citations": 16013,
-        "h_index": 63,
+        "citations": 16074,
+        "h_index": 64,
         "recent_papers": 31,
-        "recent_citations": 5419
+        "recent_citations": 5444
       }
     },
     {
@@ -36771,10 +36833,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 338,
-        "citations": 56231,
+        "citations": 56359,
         "h_index": 113,
         "recent_papers": 99,
-        "recent_citations": 24309
+        "recent_citations": 24371
       }
     },
     {
@@ -36831,7 +36893,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biomolecule.snu.ac.kr/pagegenerater.asp?catalogid=hahnlab&language=ko&pagecode=sub02_03",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -36847,10 +36909,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 6277,
-        "h_index": 40,
+        "citations": 6298,
+        "h_index": 41,
         "recent_papers": 26,
-        "recent_citations": 2028
+        "recent_citations": 2037
       }
     },
     {
@@ -36942,7 +37004,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://nanomat.snu.ac.kr/bbs/board.php?bo_table=sub2_3",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-5959-6257",
       "retired": false,
@@ -36958,10 +37020,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 536,
-        "citations": 124508,
+        "citations": 124888,
         "h_index": 181,
         "recent_papers": 120,
-        "recent_citations": 41834
+        "recent_citations": 42022
       }
     },
     {
@@ -37009,10 +37071,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 858,
+        "citations": 863,
         "h_index": 13,
         "recent_papers": 17,
-        "recent_citations": 741
+        "recent_citations": 746
       }
     },
     {
@@ -37075,7 +37137,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Advanced Healthcare Materials; Biomaterials; ACS Applied Materials & Interfaces",
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3735-7727",
       "retired": false,
@@ -37091,10 +37153,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 13311,
+        "citations": 13354,
         "h_index": 63,
         "recent_papers": 58,
-        "recent_citations": 6710
+        "recent_citations": 6745
       }
     },
     {
@@ -37178,7 +37240,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/kanglab/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-4350-5706",
       "retired": false,
@@ -37194,10 +37256,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 17854,
+        "citations": 17918,
         "h_index": 24,
         "recent_papers": 10,
-        "recent_citations": 6444
+        "recent_citations": 6483
       }
     },
     {
@@ -37242,10 +37304,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 262,
+        "citations": 264,
         "h_index": 10,
         "recent_papers": 4,
-        "recent_citations": 107
+        "recent_citations": 108
       }
     },
     {
@@ -37296,10 +37358,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 21330,
-        "h_index": 48,
+        "citations": 21413,
+        "h_index": 49,
         "recent_papers": 8,
-        "recent_citations": 2710
+        "recent_citations": 2729
       }
     },
     {
@@ -37387,7 +37449,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3213-4965",
       "retired": false,
@@ -37403,10 +37465,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 50662,
+        "citations": 50983,
         "h_index": 66,
         "recent_papers": 21,
-        "recent_citations": 13189
+        "recent_citations": 13300
       }
     },
     {
@@ -37457,10 +37519,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 24326,
+        "citations": 24417,
         "h_index": 75,
         "recent_papers": 21,
-        "recent_citations": 6580
+        "recent_citations": 6629
       }
     },
     {
@@ -37484,9 +37546,9 @@ window.KOREA_BIO_MAP = {
         "freedom of assembly",
         "CFHR5",
         "Proteome",
+        "TurboID",
         "protein acetylation",
         "RNA-Binding Proteins",
-        "TurboID",
         "proximity labeling"
       ],
       "techniques": [
@@ -37512,10 +37574,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 3502,
+        "citations": 3521,
         "h_index": 31,
         "recent_papers": 42,
-        "recent_citations": 2140
+        "recent_citations": 2152
       }
     },
     {
@@ -37607,7 +37669,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.mrmlab.org/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-6480-1929",
       "retired": false,
@@ -37623,10 +37685,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 417,
-        "citations": 8388,
-        "h_index": 51,
+        "citations": 8424,
+        "h_index": 52,
         "recent_papers": 62,
-        "recent_citations": 4220
+        "recent_citations": 4244
       }
     },
     {
@@ -37679,7 +37741,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/joykim/en/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -37771,7 +37833,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cocila.net/people-2/alumni-2/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -37787,10 +37849,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 237,
-        "citations": 5901,
+        "citations": 5931,
         "h_index": 42,
         "recent_papers": 28,
-        "recent_citations": 3100
+        "recent_citations": 3125
       }
     },
     {
@@ -37847,7 +37909,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://snucryoem.creatorlink.net/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-18"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3851-7200",
       "retired": false,
@@ -37863,10 +37925,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 2391,
+        "citations": 2399,
         "h_index": 25,
         "recent_papers": 26,
-        "recent_citations": 1437
+        "recent_citations": 1445
       }
     },
     {
@@ -37921,7 +37983,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/ysnoh/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -37937,10 +37999,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 6729,
-        "h_index": 31,
+        "citations": 6745,
+        "h_index": 32,
         "recent_papers": 5,
-        "recent_citations": 1687
+        "recent_citations": 1693
       }
     },
     {
@@ -37990,10 +38052,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 18548,
+        "citations": 18610,
         "h_index": 53,
         "recent_papers": 18,
-        "recent_citations": 13883
+        "recent_citations": 13938
       }
     },
     {
@@ -38044,10 +38106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 88982,
+        "citations": 90476,
         "h_index": 43,
         "recent_papers": 50,
-        "recent_citations": 86309
+        "recent_citations": 87713
       }
     },
     {
@@ -38105,8 +38167,8 @@ window.KOREA_BIO_MAP = {
         "full state observer",
         "active magnetic bearings",
         "indole-3-lactic acid",
-        "Host Microbial Interactions",
-        "host-microbe mutualism"
+        "host-microbe mutualism",
+        "Host Microbial Interactions"
       ],
       "techniques": [
         "RNA-seq·전사체"
@@ -38127,10 +38189,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 996,
+        "citations": 1002,
         "h_index": 15,
         "recent_papers": 10,
-        "recent_citations": 366
+        "recent_citations": 368
       }
     },
     {
@@ -38182,10 +38244,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 9205,
+        "citations": 9242,
         "h_index": 25,
         "recent_papers": 9,
-        "recent_citations": 2079
+        "recent_citations": 2087
       }
     },
     {
@@ -38236,10 +38298,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 16551,
+        "citations": 16755,
         "h_index": 30,
         "recent_papers": 25,
-        "recent_citations": 15753
+        "recent_citations": 15952
       }
     },
     {
@@ -38290,10 +38352,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 22821,
+        "citations": 22938,
         "h_index": 57,
         "recent_papers": 14,
-        "recent_citations": 8115
+        "recent_citations": 8167
       }
     },
     {
@@ -38340,10 +38402,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 5082,
+        "citations": 5096,
         "h_index": 41,
         "recent_papers": 18,
-        "recent_citations": 1211
+        "recent_citations": 1214
       }
     },
     {
@@ -38430,7 +38492,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/jhseol/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -38446,10 +38508,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 6692,
+        "citations": 6720,
         "h_index": 34,
         "recent_papers": 0,
-        "recent_citations": 1185
+        "recent_citations": 1188
       }
     },
     {
@@ -38500,10 +38562,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 4504,
+        "citations": 4528,
         "h_index": 20,
         "recent_papers": 15,
-        "recent_citations": 1699
+        "recent_citations": 1718
       }
     },
     {
@@ -38551,10 +38613,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 2528,
+        "citations": 2545,
         "h_index": 21,
         "recent_papers": 43,
-        "recent_citations": 1717
+        "recent_citations": 1734
       }
     },
     {
@@ -38601,10 +38663,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 536,
+        "citations": 541,
         "h_index": 7,
         "recent_papers": 4,
-        "recent_citations": 399
+        "recent_citations": 404
       }
     },
     {
@@ -38641,7 +38703,7 @@ window.KOREA_BIO_MAP = {
       ],
       "department": "School of Biological Sciences",
       "lab": {
-        "alumni": 9.0,
+        "alumni": 10.0,
         "phd_graduates": 1.0,
         "ms_graduates": 3.0,
         "postdoc_alumni": 0.0,
@@ -38649,7 +38711,7 @@ window.KOREA_BIO_MAP = {
         "phd_years_est": 0.0,
         "integrated_years_est": 0.0,
         "ms_years_est": 1.0,
-        "stay_years": 8.0,
+        "stay_years": 7.0,
         "stay_years_est": 1.0,
         "students_with_papers": 3.0,
         "papers_per_student": 0.7,
@@ -38658,7 +38720,7 @@ window.KOREA_BIO_MAP = {
         "top10_share": 0.5,
         "careers": {
           "faculty": 0,
-          "postdoc": 5,
+          "postdoc": 6,
           "industry": 0,
           "hospital": 0,
           "institute": 0,
@@ -38666,7 +38728,7 @@ window.KOREA_BIO_MAP = {
           "other": 3
         },
         "recent": {
-          "alumni": 8.0,
+          "alumni": 9.0,
           "phd_graduates": 0.0,
           "ms_graduates": 3.0,
           "postdoc_alumni": 0.0,
@@ -38674,7 +38736,7 @@ window.KOREA_BIO_MAP = {
           "phd_years_est": 0.0,
           "integrated_years_est": 0.0,
           "ms_years_est": 1.0,
-          "stay_years": 8.0,
+          "stay_years": 7.0,
           "stay_years_est": 1.0,
           "students_with_papers": 3.0,
           "papers_per_student": 0.7,
@@ -38683,7 +38745,7 @@ window.KOREA_BIO_MAP = {
           "top10_share": 0.5,
           "careers": {
             "faculty": 0,
-            "postdoc": 4,
+            "postdoc": 5,
             "industry": 0,
             "hospital": 0,
             "institute": 0,
@@ -38693,7 +38755,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://shim.snu.ac.kr/team/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -38709,10 +38771,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 2440,
+        "citations": 2449,
         "h_index": 20,
         "recent_papers": 7,
-        "recent_citations": 1710
+        "recent_citations": 1717
       }
     },
     {
@@ -38763,10 +38825,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 5814,
+        "citations": 5847,
         "h_index": 37,
         "recent_papers": 8,
-        "recent_citations": 1061
+        "recent_citations": 1068
       }
     },
     {
@@ -38815,7 +38877,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 23.0,
         "papers_per_student": 5.4,
         "first_author_per_student": 1.7,
-        "fwci_median": 0.4,
+        "fwci_median": 0.5,
         "top10_share": 0.24,
         "careers": {
           "faculty": 7,
@@ -38850,11 +38912,11 @@ window.KOREA_BIO_MAP = {
             "study": 0,
             "other": 1
           },
-          "top_journals": "bioRxiv (Cold Spring Harbor Laboratory); Chemical Reviews; Annual Review of Biophysics"
+          "top_journals": "bioRxiv (Cold Spring Harbor Laboratory); Annual Review of Biophysics; Chemical Reviews"
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -38870,10 +38932,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 4446,
+        "citations": 4477,
         "h_index": 33,
         "recent_papers": 15,
-        "recent_citations": 2169
+        "recent_citations": 2193
       }
     },
     {
@@ -38915,7 +38977,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://biosci.snu.ac.kr/about/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -38977,10 +39039,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 46,
-        "citations": 4788,
+        "citations": 4812,
         "h_index": 26,
         "recent_papers": 22,
-        "recent_citations": 2066
+        "recent_citations": 2078
       }
     },
     {
@@ -39039,7 +39101,7 @@ window.KOREA_BIO_MAP = {
         "MADS Domain Proteins",
         "VIN3",
         "Flowers",
-        "TATA-Binding Protein Associated Factors"
+        "flowering time regulation"
       ],
       "techniques": [
         "애기장대·식물 모델",
@@ -39064,10 +39126,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 11886,
+        "citations": 11926,
         "h_index": 43,
         "recent_papers": 7,
-        "recent_citations": 2800
+        "recent_citations": 2814
       }
     },
     {
@@ -39118,10 +39180,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 11208,
+        "citations": 11277,
         "h_index": 37,
         "recent_papers": 20,
-        "recent_citations": 2073
+        "recent_citations": 2084
       }
     },
     {
@@ -39169,7 +39231,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/jiyounglee/en/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -39288,7 +39350,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.nimlabsnu.com/team-1",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -39304,10 +39366,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 3094,
+        "citations": 3111,
         "h_index": 22,
         "recent_papers": 20,
-        "recent_citations": 2676
+        "recent_citations": 2692
       }
     },
     {
@@ -39357,10 +39419,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 221,
-        "citations": 7336,
+        "citations": 7369,
         "h_index": 39,
         "recent_papers": 65,
-        "recent_citations": 4468
+        "recent_citations": 4493
       }
     },
     {
@@ -39406,10 +39468,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 6,
-        "citations": 975,
+        "citations": 979,
         "h_index": 7,
         "recent_papers": 3,
-        "recent_citations": 912
+        "recent_citations": 916
       }
     },
     {
@@ -39435,8 +39497,8 @@ window.KOREA_BIO_MAP = {
         "Myotonin-Protein Kinase",
         "TUT7",
         "poly(A) tail length",
-        "influenza hemagglutinin",
-        "deep generative models"
+        "deep generative models",
+        "influenza hemagglutinin"
       ],
       "techniques": [
         "차세대 시퀀싱(NGS)",
@@ -39462,7 +39524,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 2.0,
         "first_author_per_student": 1.0,
         "fwci_median": 2.5,
-        "top10_share": 0.43,
+        "top10_share": 0.14,
         "careers": {
           "faculty": 1,
           "postdoc": 2,
@@ -39489,7 +39551,7 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 2.0,
           "first_author_per_student": 1.0,
           "fwci_median": 2.5,
-          "top10_share": 0.43,
+          "top10_share": 0.14,
           "careers": {
             "faculty": 1,
             "postdoc": 2,
@@ -39503,7 +39565,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://qbio.io/team/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9812-8015",
       "retired": false,
@@ -39519,10 +39581,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 6500,
+        "citations": 6560,
         "h_index": 21,
         "recent_papers": 8,
-        "recent_citations": 3029
+        "recent_citations": 3049
       }
     },
     {
@@ -39573,10 +39635,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 15718,
+        "citations": 15782,
         "h_index": 60,
         "recent_papers": 14,
-        "recent_citations": 2994
+        "recent_citations": 3010
       }
     },
     {
@@ -39625,10 +39687,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 7758,
+        "citations": 7871,
         "h_index": 37,
         "recent_papers": 30,
-        "recent_citations": 5460
+        "recent_citations": 5561
       }
     },
     {
@@ -39677,10 +39739,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 8311,
+        "citations": 8341,
         "h_index": 39,
         "recent_papers": 6,
-        "recent_citations": 2318
+        "recent_citations": 2332
       }
     },
     {
@@ -39769,7 +39831,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jooandlee-eco.weebly.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -39785,7 +39847,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 791,
+        "citations": 792,
         "h_index": 17,
         "recent_papers": 18,
         "recent_citations": 512
@@ -39863,10 +39925,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 3168,
+        "citations": 3185,
         "h_index": 27,
         "recent_papers": 19,
-        "recent_citations": 1551
+        "recent_citations": 1564
       }
     },
     {
@@ -39949,10 +40011,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 7474,
+        "citations": 7509,
         "h_index": 35,
         "recent_papers": 2,
-        "recent_citations": 2144
+        "recent_citations": 2164
       }
     },
     {
@@ -40001,10 +40063,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 4956,
+        "citations": 4981,
         "h_index": 26,
         "recent_papers": 9,
-        "recent_citations": 1235
+        "recent_citations": 1243
       }
     },
     {
@@ -40089,10 +40151,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 22126,
+        "citations": 22232,
         "h_index": 33,
         "recent_papers": 16,
-        "recent_citations": 3539
+        "recent_citations": 3558
       }
     },
     {
@@ -40147,7 +40209,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://biosci.snu.ac.kr/hyunlab/people/former",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9421-7061",
       "retired": false,
@@ -40163,10 +40225,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 3959,
-        "h_index": 31,
+        "citations": 3972,
+        "h_index": 32,
         "recent_papers": 10,
-        "recent_citations": 1050
+        "recent_citations": 1053
       }
     },
     {
@@ -40218,10 +40280,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 265,
-        "citations": 21789,
+        "citations": 21865,
         "h_index": 72,
         "recent_papers": 50,
-        "recent_citations": 8509
+        "recent_citations": 8548
       }
     },
     {
@@ -40278,7 +40340,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/ymib/lab-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -40294,10 +40356,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 1352,
+        "citations": 1358,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 744
+        "recent_citations": 748
       }
     },
     {
@@ -40349,10 +40411,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 4386,
+        "citations": 4411,
         "h_index": 38,
         "recent_papers": 4,
-        "recent_citations": 980
+        "recent_citations": 986
       }
     },
     {
@@ -40403,10 +40465,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 3513,
-        "h_index": 34,
+        "citations": 3527,
+        "h_index": 35,
         "recent_papers": 10,
-        "recent_citations": 1558
+        "recent_citations": 1570
       }
     },
     {
@@ -40457,10 +40519,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 4965,
+        "citations": 4983,
         "h_index": 35,
         "recent_papers": 48,
-        "recent_citations": 2004
+        "recent_citations": 2017
       }
     },
     {
@@ -40583,7 +40645,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://phytolab.korea.ac.kr/phytolab/7054/subview.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-6191-4485",
       "retired": false,
@@ -40599,10 +40661,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 318,
-        "citations": 7083,
+        "citations": 7109,
         "h_index": 44,
         "recent_papers": 39,
-        "recent_citations": 2573
+        "recent_citations": 2590
       }
     },
     {
@@ -40768,10 +40830,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 180,
-        "citations": 6500,
+        "citations": 6515,
         "h_index": 39,
         "recent_papers": 44,
-        "recent_citations": 1952
+        "recent_citations": 1963
       }
     },
     {
@@ -40853,10 +40915,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 189,
-        "citations": 8797,
+        "citations": 8822,
         "h_index": 49,
         "recent_papers": 41,
-        "recent_citations": 2859
+        "recent_citations": 2870
       }
     },
     {
@@ -40943,7 +41005,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.bongresearchgroup.kr/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-5026-0757",
       "retired": false,
@@ -40959,10 +41021,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 2652,
+        "citations": 2662,
         "h_index": 28,
         "recent_papers": 39,
-        "recent_citations": 1373
+        "recent_citations": 1375
       }
     },
     {
@@ -41024,7 +41086,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://uflab.korea.ac.kr/?page_id=321",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -41085,10 +41147,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 6147,
+        "citations": 6165,
         "h_index": 40,
         "recent_papers": 53,
-        "recent_citations": 3270
+        "recent_citations": 3280
       }
     },
     {
@@ -41307,7 +41369,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://cfel.korea.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-8395-2573",
       "retired": false,
@@ -41323,10 +41385,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 229,
-        "citations": 3901,
+        "citations": 3907,
         "h_index": 33,
         "recent_papers": 77,
-        "recent_citations": 2215
+        "recent_citations": 2221
       }
     },
     {
@@ -41410,10 +41472,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 401,
-        "citations": 23240,
+        "citations": 23290,
         "h_index": 76,
         "recent_papers": 135,
-        "recent_citations": 16169
+        "recent_citations": 16212
       }
     },
     {
@@ -41464,10 +41526,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 188,
-        "citations": 13226,
+        "citations": 13262,
         "h_index": 54,
         "recent_papers": 22,
-        "recent_citations": 3149
+        "recent_citations": 3165
       }
     },
     {
@@ -41529,7 +41591,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Cancer Research; Advanced Functional Materials; Nanoscale",
         "alumni_url": "https://bmel.korea.ac.kr/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7712-3373",
       "retired": false,
@@ -41545,10 +41607,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 4957,
-        "h_index": 36,
+        "citations": 4982,
+        "h_index": 37,
         "recent_papers": 24,
-        "recent_citations": 1560
+        "recent_citations": 1572
       }
     },
     {
@@ -41599,10 +41661,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 505,
-        "citations": 17155,
+        "citations": 17222,
         "h_index": 69,
         "recent_papers": 133,
-        "recent_citations": 8609
+        "recent_citations": 8666
       }
     },
     {
@@ -41651,10 +41713,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 375,
-        "citations": 15744,
+        "citations": 15793,
         "h_index": 67,
         "recent_papers": 62,
-        "recent_citations": 7190
+        "recent_citations": 7214
       }
     },
     {
@@ -41780,10 +41842,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 6026,
+        "citations": 6050,
         "h_index": 45,
         "recent_papers": 32,
-        "recent_citations": 2178
+        "recent_citations": 2190
       }
     },
     {
@@ -41867,7 +41929,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://catalyst.korea.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -41882,11 +41944,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 51,
-        "citations": 3349,
+        "papers": 52,
+        "citations": 3358,
         "h_index": 27,
-        "recent_papers": 31,
-        "recent_citations": 2275
+        "recent_papers": 32,
+        "recent_citations": 2282
       }
     },
     {
@@ -41933,10 +41995,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 2871,
+        "citations": 2877,
         "h_index": 28,
         "recent_papers": 28,
-        "recent_citations": 1270
+        "recent_citations": 1276
       }
     },
     {
@@ -41987,10 +42049,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 291,
-        "citations": 17344,
+        "citations": 17397,
         "h_index": 75,
         "recent_papers": 44,
-        "recent_citations": 8029
+        "recent_citations": 8058
       }
     },
     {
@@ -42038,10 +42100,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 160,
-        "citations": 5269,
+        "citations": 5289,
         "h_index": 38,
         "recent_papers": 102,
-        "recent_citations": 4046
+        "recent_citations": 4063
       }
     },
     {
@@ -42145,10 +42207,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 3105,
+        "citations": 3125,
         "h_index": 24,
         "recent_papers": 8,
-        "recent_citations": 2387
+        "recent_citations": 2404
       }
     },
     {
@@ -42224,7 +42286,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://abruna.chem.cornell.edu/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-4833-3181",
       "retired": false,
@@ -42240,10 +42302,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 12250,
+        "citations": 12273,
         "h_index": 60,
         "recent_papers": 108,
-        "recent_citations": 6633
+        "recent_citations": 6644
       }
     },
     {
@@ -42305,7 +42367,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://uflab.korea.ac.kr/?page_id=321",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -42451,10 +42513,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 7518,
+        "citations": 7536,
         "h_index": 47,
         "recent_papers": 9,
-        "recent_citations": 1683
+        "recent_citations": 1697
       }
     },
     {
@@ -42505,10 +42567,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 13846,
-        "h_index": 51,
+        "citations": 13899,
+        "h_index": 52,
         "recent_papers": 11,
-        "recent_citations": 4078
+        "recent_citations": 4112
       }
     },
     {
@@ -42588,10 +42650,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 5,
-        "citations": 9432,
+        "citations": 9452,
         "h_index": 4,
         "recent_papers": 1,
-        "recent_citations": 1627
+        "recent_citations": 1631
       }
     },
     {
@@ -42642,10 +42704,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 4916,
+        "citations": 4946,
         "h_index": 26,
         "recent_papers": 12,
-        "recent_citations": 1322
+        "recent_citations": 1336
       }
     },
     {
@@ -42727,10 +42789,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 6649,
+        "citations": 6679,
         "h_index": 29,
         "recent_papers": 1,
-        "recent_citations": 755
+        "recent_citations": 763
       }
     },
     {
@@ -42803,10 +42865,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 6685,
+        "citations": 6730,
         "h_index": 36,
         "recent_papers": 11,
-        "recent_citations": 1893
+        "recent_citations": 1910
       }
     },
     {
@@ -42857,10 +42919,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 178,
-        "citations": 18052,
-        "h_index": 53,
+        "citations": 18134,
+        "h_index": 54,
         "recent_papers": 28,
-        "recent_citations": 7201
+        "recent_citations": 7256
       }
     },
     {
@@ -42910,10 +42972,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 9506,
+        "citations": 9543,
         "h_index": 32,
         "recent_papers": 14,
-        "recent_citations": 3758
+        "recent_citations": 3773
       }
     },
     {
@@ -43019,7 +43081,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 741,
+        "citations": 744,
         "h_index": 10,
         "recent_papers": 3,
         "recent_citations": 218
@@ -43071,10 +43133,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 2186,
+        "citations": 2192,
         "h_index": 24,
         "recent_papers": 6,
-        "recent_citations": 438
+        "recent_citations": 441
       }
     },
     {
@@ -43169,7 +43231,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/site/changwooklab/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -43233,7 +43295,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hleelab.korea.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-2267-9854",
       "retired": false,
@@ -43303,10 +43365,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 3449,
+        "citations": 3464,
         "h_index": 29,
         "recent_papers": 32,
-        "recent_citations": 2138
+        "recent_citations": 2150
       }
     },
     {
@@ -43339,8 +43401,8 @@ window.KOREA_BIO_MAP = {
         "오가노이드",
         "CRISPR 유전자편집",
         "단일세포 분석",
-        "줄기세포·iPSC",
-        "RNA-seq·전사체"
+        "RNA-seq·전사체",
+        "줄기세포·iPSC"
       ],
       "department": "School of Life Sciences",
       "lab": {
@@ -43396,7 +43458,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/kt-lab-lung-development/our-team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -43412,10 +43474,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 1545,
+        "citations": 1558,
         "h_index": 14,
         "recent_papers": 9,
-        "recent_citations": 1089
+        "recent_citations": 1101
       }
     },
     {
@@ -43491,7 +43553,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jolab.korea.ac.kr/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -43507,10 +43569,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 675,
+        "citations": 681,
         "h_index": 16,
         "recent_papers": 23,
-        "recent_citations": 512
+        "recent_citations": 518
       }
     },
     {
@@ -43561,10 +43623,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 9954,
+        "citations": 9983,
         "h_index": 35,
         "recent_papers": 11,
-        "recent_citations": 2637
+        "recent_citations": 2647
       }
     },
     {
@@ -43647,7 +43709,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -43663,10 +43725,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 7712,
+        "citations": 7753,
         "h_index": 19,
         "recent_papers": 10,
-        "recent_citations": 2190
+        "recent_citations": 2217
       }
     },
     {
@@ -43746,7 +43808,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/tsclab/group-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -43762,10 +43824,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 1231,
-        "h_index": 17,
+        "citations": 1241,
+        "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 759
+        "recent_citations": 769
       }
     },
     {
@@ -43818,7 +43880,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://faculty.korea.ac.kr/kufaculty/ibp/index.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-9372-1875",
       "retired": false,
@@ -43834,10 +43896,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 1500,
+        "citations": 1509,
         "h_index": 23,
         "recent_papers": 20,
-        "recent_citations": 989
+        "recent_citations": 998
       }
     },
     {
@@ -43885,10 +43947,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 552,
+        "citations": 557,
         "h_index": 9,
         "recent_papers": 7,
-        "recent_citations": 239
+        "recent_citations": 240
       }
     },
     {
@@ -43955,7 +44017,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cshwanglab.wixsite.com/homepage/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -44085,15 +44147,28 @@ window.KOREA_BIO_MAP = {
       "university_ko": "연세대학교",
       "position": "조교수",
       "company": "",
-      "keywords": [],
-      "techniques": [],
+      "keywords": [
+        "Lipids",
+        "mRNA delivery",
+        "dendritic cell metabolism",
+        "ionizable lipids",
+        "cell engineering",
+        "Nanovaccines",
+        "RNA, Messenger",
+        "HIV"
+      ],
+      "techniques": [
+        "나노입자·약물전달",
+        "RNA 치료제·siRNA",
+        "엑소좀·세포외소포"
+      ],
       "department": "College of Pharmacy",
       "lab": {},
       "orcid": "",
       "retired": false,
       "url": "",
       "lab_url": "",
-      "openalex_id": "",
+      "openalex_id": "A5068694300",
       "identity": "verified",
       "score": 0,
       "collaborator_count": 0,
@@ -44101,7 +44176,13 @@ window.KOREA_BIO_MAP = {
       "postdoc_PI_count": 0,
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
-      "pubs": {}
+      "pubs": {
+        "papers": 10,
+        "citations": 352,
+        "h_index": 7,
+        "recent_papers": 10,
+        "recent_citations": 352
+      }
     },
     {
       "id": "P0865",
@@ -44232,10 +44313,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 4837,
+        "citations": 4886,
         "h_index": 28,
         "recent_papers": 19,
-        "recent_citations": 2833
+        "recent_citations": 2866
       }
     },
     {
@@ -44352,10 +44433,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 13396,
+        "citations": 13454,
         "h_index": 51,
         "recent_papers": 25,
-        "recent_citations": 5611
+        "recent_citations": 5654
       }
     },
     {
@@ -44439,10 +44520,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 8964,
+        "citations": 8984,
         "h_index": 50,
         "recent_papers": 43,
-        "recent_citations": 3600
+        "recent_citations": 3611
       }
     },
     {
@@ -44574,7 +44655,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jsshinlab.yonsei.ac.kr/lab-members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -44638,10 +44719,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 4659,
+        "citations": 4672,
         "h_index": 35,
         "recent_papers": 8,
-        "recent_citations": 1405
+        "recent_citations": 1408
       }
     },
     {
@@ -44705,7 +44786,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.leehicam.com/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -44802,7 +44883,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://netbiolab.org/w/People",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3146-6180",
       "retired": false,
@@ -44818,10 +44899,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 199,
-        "citations": 13666,
-        "h_index": 47,
+        "citations": 13743,
+        "h_index": 48,
         "recent_papers": 42,
-        "recent_citations": 6143
+        "recent_citations": 6192
       }
     },
     {
@@ -44938,7 +45019,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 16.5,
         "first_author_per_student": 4.1,
         "fwci_median": 2.0,
-        "top10_share": 0.83,
+        "top10_share": 0.85,
         "careers": {
           "faculty": 7,
           "postdoc": 4,
@@ -44962,7 +45043,7 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 18.1,
           "first_author_per_student": 4.2,
           "fwci_median": 2.2,
-          "top10_share": 0.8,
+          "top10_share": 0.81,
           "careers": {
             "faculty": 1,
             "postdoc": 2,
@@ -44976,7 +45057,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-8058-332X",
       "retired": false,
@@ -44992,10 +45073,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 240,
-        "citations": 15811,
+        "citations": 15855,
         "h_index": 67,
         "recent_papers": 66,
-        "recent_citations": 7566
+        "recent_citations": 7595
       }
     },
     {
@@ -45108,7 +45189,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/yonsei.ac.kr/honglab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -45124,10 +45205,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 2007,
+        "citations": 2012,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 1153
+        "recent_citations": 1155
       }
     },
     {
@@ -45176,10 +45257,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 863,
+        "citations": 868,
         "h_index": 17,
         "recent_papers": 17,
-        "recent_citations": 538
+        "recent_citations": 542
       }
     },
     {
@@ -45229,7 +45310,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 398,
+        "citations": 400,
         "h_index": 9,
         "recent_papers": 8,
         "recent_citations": 226
@@ -45281,10 +45362,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 2291,
+        "citations": 2299,
         "h_index": 24,
         "recent_papers": 7,
-        "recent_citations": 473
+        "recent_citations": 477
       }
     },
     {
@@ -45335,10 +45416,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 9620,
+        "citations": 9663,
         "h_index": 48,
         "recent_papers": 16,
-        "recent_citations": 3594
+        "recent_citations": 3620
       }
     },
     {
@@ -45429,8 +45510,8 @@ window.KOREA_BIO_MAP = {
         "Astrocytes",
         "APOE ε4",
         "Amyloid beta-Peptides",
-        "Neurons",
-        "APP mutations"
+        "APP mutations",
+        "Neurons"
       ],
       "techniques": [
         "줄기세포·iPSC",
@@ -45455,10 +45536,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 9607,
+        "citations": 9680,
         "h_index": 35,
         "recent_papers": 17,
-        "recent_citations": 4902
+        "recent_citations": 4965
       }
     },
     {
@@ -45744,7 +45825,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://ncst.yonsei.ac.kr/members04.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -45760,10 +45841,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 7300,
+        "citations": 7321,
         "h_index": 48,
         "recent_papers": 11,
-        "recent_citations": 1645
+        "recent_citations": 1656
       }
     },
     {
@@ -45829,7 +45910,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-1526-3343",
       "retired": false,
@@ -45845,10 +45926,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 1357,
+        "citations": 1365,
         "h_index": 21,
         "recent_papers": 14,
-        "recent_citations": 797
+        "recent_citations": 803
       }
     },
     {
@@ -45895,7 +45976,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 785,
+        "citations": 786,
         "h_index": 10,
         "recent_papers": 0,
         "recent_citations": 152
@@ -45955,7 +46036,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -45971,10 +46052,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 4753,
+        "citations": 4769,
         "h_index": 32,
         "recent_papers": 22,
-        "recent_citations": 1356
+        "recent_citations": 1366
       }
     },
     {
@@ -46082,7 +46163,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4963-7147",
       "retired": false,
@@ -46098,10 +46179,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 1421,
-        "h_index": 19,
+        "citations": 1429,
+        "h_index": 20,
         "recent_papers": 9,
-        "recent_citations": 685
+        "recent_citations": 692
       }
     },
     {
@@ -46193,7 +46274,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/roelab-yonsei/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9994-3062",
       "retired": false,
@@ -46209,10 +46290,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 4858,
+        "citations": 4878,
         "h_index": 29,
         "recent_papers": 17,
-        "recent_citations": 2277
+        "recent_citations": 2289
       }
     },
     {
@@ -46296,10 +46377,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 3839,
+        "citations": 3858,
         "h_index": 36,
         "recent_papers": 16,
-        "recent_citations": 1187
+        "recent_citations": 1196
       }
     },
     {
@@ -46346,10 +46427,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 862,
+        "citations": 865,
         "h_index": 14,
         "recent_papers": 4,
-        "recent_citations": 187
+        "recent_citations": 188
       }
     },
     {
@@ -46400,10 +46481,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 11136,
+        "citations": 11190,
         "h_index": 38,
         "recent_papers": 35,
-        "recent_citations": 5104
+        "recent_citations": 5141
       }
     },
     {
@@ -46485,10 +46566,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 389,
+        "citations": 390,
         "h_index": 9,
         "recent_papers": 1,
-        "recent_citations": 130
+        "recent_citations": 131
       }
     },
     {
@@ -46624,10 +46705,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 1206,
+        "citations": 1216,
         "h_index": 19,
         "recent_papers": 23,
-        "recent_citations": 1113
+        "recent_citations": 1123
       }
     },
     {
@@ -46691,7 +46772,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://choilab.yonsei.ac.kr/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -46796,7 +46877,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://labsi.yonsei.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -46812,10 +46893,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 143,
-        "citations": 12874,
+        "citations": 12936,
         "h_index": 55,
         "recent_papers": 42,
-        "recent_citations": 5226
+        "recent_citations": 5265
       }
     },
     {
@@ -46857,7 +46938,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://imil.yshonglab.com/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -46922,10 +47003,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 143,
-        "citations": 5117,
+        "citations": 5144,
         "h_index": 37,
         "recent_papers": 35,
-        "recent_citations": 1369
+        "recent_citations": 1381
       }
     },
     {
@@ -46976,10 +47057,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 7015,
+        "citations": 7044,
         "h_index": 41,
         "recent_papers": 27,
-        "recent_citations": 2759
+        "recent_citations": 2780
       }
     },
     {
@@ -47062,10 +47143,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 2347,
+        "citations": 2363,
         "h_index": 27,
         "recent_papers": 19,
-        "recent_citations": 962
+        "recent_citations": 977
       }
     },
     {
@@ -47157,7 +47238,7 @@ window.KOREA_BIO_MAP = {
         "phage replication",
         "body weight covariate",
         "filgrastim",
-        "posterior predictive checks"
+        "Python library"
       ],
       "techniques": [
         "임상시험",
@@ -47182,10 +47263,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 691,
+        "citations": 693,
         "h_index": 15,
         "recent_papers": 22,
-        "recent_citations": 606
+        "recent_citations": 608
       }
     },
     {
@@ -47234,10 +47315,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 12930,
+        "citations": 12989,
         "h_index": 31,
         "recent_papers": 17,
-        "recent_citations": 6124
+        "recent_citations": 6174
       }
     },
     {
@@ -47288,10 +47369,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 162,
-        "citations": 7636,
+        "citations": 7664,
         "h_index": 48,
         "recent_papers": 59,
-        "recent_citations": 4120
+        "recent_citations": 4138
       }
     },
     {
@@ -47342,10 +47423,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 2269,
+        "citations": 2282,
         "h_index": 27,
         "recent_papers": 3,
-        "recent_citations": 552
+        "recent_citations": 557
       }
     },
     {
@@ -47396,10 +47477,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 2692,
+        "citations": 2706,
         "h_index": 12,
         "recent_papers": 8,
-        "recent_citations": 1897
+        "recent_citations": 1907
       }
     },
     {
@@ -47448,10 +47529,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1429,
+        "citations": 1433,
         "h_index": 17,
         "recent_papers": 25,
-        "recent_citations": 605
+        "recent_citations": 606
       }
     },
     {
@@ -47531,7 +47612,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/mfmt/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -47547,10 +47628,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 1320,
+        "citations": 1328,
         "h_index": 21,
         "recent_papers": 17,
-        "recent_citations": 658
+        "recent_citations": 665
       }
     },
     {
@@ -47599,10 +47680,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 2949,
+        "citations": 2952,
         "h_index": 25,
         "recent_papers": 2,
-        "recent_citations": 736
+        "recent_citations": 737
       }
     },
     {
@@ -47701,10 +47782,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 3562,
+        "citations": 3569,
         "h_index": 20,
         "recent_papers": 7,
-        "recent_citations": 2278
+        "recent_citations": 2284
       }
     },
     {
@@ -47755,7 +47836,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 5.6,
         "first_author_per_student": 2.0,
         "fwci_median": 2.0,
-        "top10_share": 0.73,
+        "top10_share": 0.71,
         "careers": {
           "faculty": 0,
           "postdoc": 2,
@@ -47768,7 +47849,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Plant and Cell Physiology; The Plant Journal; Plant Cell Reports",
         "alumni_url": "http://mcsuh.sogang.ac.kr/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -47784,10 +47865,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 9165,
+        "citations": 9195,
         "h_index": 49,
         "recent_papers": 15,
-        "recent_citations": 4189
+        "recent_citations": 4209
       }
     },
     {
@@ -47904,10 +47985,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 5240,
+        "citations": 5258,
         "h_index": 37,
         "recent_papers": 6,
-        "recent_citations": 1025
+        "recent_citations": 1036
       }
     },
     {
@@ -47957,10 +48038,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 9266,
+        "citations": 9300,
         "h_index": 38,
         "recent_papers": 5,
-        "recent_citations": 2488
+        "recent_citations": 2504
       }
     },
     {
@@ -48010,10 +48091,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 4245,
+        "citations": 4252,
         "h_index": 30,
         "recent_papers": 17,
-        "recent_citations": 1205
+        "recent_citations": 1209
       }
     },
     {
@@ -48062,10 +48143,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 177,
-        "citations": 3374,
+        "citations": 3383,
         "h_index": 33,
         "recent_papers": 18,
-        "recent_citations": 1230
+        "recent_citations": 1236
       }
     },
     {
@@ -48116,10 +48197,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 4007,
+        "citations": 4027,
         "h_index": 22,
         "recent_papers": 7,
-        "recent_citations": 836
+        "recent_citations": 842
       }
     },
     {
@@ -48144,8 +48225,8 @@ window.KOREA_BIO_MAP = {
         "adipose tissue inflammation",
         "Obesity",
         "invariant natural killer T cells",
-        "Adipose Tissue",
-        "non-alcoholic fatty liver disease"
+        "non-alcoholic fatty liver disease",
+        "Protein Serine-Threonine Kinases"
       ],
       "techniques": [
         "유전자변형 마우스"
@@ -48166,10 +48247,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 5689,
+        "citations": 5720,
         "h_index": 27,
         "recent_papers": 12,
-        "recent_citations": 2428
+        "recent_citations": 2449
       }
     },
     {
@@ -48220,10 +48301,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 2708,
+        "citations": 2722,
         "h_index": 31,
         "recent_papers": 35,
-        "recent_citations": 2426
+        "recent_citations": 2440
       }
     },
     {
@@ -48285,7 +48366,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/twkanggroup/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -48393,7 +48474,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ddssogang.wixsite.com/biomaterials/blank-2",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -48468,7 +48549,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.hjunkim-lab.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -48664,10 +48745,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 146,
-        "citations": 4630,
+        "citations": 4647,
         "h_index": 36,
         "recent_papers": 13,
-        "recent_citations": 1082
+        "recent_citations": 1087
       }
     },
     {
@@ -48749,10 +48830,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 199,
-        "citations": 8059,
+        "citations": 8072,
         "h_index": 48,
         "recent_papers": 47,
-        "recent_citations": 4111
+        "recent_citations": 4119
       }
     },
     {
@@ -48803,10 +48884,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 357,
-        "citations": 11481,
+        "citations": 11509,
         "h_index": 53,
         "recent_papers": 34,
-        "recent_citations": 3472
+        "recent_citations": 3490
       }
     },
     {
@@ -48868,7 +48949,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.electrochemengrnd.com/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -48961,10 +49042,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 3110,
+        "citations": 3120,
         "h_index": 31,
         "recent_papers": 20,
-        "recent_citations": 1095
+        "recent_citations": 1102
       }
     },
     {
@@ -49016,10 +49097,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 2216,
-        "h_index": 22,
+        "citations": 2222,
+        "h_index": 23,
         "recent_papers": 14,
-        "recent_citations": 912
+        "recent_citations": 917
       }
     },
     {
@@ -49068,10 +49149,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 1798,
+        "citations": 1809,
         "h_index": 20,
         "recent_papers": 41,
-        "recent_citations": 1059
+        "recent_citations": 1069
       }
     },
     {
@@ -49155,10 +49236,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 2037,
+        "citations": 2048,
         "h_index": 27,
         "recent_papers": 19,
-        "recent_citations": 913
+        "recent_citations": 922
       }
     },
     {
@@ -49207,10 +49288,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 2492,
+        "citations": 2507,
         "h_index": 27,
         "recent_papers": 53,
-        "recent_citations": 1306
+        "recent_citations": 1319
       }
     },
     {
@@ -49256,10 +49337,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 221,
+        "citations": 226,
         "h_index": 7,
         "recent_papers": 15,
-        "recent_citations": 158
+        "recent_citations": 163
       }
     },
     {
@@ -49308,10 +49389,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1289,
+        "citations": 1292,
         "h_index": 15,
         "recent_papers": 19,
-        "recent_citations": 537
+        "recent_citations": 538
       }
     },
     {
@@ -49362,10 +49443,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 3074,
+        "citations": 3084,
         "h_index": 30,
         "recent_papers": 17,
-        "recent_citations": 1460
+        "recent_citations": 1469
       }
     },
     {
@@ -49414,10 +49495,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 2200,
+        "citations": 2207,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 634
+        "recent_citations": 639
       }
     },
     {
@@ -49517,10 +49598,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 444,
-        "citations": 11146,
+        "citations": 11176,
         "h_index": 39,
         "recent_papers": 128,
-        "recent_citations": 5426
+        "recent_citations": 5444
       }
     },
     {
@@ -49570,10 +49651,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 2658,
+        "citations": 2672,
         "h_index": 25,
         "recent_papers": 44,
-        "recent_citations": 1598
+        "recent_citations": 1612
       }
     },
     {
@@ -49621,10 +49702,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1597,
+        "citations": 1607,
         "h_index": 20,
         "recent_papers": 14,
-        "recent_citations": 731
+        "recent_citations": 740
       }
     },
     {
@@ -49708,10 +49789,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1264,
+        "citations": 1292,
         "h_index": 21,
         "recent_papers": 20,
-        "recent_citations": 805
+        "recent_citations": 831
       }
     },
     {
@@ -49843,10 +49924,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 2575,
+        "citations": 2580,
         "h_index": 31,
         "recent_papers": 20,
-        "recent_citations": 839
+        "recent_citations": 844
       }
     },
     {
@@ -49930,10 +50011,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 146,
-        "citations": 3138,
+        "citations": 3154,
         "h_index": 29,
         "recent_papers": 48,
-        "recent_citations": 1858
+        "recent_citations": 1872
       }
     },
     {
@@ -49984,10 +50065,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 2319,
+        "citations": 2330,
         "h_index": 25,
         "recent_papers": 45,
-        "recent_citations": 1144
+        "recent_citations": 1156
       }
     },
     {
@@ -50035,10 +50116,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1348,
+        "citations": 1355,
         "h_index": 20,
         "recent_papers": 3,
-        "recent_citations": 476
+        "recent_citations": 482
       }
     },
     {
@@ -50089,10 +50170,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 2455,
+        "citations": 2464,
         "h_index": 29,
         "recent_papers": 14,
-        "recent_citations": 1044
+        "recent_citations": 1051
       }
     },
     {
@@ -50142,10 +50223,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 1835,
+        "citations": 1843,
         "h_index": 24,
         "recent_papers": 19,
-        "recent_citations": 647
+        "recent_citations": 653
       }
     },
     {
@@ -50190,10 +50271,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 852,
+        "citations": 857,
         "h_index": 16,
         "recent_papers": 8,
-        "recent_citations": 496
+        "recent_citations": 498
       }
     },
     {
@@ -50244,10 +50325,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 856,
-        "h_index": 18,
+        "citations": 860,
+        "h_index": 19,
         "recent_papers": 39,
-        "recent_citations": 678
+        "recent_citations": 682
       }
     },
     {
@@ -50299,10 +50380,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 192,
-        "citations": 2772,
+        "citations": 2787,
         "h_index": 28,
         "recent_papers": 47,
-        "recent_citations": 1405
+        "recent_citations": 1417
       }
     },
     {
@@ -50351,10 +50432,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 12832,
+        "citations": 12876,
         "h_index": 31,
         "recent_papers": 38,
-        "recent_citations": 4940
+        "recent_citations": 4970
       }
     },
     {
@@ -50405,10 +50486,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 1125,
+        "citations": 1127,
         "h_index": 20,
         "recent_papers": 5,
-        "recent_citations": 535
+        "recent_citations": 537
       }
     },
     {
@@ -50455,10 +50536,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 546,
+        "citations": 547,
         "h_index": 13,
         "recent_papers": 5,
-        "recent_citations": 120
+        "recent_citations": 121
       }
     },
     {
@@ -50507,10 +50588,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 1797,
+        "citations": 1801,
         "h_index": 25,
         "recent_papers": 11,
-        "recent_citations": 987
+        "recent_citations": 991
       }
     },
     {
@@ -50561,10 +50642,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 5464,
+        "citations": 5481,
         "h_index": 31,
         "recent_papers": 23,
-        "recent_citations": 1417
+        "recent_citations": 1426
       }
     },
     {
@@ -50614,10 +50695,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 470,
+        "citations": 472,
         "h_index": 12,
         "recent_papers": 16,
-        "recent_citations": 317
+        "recent_citations": 319
       }
     },
     {
@@ -50639,8 +50720,8 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "children and adolescents",
         "Diabetes Mellitus, Type 1",
-        "childhood obesity",
         "type 1 diabetes",
+        "childhood obesity",
         "central precocious puberty",
         "pediatric diabetes",
         "body mass index",
@@ -50665,10 +50746,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 237,
-        "citations": 5020,
+        "citations": 5037,
         "h_index": 33,
         "recent_papers": 69,
-        "recent_citations": 3324
+        "recent_citations": 3334
       }
     },
     {
@@ -50815,10 +50896,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 5502,
+        "citations": 5520,
         "h_index": 29,
         "recent_papers": 34,
-        "recent_citations": 2416
+        "recent_citations": 2424
       }
     },
     {
@@ -50866,10 +50947,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 2472,
+        "citations": 2479,
         "h_index": 25,
         "recent_papers": 20,
-        "recent_citations": 1257
+        "recent_citations": 1264
       }
     },
     {
@@ -50920,10 +51001,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 5582,
+        "citations": 5611,
         "h_index": 43,
         "recent_papers": 31,
-        "recent_citations": 2294
+        "recent_citations": 2312
       }
     },
     {
@@ -51014,7 +51095,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/nsong-lab/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9182-1060",
       "retired": false,
@@ -51030,10 +51111,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 2724,
+        "citations": 2734,
         "h_index": 25,
         "recent_papers": 19,
-        "recent_citations": 1203
+        "recent_citations": 1213
       }
     },
     {
@@ -51084,10 +51165,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 1984,
+        "citations": 1993,
         "h_index": 24,
         "recent_papers": 21,
-        "recent_citations": 1124
+        "recent_citations": 1133
       }
     },
     {
@@ -51139,10 +51220,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 851,
-        "citations": 20329,
+        "citations": 20422,
         "h_index": 39,
         "recent_papers": 206,
-        "recent_citations": 9580
+        "recent_citations": 9651
       }
     },
     {
@@ -51193,10 +51274,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 485,
-        "citations": 19016,
+        "citations": 19073,
         "h_index": 66,
         "recent_papers": 64,
-        "recent_citations": 6469
+        "recent_citations": 6508
       }
     },
     {
@@ -51271,7 +51352,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.jhhanlab.com/team/lab-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3638-0581",
       "retired": false,
@@ -51287,10 +51368,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1606,
+        "citations": 1610,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 1212
+        "recent_citations": 1215
       }
     },
     {
@@ -51341,11 +51422,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 968,
-        "citations": 116312,
-        "h_index": 80,
-        "recent_papers": 196,
-        "recent_citations": 38836
+        "papers": 964,
+        "citations": 116944,
+        "h_index": 81,
+        "recent_papers": 192,
+        "recent_citations": 39132
       }
     },
     {
@@ -51421,7 +51502,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/kaist.edu/eukaryotic-transcription-lab/home/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-4035-0438",
       "retired": false,
@@ -51437,10 +51518,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 9776,
+        "citations": 9816,
         "h_index": 40,
         "recent_papers": 20,
-        "recent_citations": 3621
+        "recent_citations": 3633
       }
     },
     {
@@ -51540,10 +51621,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 12649,
+        "citations": 12717,
         "h_index": 41,
         "recent_papers": 33,
-        "recent_citations": 5468
+        "recent_citations": 5508
       }
     },
     {
@@ -51595,10 +51676,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 10818,
+        "citations": 10925,
         "h_index": 24,
         "recent_papers": 16,
-        "recent_citations": 10069
+        "recent_citations": 10172
       }
     },
     {
@@ -51682,10 +51763,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 17551,
+        "citations": 17639,
         "h_index": 45,
         "recent_papers": 26,
-        "recent_citations": 8491
+        "recent_citations": 8555
       }
     },
     {
@@ -51773,7 +51854,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/thelimlab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-8473-9272",
       "retired": false,
@@ -51789,10 +51870,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 2596,
+        "citations": 2616,
         "h_index": 26,
         "recent_papers": 11,
-        "recent_citations": 767
+        "recent_citations": 784
       }
     },
     {
@@ -51843,10 +51924,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 242,
-        "citations": 22339,
+        "citations": 22413,
         "h_index": 69,
         "recent_papers": 36,
-        "recent_citations": 6250
+        "recent_citations": 6290
       }
     },
     {
@@ -51897,10 +51978,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 16116,
+        "citations": 16217,
         "h_index": 33,
         "recent_papers": 21,
-        "recent_citations": 9870
+        "recent_citations": 9938
       }
     },
     {
@@ -51948,10 +52029,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 1008,
+        "citations": 1013,
         "h_index": 9,
         "recent_papers": 7,
-        "recent_citations": 899
+        "recent_citations": 904
       }
     },
     {
@@ -52002,10 +52083,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 3691,
+        "citations": 3716,
         "h_index": 27,
         "recent_papers": 7,
-        "recent_citations": 1189
+        "recent_citations": 1206
       }
     },
     {
@@ -52057,10 +52138,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 12195,
+        "citations": 12276,
         "h_index": 54,
         "recent_papers": 35,
-        "recent_citations": 3878
+        "recent_citations": 3909
       }
     },
     {
@@ -52111,10 +52192,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 3217,
+        "citations": 3235,
         "h_index": 22,
         "recent_papers": 6,
-        "recent_citations": 1310
+        "recent_citations": 1323
       }
     },
     {
@@ -52168,7 +52249,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bme.unist.ac.kr/interview/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -52280,7 +52361,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://single.unist.ac.kr/ourmembers/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-9311-0484",
       "retired": false,
@@ -52296,10 +52377,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 3137,
+        "citations": 3148,
         "h_index": 23,
         "recent_papers": 9,
-        "recent_citations": 929
+        "recent_citations": 932
       }
     },
     {
@@ -52349,10 +52430,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 402,
+        "citations": 403,
         "h_index": 9,
         "recent_papers": 10,
-        "recent_citations": 367
+        "recent_citations": 368
       }
     },
     {
@@ -52401,10 +52482,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 19735,
+        "citations": 19801,
         "h_index": 47,
         "recent_papers": 25,
-        "recent_citations": 3571
+        "recent_citations": 3591
       }
     },
     {
@@ -52455,10 +52536,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 5680,
+        "citations": 5714,
         "h_index": 25,
         "recent_papers": 16,
-        "recent_citations": 1405
+        "recent_citations": 1412
       }
     },
     {
@@ -52505,10 +52586,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 491,
+        "citations": 498,
         "h_index": 13,
         "recent_papers": 18,
-        "recent_citations": 438
+        "recent_citations": 444
       }
     },
     {
@@ -52602,7 +52683,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.fruits-unist.com/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-6423-1834",
       "retired": false,
@@ -52618,10 +52699,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 188,
-        "citations": 10529,
-        "h_index": 55,
+        "citations": 10604,
+        "h_index": 56,
         "recent_papers": 25,
-        "recent_citations": 5025
+        "recent_citations": 5054
       }
     },
     {
@@ -52701,7 +52782,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.unist.ac.kr/chemistry/people/graduate.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-6306-7438",
       "retired": false,
@@ -52717,10 +52798,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 3139,
+        "citations": 3150,
         "h_index": 25,
         "recent_papers": 10,
-        "recent_citations": 776
+        "recent_citations": 777
       }
     },
     {
@@ -52767,7 +52848,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 2.0,
         "papers_per_student": 6.0,
         "first_author_per_student": 2.0,
-        "fwci_median": 1.4,
+        "fwci_median": 1.7,
         "top10_share": 0.33,
         "careers": {
           "faculty": 1,
@@ -52791,7 +52872,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 2.0,
           "papers_per_student": 6.0,
           "first_author_per_student": 2.0,
-          "fwci_median": 1.4,
+          "fwci_median": 1.7,
           "top10_share": 0.33,
           "careers": {
             "faculty": 0,
@@ -52806,7 +52887,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://duyoung.wixsite.com/minlab/our-group",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-2856-8082",
       "retired": false,
@@ -52822,10 +52903,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 1031,
+        "citations": 1045,
         "h_index": 15,
         "recent_papers": 11,
-        "recent_citations": 600
+        "recent_citations": 610
       }
     },
     {
@@ -52897,7 +52978,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/gslee2017/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -52955,10 +53036,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 2,
-        "citations": 295,
+        "citations": 303,
         "h_index": 1,
         "recent_papers": 0,
-        "recent_citations": 108
+        "recent_citations": 114
       }
     },
     {
@@ -53009,10 +53090,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 4965,
+        "citations": 4978,
         "h_index": 35,
         "recent_papers": 8,
-        "recent_citations": 1562
+        "recent_citations": 1571
       }
     },
     {
@@ -53063,10 +53144,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 7145,
+        "citations": 7186,
         "h_index": 26,
         "recent_papers": 10,
-        "recent_citations": 4033
+        "recent_citations": 4070
       }
     },
     {
@@ -53148,7 +53229,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://lifesci.uos.ac.kr/jhlab_vil/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-1913-0027",
       "retired": false,
@@ -53164,10 +53245,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 2620,
+        "citations": 2627,
         "h_index": 25,
         "recent_papers": 10,
-        "recent_citations": 1141
+        "recent_citations": 1145
       }
     },
     {
@@ -53217,10 +53298,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1319,
+        "citations": 1328,
         "h_index": 20,
         "recent_papers": 6,
-        "recent_citations": 667
+        "recent_citations": 668
       }
     },
     {
@@ -53267,10 +53348,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 717,
+        "citations": 721,
         "h_index": 15,
         "recent_papers": 8,
-        "recent_citations": 280
+        "recent_citations": 283
       }
     },
     {
@@ -53315,10 +53396,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 16,
-        "citations": 138,
+        "citations": 140,
         "h_index": 6,
         "recent_papers": 4,
-        "recent_citations": 101
+        "recent_citations": 103
       }
     },
     {
@@ -53368,10 +53449,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 1376,
+        "citations": 1383,
         "h_index": 15,
         "recent_papers": 3,
-        "recent_citations": 586
+        "recent_citations": 591
       }
     },
     {
@@ -53416,10 +53497,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 104,
+        "citations": 105,
         "h_index": 6,
         "recent_papers": 15,
-        "recent_citations": 104
+        "recent_citations": 105
       }
     },
     {
@@ -53471,10 +53552,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1280,
+        "citations": 1284,
         "h_index": 20,
         "recent_papers": 8,
-        "recent_citations": 448
+        "recent_citations": 449
       }
     },
     {
@@ -53525,10 +53606,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 2348,
+        "citations": 2356,
         "h_index": 27,
         "recent_papers": 10,
-        "recent_citations": 913
+        "recent_citations": 918
       }
     },
     {
@@ -53627,10 +53708,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 3788,
+        "citations": 3796,
         "h_index": 26,
         "recent_papers": 20,
-        "recent_citations": 1474
+        "recent_citations": 1480
       }
     },
     {
@@ -53681,10 +53762,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 1710,
+        "citations": 1716,
         "h_index": 21,
         "recent_papers": 34,
-        "recent_citations": 868
+        "recent_citations": 873
       }
     },
     {
@@ -53782,10 +53863,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 672,
+        "citations": 673,
         "h_index": 9,
         "recent_papers": 8,
-        "recent_citations": 495
+        "recent_citations": 496
       }
     },
     {
@@ -53834,10 +53915,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 726,
+        "citations": 729,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 318
+        "recent_citations": 320
       }
     },
     {
@@ -53889,7 +53970,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 636,
+        "citations": 637,
         "h_index": 12,
         "recent_papers": 6,
         "recent_citations": 202
@@ -54025,10 +54106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 2061,
+        "citations": 2065,
         "h_index": 24,
         "recent_papers": 16,
-        "recent_citations": 856
+        "recent_citations": 859
       }
     },
     {
@@ -54075,10 +54156,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 146,
+        "citations": 150,
         "h_index": 5,
         "recent_papers": 5,
-        "recent_citations": 42
+        "recent_citations": 46
       }
     },
     {
@@ -54240,10 +54321,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 1017,
+        "citations": 1018,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 424
+        "recent_citations": 425
       }
     },
     {
@@ -54324,10 +54405,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 318,
-        "citations": 7524,
-        "h_index": 29,
+        "citations": 7548,
+        "h_index": 30,
         "recent_papers": 90,
-        "recent_citations": 3957
+        "recent_citations": 3972
       }
     },
     {
@@ -54376,10 +54457,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 17,
-        "citations": 518,
+        "citations": 524,
         "h_index": 12,
         "recent_papers": 11,
-        "recent_citations": 298
+        "recent_citations": 303
       }
     },
     {
@@ -54425,10 +54506,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 396,
+        "citations": 397,
         "h_index": 11,
         "recent_papers": 8,
-        "recent_citations": 300
+        "recent_citations": 301
       }
     },
     {
@@ -54524,10 +54605,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 1513,
+        "citations": 1521,
         "h_index": 16,
         "recent_papers": 3,
-        "recent_citations": 422
+        "recent_citations": 426
       }
     },
     {
@@ -54578,10 +54659,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 1766,
+        "citations": 1772,
         "h_index": 25,
         "recent_papers": 34,
-        "recent_citations": 689
+        "recent_citations": 694
       }
     },
     {
@@ -54630,10 +54711,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 3406,
+        "citations": 3435,
         "h_index": 16,
         "recent_papers": 8,
-        "recent_citations": 1721
+        "recent_citations": 1739
       }
     },
     {
@@ -54685,10 +54766,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 3615,
+        "citations": 3631,
         "h_index": 29,
         "recent_papers": 19,
-        "recent_citations": 2799
+        "recent_citations": 2813
       }
     },
     {
@@ -54735,10 +54816,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 1893,
+        "citations": 1905,
         "h_index": 24,
         "recent_papers": 18,
-        "recent_citations": 516
+        "recent_citations": 521
       }
     },
     {
@@ -54789,10 +54870,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 8403,
+        "citations": 8441,
         "h_index": 46,
         "recent_papers": 12,
-        "recent_citations": 2617
+        "recent_citations": 2638
       }
     },
     {
@@ -54837,10 +54918,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 2,
-        "citations": 116,
+        "citations": 118,
         "h_index": 3,
         "recent_papers": 1,
-        "recent_citations": 113
+        "recent_citations": 115
       }
     },
     {
@@ -54887,10 +54968,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 1536,
+        "citations": 1549,
         "h_index": 23,
         "recent_papers": 17,
-        "recent_citations": 776
+        "recent_citations": 789
       }
     },
     {
@@ -54941,10 +55022,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1786,
+        "citations": 1796,
         "h_index": 22,
         "recent_papers": 12,
-        "recent_citations": 737
+        "recent_citations": 742
       }
     },
     {
@@ -54989,7 +55070,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 220,
+        "citations": 221,
         "h_index": 5,
         "recent_papers": 0,
         "recent_citations": 81
@@ -55043,10 +55124,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 1763,
+        "citations": 1775,
         "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 1572
+        "recent_citations": 1584
       }
     },
     {
@@ -55146,10 +55227,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 5721,
+        "citations": 5739,
         "h_index": 42,
         "recent_papers": 22,
-        "recent_citations": 1693
+        "recent_citations": 1697
       }
     },
     {
@@ -55281,10 +55362,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 2004,
+        "citations": 2011,
         "h_index": 24,
         "recent_papers": 19,
-        "recent_citations": 1143
+        "recent_citations": 1147
       }
     },
     {
@@ -55361,7 +55442,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://plantstresslab.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5173-0500",
       "retired": false,
@@ -55377,10 +55458,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 2653,
-        "h_index": 28,
+        "citations": 2663,
+        "h_index": 29,
         "recent_papers": 11,
-        "recent_citations": 1689
+        "recent_citations": 1698
       }
     },
     {
@@ -55428,10 +55509,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 7780,
+        "citations": 7825,
         "h_index": 33,
         "recent_papers": 1,
-        "recent_citations": 2140
+        "recent_citations": 2156
       }
     },
     {
@@ -55476,10 +55557,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 6547,
+        "citations": 6567,
         "h_index": 44,
         "recent_papers": 44,
-        "recent_citations": 4247
+        "recent_citations": 4265
       }
     },
     {
@@ -55525,10 +55606,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 230,
+        "citations": 234,
         "h_index": 9,
         "recent_papers": 9,
-        "recent_citations": 75
+        "recent_citations": 79
       }
     },
     {
@@ -55574,10 +55655,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 216,
+        "citations": 217,
         "h_index": 9,
         "recent_papers": 6,
-        "recent_citations": 171
+        "recent_citations": 172
       }
     },
     {
@@ -55600,10 +55681,10 @@ window.KOREA_BIO_MAP = {
         "Quercus suber",
         "Quercus variabilis",
         "termite resistance",
-        "suberin",
         "cork",
         "fungal decay resistance",
-        "Lignin"
+        "suberin",
+        "peracetic acid"
       ],
       "techniques": [
         "머신러닝·AI"
@@ -55624,10 +55705,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 861,
+        "citations": 864,
         "h_index": 16,
         "recent_papers": 29,
-        "recent_citations": 601
+        "recent_citations": 604
       }
     },
     {
@@ -55726,10 +55807,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 2390,
+        "citations": 2398,
         "h_index": 24,
         "recent_papers": 36,
-        "recent_citations": 1577
+        "recent_citations": 1584
       }
     },
     {
@@ -55778,10 +55859,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1520,
+        "citations": 1526,
         "h_index": 18,
         "recent_papers": 12,
-        "recent_citations": 612
+        "recent_citations": 615
       }
     },
     {
@@ -55871,7 +55952,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/ajoupathophysiology/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7078-2077",
       "retired": false,
@@ -55887,10 +55968,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 2869,
+        "citations": 2881,
         "h_index": 33,
         "recent_papers": 10,
-        "recent_citations": 896
+        "recent_citations": 908
       }
     },
     {
@@ -55942,10 +56023,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 6361,
+        "citations": 6385,
         "h_index": 33,
         "recent_papers": 4,
-        "recent_citations": 1385
+        "recent_citations": 1399
       }
     },
     {
@@ -56043,10 +56124,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 1220,
+        "citations": 1223,
         "h_index": 17,
         "recent_papers": 2,
-        "recent_citations": 638
+        "recent_citations": 639
       }
     },
     {
@@ -56127,10 +56208,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 214,
-        "citations": 9972,
+        "citations": 10058,
         "h_index": 36,
         "recent_papers": 36,
-        "recent_citations": 4339
+        "recent_citations": 4410
       }
     },
     {
@@ -56175,10 +56256,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 2340,
+        "citations": 2357,
         "h_index": 26,
         "recent_papers": 51,
-        "recent_citations": 1280
+        "recent_citations": 1296
       }
     },
     {
@@ -56225,10 +56306,10 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 73,
+        "papers": 72,
         "citations": 498,
         "h_index": 12,
-        "recent_papers": 43,
+        "recent_papers": 42,
         "recent_citations": 355
       }
     },
@@ -56278,10 +56359,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 1612,
+        "citations": 1619,
         "h_index": 20,
         "recent_papers": 4,
-        "recent_citations": 683
+        "recent_citations": 686
       }
     },
     {
@@ -56327,10 +56408,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 130,
-        "citations": 6988,
+        "citations": 7032,
         "h_index": 47,
         "recent_papers": 31,
-        "recent_citations": 5032
+        "recent_citations": 5076
       }
     },
     {
@@ -56378,10 +56459,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 2245,
+        "citations": 2263,
         "h_index": 22,
         "recent_papers": 29,
-        "recent_citations": 1895
+        "recent_citations": 1912
       }
     },
     {
@@ -56433,10 +56514,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 175,
-        "citations": 2832,
+        "citations": 2851,
         "h_index": 30,
         "recent_papers": 36,
-        "recent_citations": 1631
+        "recent_citations": 1647
       }
     },
     {
@@ -56484,10 +56565,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 340,
-        "citations": 2084,
+        "citations": 2102,
         "h_index": 21,
         "recent_papers": 164,
-        "recent_citations": 1357
+        "recent_citations": 1365
       }
     },
     {
@@ -56538,10 +56619,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 2829,
+        "citations": 2847,
         "h_index": 27,
         "recent_papers": 33,
-        "recent_citations": 1511
+        "recent_citations": 1520
       }
     },
     {
@@ -56586,10 +56667,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 246,
+        "citations": 248,
         "h_index": 10,
         "recent_papers": 21,
-        "recent_citations": 220
+        "recent_citations": 222
       }
     },
     {
@@ -56638,10 +56719,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1899,
+        "citations": 1909,
         "h_index": 22,
         "recent_papers": 20,
-        "recent_citations": 859
+        "recent_citations": 867
       }
     },
     {
@@ -56693,10 +56774,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 248,
-        "citations": 5080,
+        "citations": 5113,
         "h_index": 39,
         "recent_papers": 44,
-        "recent_citations": 2527
+        "recent_citations": 2558
       }
     },
     {
@@ -56744,10 +56825,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1018,
+        "citations": 1022,
         "h_index": 19,
         "recent_papers": 22,
-        "recent_citations": 646
+        "recent_citations": 649
       }
     },
     {
@@ -56792,10 +56873,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 278,
+        "citations": 279,
         "h_index": 8,
         "recent_papers": 10,
-        "recent_citations": 189
+        "recent_citations": 190
       }
     },
     {
@@ -56844,10 +56925,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1805,
+        "citations": 1809,
         "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 848
+        "recent_citations": 852
       }
     },
     {
@@ -56895,10 +56976,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 3518,
+        "citations": 3524,
         "h_index": 34,
         "recent_papers": 39,
-        "recent_citations": 2185
+        "recent_citations": 2191
       }
     },
     {
@@ -56995,7 +57076,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 934,
+        "citations": 937,
         "h_index": 10,
         "recent_papers": 0,
         "recent_citations": 81
@@ -57175,7 +57256,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 488,
+        "citations": 489,
         "h_index": 13,
         "recent_papers": 5,
         "recent_citations": 288
@@ -57276,10 +57357,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 628,
+        "citations": 631,
         "h_index": 14,
         "recent_papers": 12,
-        "recent_citations": 501
+        "recent_citations": 504
       }
     },
     {
@@ -57329,10 +57410,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 1540,
+        "citations": 1544,
         "h_index": 21,
         "recent_papers": 17,
-        "recent_citations": 742
+        "recent_citations": 746
       }
     },
     {
@@ -57380,10 +57461,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 659,
+        "citations": 663,
         "h_index": 12,
         "recent_papers": 12,
-        "recent_citations": 368
+        "recent_citations": 372
       }
     },
     {
@@ -57435,10 +57516,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 503,
-        "citations": 12856,
+        "citations": 12893,
         "h_index": 56,
         "recent_papers": 115,
-        "recent_citations": 6552
+        "recent_citations": 6579
       }
     },
     {
@@ -57490,10 +57571,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 291,
-        "citations": 21089,
+        "citations": 21156,
         "h_index": 72,
         "recent_papers": 64,
-        "recent_citations": 8501
+        "recent_citations": 8526
       }
     },
     {
@@ -57545,10 +57626,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 277,
-        "citations": 11140,
+        "citations": 11182,
         "h_index": 56,
         "recent_papers": 22,
-        "recent_citations": 4489
+        "recent_citations": 4513
       }
     },
     {
@@ -57600,10 +57681,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 241,
-        "citations": 12343,
+        "citations": 12382,
         "h_index": 52,
         "recent_papers": 82,
-        "recent_citations": 5162
+        "recent_citations": 5179
       }
     },
     {
@@ -57654,10 +57735,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 6326,
+        "citations": 6350,
         "h_index": 48,
         "recent_papers": 24,
-        "recent_citations": 2585
+        "recent_citations": 2594
       }
     },
     {
@@ -57709,10 +57790,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 10103,
+        "citations": 10129,
         "h_index": 57,
         "recent_papers": 18,
-        "recent_citations": 3932
+        "recent_citations": 3944
       }
     },
     {
@@ -57765,10 +57846,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 191,
-        "citations": 14482,
+        "citations": 14521,
         "h_index": 60,
         "recent_papers": 43,
-        "recent_citations": 4886
+        "recent_citations": 4908
       }
     },
     {
@@ -57826,7 +57907,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-8074-1006",
       "retired": false,
@@ -57842,10 +57923,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 8489,
+        "citations": 8542,
         "h_index": 47,
         "recent_papers": 47,
-        "recent_citations": 4362
+        "recent_citations": 4409
       }
     },
     {
@@ -57897,10 +57978,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 175,
-        "citations": 10913,
+        "citations": 10951,
         "h_index": 59,
         "recent_papers": 26,
-        "recent_citations": 4650
+        "recent_citations": 4672
       }
     },
     {
@@ -57949,10 +58030,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 1123,
+        "citations": 1125,
         "h_index": 17,
         "recent_papers": 8,
-        "recent_citations": 364
+        "recent_citations": 365
       }
     },
     {
@@ -58004,10 +58085,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 4828,
+        "citations": 4838,
         "h_index": 36,
         "recent_papers": 59,
-        "recent_citations": 3225
+        "recent_citations": 3235
       }
     },
     {
@@ -58056,10 +58137,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 2710,
+        "citations": 2720,
         "h_index": 31,
         "recent_papers": 28,
-        "recent_citations": 1337
+        "recent_citations": 1341
       }
     },
     {
@@ -58111,10 +58192,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 5112,
-        "h_index": 37,
+        "citations": 5127,
+        "h_index": 38,
         "recent_papers": 8,
-        "recent_citations": 1879
+        "recent_citations": 1881
       }
     },
     {
@@ -58166,10 +58247,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 4685,
+        "citations": 4708,
         "h_index": 37,
         "recent_papers": 35,
-        "recent_citations": 2642
+        "recent_citations": 2663
       }
     },
     {
@@ -58218,10 +58299,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 7399,
+        "citations": 7422,
         "h_index": 37,
         "recent_papers": 14,
-        "recent_citations": 1635
+        "recent_citations": 1650
       }
     },
     {
@@ -58269,10 +58350,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 1611,
+        "citations": 1615,
         "h_index": 20,
         "recent_papers": 8,
-        "recent_citations": 910
+        "recent_citations": 912
       }
     },
     {
@@ -58323,10 +58404,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 5098,
+        "citations": 5124,
         "h_index": 37,
         "recent_papers": 34,
-        "recent_citations": 1613
+        "recent_citations": 1623
       }
     },
     {
@@ -58378,10 +58459,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 3411,
+        "citations": 3424,
         "h_index": 34,
         "recent_papers": 17,
-        "recent_citations": 1069
+        "recent_citations": 1076
       }
     },
     {
@@ -58430,7 +58511,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 1.0,
         "papers_per_student": 1.0,
         "first_author_per_student": 1.0,
-        "fwci_median": 6.3,
+        "fwci_median": 6.4,
         "top10_share": 1.0,
         "top_journals": "Bioactive Materials",
         "recent": {
@@ -58445,13 +58526,13 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 1.0,
           "papers_per_student": 1.0,
           "first_author_per_student": 1.0,
-          "fwci_median": 6.3,
+          "fwci_median": 6.4,
           "top10_share": 1.0,
           "top_journals": "Bioactive Materials"
         },
         "alumni_url": "https://sites.google.com/view/myungsukkimlab/the-architects/gallery/alumni-friends",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5618-3040",
       "retired": false,
@@ -58467,10 +58548,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 3920,
+        "citations": 3944,
         "h_index": 38,
         "recent_papers": 22,
-        "recent_citations": 1523
+        "recent_citations": 1537
       }
     },
     {
@@ -58522,10 +58603,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 4692,
+        "citations": 4698,
         "h_index": 36,
         "recent_papers": 26,
-        "recent_citations": 2121
+        "recent_citations": 2127
       }
     },
     {
@@ -58574,10 +58655,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2113,
+        "citations": 2131,
         "h_index": 27,
         "recent_papers": 21,
-        "recent_citations": 1138
+        "recent_citations": 1150
       }
     },
     {
@@ -58629,10 +58710,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 4680,
+        "citations": 4692,
         "h_index": 33,
         "recent_papers": 33,
-        "recent_citations": 1794
+        "recent_citations": 1803
       }
     },
     {
@@ -58682,10 +58763,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 1252,
+        "citations": 1255,
         "h_index": 18,
         "recent_papers": 14,
-        "recent_citations": 622
+        "recent_citations": 625
       }
     },
     {
@@ -58737,10 +58818,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 10408,
+        "citations": 10449,
         "h_index": 45,
         "recent_papers": 11,
-        "recent_citations": 2106
+        "recent_citations": 2119
       }
     },
     {
@@ -58792,10 +58873,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 19375,
+        "citations": 19453,
         "h_index": 56,
         "recent_papers": 47,
-        "recent_citations": 10136
+        "recent_citations": 10183
       }
     },
     {
@@ -58844,10 +58925,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 2378,
+        "citations": 2384,
         "h_index": 19,
         "recent_papers": 15,
-        "recent_citations": 1108
+        "recent_citations": 1112
       }
     },
     {
@@ -58899,10 +58980,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 4367,
+        "citations": 4381,
         "h_index": 35,
         "recent_papers": 23,
-        "recent_citations": 1960
+        "recent_citations": 1967
       }
     },
     {
@@ -58954,10 +59035,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 3270,
+        "citations": 3279,
         "h_index": 26,
         "recent_papers": 32,
-        "recent_citations": 1732
+        "recent_citations": 1739
       }
     },
     {
@@ -59009,10 +59090,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 3838,
+        "citations": 3849,
         "h_index": 37,
         "recent_papers": 27,
-        "recent_citations": 2074
+        "recent_citations": 2085
       }
     },
     {
@@ -59064,10 +59145,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 3310,
+        "citations": 3325,
         "h_index": 29,
         "recent_papers": 11,
-        "recent_citations": 1023
+        "recent_citations": 1029
       }
     },
     {
@@ -59117,10 +59198,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 2788,
+        "citations": 2794,
         "h_index": 30,
         "recent_papers": 17,
-        "recent_citations": 854
+        "recent_citations": 857
       }
     },
     {
@@ -59172,10 +59253,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 2478,
+        "citations": 2487,
         "h_index": 23,
         "recent_papers": 19,
-        "recent_citations": 1066
+        "recent_citations": 1072
       }
     },
     {
@@ -59227,10 +59308,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 5516,
+        "citations": 5546,
         "h_index": 38,
         "recent_papers": 25,
-        "recent_citations": 2641
+        "recent_citations": 2656
       }
     },
     {
@@ -59282,10 +59363,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 4402,
+        "citations": 4411,
         "h_index": 37,
         "recent_papers": 37,
-        "recent_citations": 2573
+        "recent_citations": 2579
       }
     },
     {
@@ -59337,10 +59418,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 6982,
+        "citations": 7001,
         "h_index": 37,
         "recent_papers": 26,
-        "recent_citations": 3371
+        "recent_citations": 3386
       }
     },
     {
@@ -59396,7 +59477,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hwang.korea.ac.kr/page/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-6883-201X",
       "retired": false,
@@ -59412,10 +59493,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 12553,
-        "h_index": 43,
+        "citations": 12582,
+        "h_index": 44,
         "recent_papers": 42,
-        "recent_citations": 5900
+        "recent_citations": 5918
       }
     },
     {
@@ -59466,11 +59547,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 70,
-        "citations": 2655,
-        "h_index": 26,
-        "recent_papers": 23,
-        "recent_citations": 972
+        "papers": 71,
+        "citations": 2682,
+        "h_index": 27,
+        "recent_papers": 24,
+        "recent_citations": 988
       }
     },
     {
@@ -59522,10 +59603,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 325,
-        "citations": 9273,
+        "citations": 9335,
         "h_index": 48,
         "recent_papers": 53,
-        "recent_citations": 4462
+        "recent_citations": 4504
       }
     },
     {
@@ -59578,10 +59659,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 336,
-        "citations": 6599,
+        "citations": 6623,
         "h_index": 38,
         "recent_papers": 71,
-        "recent_citations": 2963
+        "recent_citations": 2979
       }
     },
     {
@@ -59615,7 +59696,7 @@ window.KOREA_BIO_MAP = {
         "줄기세포·iPSC",
         "분자도킹·시뮬레이션",
         "유전자변형 마우스",
-        "RNA 치료제·siRNA"
+        "질량분석"
       ],
       "department": "",
       "lab": {},
@@ -59633,10 +59714,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 330,
-        "citations": 8591,
+        "citations": 8625,
         "h_index": 48,
         "recent_papers": 45,
-        "recent_citations": 4722
+        "recent_citations": 4739
       }
     },
     {
@@ -59687,10 +59768,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 309,
-        "citations": 9439,
+        "citations": 9467,
         "h_index": 53,
         "recent_papers": 30,
-        "recent_citations": 3986
+        "recent_citations": 4006
       }
     },
     {
@@ -59742,10 +59823,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 272,
-        "citations": 7733,
+        "citations": 7753,
         "h_index": 39,
         "recent_papers": 39,
-        "recent_citations": 3214
+        "recent_citations": 3231
       }
     },
     {
@@ -59797,10 +59878,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 317,
-        "citations": 6678,
+        "citations": 6705,
         "h_index": 42,
         "recent_papers": 8,
-        "recent_citations": 1792
+        "recent_citations": 1807
       }
     },
     {
@@ -59851,10 +59932,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 285,
-        "citations": 6377,
+        "citations": 6395,
         "h_index": 41,
         "recent_papers": 45,
-        "recent_citations": 2294
+        "recent_citations": 2303
       }
     },
     {
@@ -59906,10 +59987,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 218,
-        "citations": 26216,
+        "citations": 26350,
         "h_index": 78,
         "recent_papers": 56,
-        "recent_citations": 10537
+        "recent_citations": 10635
       }
     },
     {
@@ -59960,10 +60041,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 224,
-        "citations": 6783,
+        "citations": 6806,
         "h_index": 45,
         "recent_papers": 43,
-        "recent_citations": 2583
+        "recent_citations": 2595
       }
     },
     {
@@ -60015,10 +60096,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 215,
-        "citations": 12345,
+        "citations": 12384,
         "h_index": 62,
         "recent_papers": 20,
-        "recent_citations": 4220
+        "recent_citations": 4244
       }
     },
     {
@@ -60070,10 +60151,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 187,
-        "citations": 12335,
+        "citations": 12363,
         "h_index": 53,
         "recent_papers": 32,
-        "recent_citations": 3991
+        "recent_citations": 4009
       }
     },
     {
@@ -60125,10 +60206,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 178,
-        "citations": 4047,
+        "citations": 4061,
         "h_index": 36,
         "recent_papers": 21,
-        "recent_citations": 1743
+        "recent_citations": 1747
       }
     },
     {
@@ -60180,10 +60261,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 4337,
+        "citations": 4356,
         "h_index": 37,
         "recent_papers": 29,
-        "recent_citations": 1998
+        "recent_citations": 2012
       }
     },
     {
@@ -60235,10 +60316,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 182,
-        "citations": 11219,
+        "citations": 11272,
         "h_index": 43,
         "recent_papers": 26,
-        "recent_citations": 3550
+        "recent_citations": 3580
       }
     },
     {
@@ -60289,10 +60370,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 211,
-        "citations": 6201,
+        "citations": 6226,
         "h_index": 43,
         "recent_papers": 56,
-        "recent_citations": 3022
+        "recent_citations": 3037
       }
     },
     {
@@ -60350,7 +60431,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.kangtaejoon.com/members.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5387-6458",
       "retired": false,
@@ -60366,10 +60447,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 166,
-        "citations": 7656,
+        "citations": 7682,
         "h_index": 46,
         "recent_papers": 76,
-        "recent_citations": 5113
+        "recent_citations": 5136
       }
     },
     {
@@ -60422,10 +60503,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 6151,
+        "citations": 6170,
         "h_index": 41,
         "recent_papers": 29,
-        "recent_citations": 1889
+        "recent_citations": 1899
       }
     },
     {
@@ -60477,10 +60558,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 185,
-        "citations": 5773,
+        "citations": 5793,
         "h_index": 38,
         "recent_papers": 49,
-        "recent_citations": 2654
+        "recent_citations": 2663
       }
     },
     {
@@ -60532,10 +60613,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 161,
-        "citations": 4383,
+        "citations": 4394,
         "h_index": 32,
         "recent_papers": 34,
-        "recent_citations": 2264
+        "recent_citations": 2275
       }
     },
     {
@@ -60587,10 +60668,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 161,
-        "citations": 4772,
+        "citations": 4784,
         "h_index": 42,
         "recent_papers": 22,
-        "recent_citations": 1213
+        "recent_citations": 1217
       }
     },
     {
@@ -60642,10 +60723,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 4236,
-        "h_index": 34,
+        "citations": 4253,
+        "h_index": 35,
         "recent_papers": 42,
-        "recent_citations": 2119
+        "recent_citations": 2133
       }
     },
     {
@@ -60697,10 +60778,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 4797,
+        "citations": 4819,
         "h_index": 37,
         "recent_papers": 73,
-        "recent_citations": 3369
+        "recent_citations": 3388
       }
     },
     {
@@ -60752,10 +60833,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 3684,
+        "citations": 3695,
         "h_index": 34,
         "recent_papers": 8,
-        "recent_citations": 803
+        "recent_citations": 806
       }
     },
     {
@@ -60808,10 +60889,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 4514,
+        "citations": 4533,
         "h_index": 39,
         "recent_papers": 35,
-        "recent_citations": 1945
+        "recent_citations": 1960
       }
     },
     {
@@ -60863,10 +60944,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 5400,
+        "citations": 5420,
         "h_index": 46,
         "recent_papers": 19,
-        "recent_citations": 2402
+        "recent_citations": 2413
       }
     },
     {
@@ -60918,10 +60999,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 7374,
+        "citations": 7398,
         "h_index": 41,
         "recent_papers": 13,
-        "recent_citations": 3744
+        "recent_citations": 3758
       }
     },
     {
@@ -60973,10 +61054,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 8138,
+        "citations": 8166,
         "h_index": 43,
         "recent_papers": 64,
-        "recent_citations": 4449
+        "recent_citations": 4471
       }
     },
     {
@@ -61028,10 +61109,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 4180,
+        "citations": 4186,
         "h_index": 33,
         "recent_papers": 33,
-        "recent_citations": 1378
+        "recent_citations": 1383
       }
     },
     {
@@ -61083,10 +61164,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 2501,
-        "h_index": 28,
+        "citations": 2509,
+        "h_index": 29,
         "recent_papers": 16,
-        "recent_citations": 1136
+        "recent_citations": 1139
       }
     },
     {
@@ -61138,10 +61219,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 1383,
+        "citations": 1389,
         "h_index": 18,
         "recent_papers": 47,
-        "recent_citations": 925
+        "recent_citations": 930
       }
     },
     {
@@ -61193,10 +61274,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 139,
-        "citations": 8587,
+        "citations": 8642,
         "h_index": 39,
         "recent_papers": 22,
-        "recent_citations": 2713
+        "recent_citations": 2733
       }
     },
     {
@@ -61248,10 +61329,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 146,
-        "citations": 4171,
+        "citations": 4179,
         "h_index": 33,
         "recent_papers": 26,
-        "recent_citations": 1935
+        "recent_citations": 1937
       }
     },
     {
@@ -61303,10 +61384,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 3403,
+        "citations": 3415,
         "h_index": 32,
         "recent_papers": 29,
-        "recent_citations": 1889
+        "recent_citations": 1899
       }
     },
     {
@@ -61359,10 +61440,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 2822,
+        "citations": 2828,
         "h_index": 27,
         "recent_papers": 21,
-        "recent_citations": 968
+        "recent_citations": 972
       }
     },
     {
@@ -61412,10 +61493,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 3779,
+        "citations": 3792,
         "h_index": 28,
         "recent_papers": 13,
-        "recent_citations": 1534
+        "recent_citations": 1543
       }
     },
     {
@@ -61466,10 +61547,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 5418,
+        "citations": 5449,
         "h_index": 40,
         "recent_papers": 15,
-        "recent_citations": 2187
+        "recent_citations": 2208
       }
     },
     {
@@ -61521,10 +61602,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 3286,
+        "citations": 3305,
         "h_index": 33,
         "recent_papers": 38,
-        "recent_citations": 1236
+        "recent_citations": 1243
       }
     },
     {
@@ -61576,10 +61657,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 4633,
+        "citations": 4640,
         "h_index": 36,
         "recent_papers": 28,
-        "recent_citations": 2097
+        "recent_citations": 2104
       }
     },
     {
@@ -61631,10 +61712,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 4201,
+        "citations": 4228,
         "h_index": 36,
         "recent_papers": 17,
-        "recent_citations": 1247
+        "recent_citations": 1259
       }
     },
     {
@@ -61685,10 +61766,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 2325,
+        "citations": 2336,
         "h_index": 26,
         "recent_papers": 23,
-        "recent_citations": 1326
+        "recent_citations": 1333
       }
     },
     {
@@ -61738,10 +61819,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 4793,
+        "citations": 4816,
         "h_index": 40,
         "recent_papers": 37,
-        "recent_citations": 2712
+        "recent_citations": 2730
       }
     },
     {
@@ -61793,10 +61874,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 8796,
+        "citations": 8825,
         "h_index": 41,
         "recent_papers": 26,
-        "recent_citations": 3131
+        "recent_citations": 3143
       }
     },
     {
@@ -61847,10 +61928,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 5094,
+        "citations": 5111,
         "h_index": 39,
         "recent_papers": 38,
-        "recent_citations": 1849
+        "recent_citations": 1860
       }
     },
     {
@@ -61902,10 +61983,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 5484,
+        "citations": 5514,
         "h_index": 33,
         "recent_papers": 6,
-        "recent_citations": 1629
+        "recent_citations": 1650
       }
     },
     {
@@ -61957,10 +62038,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 3719,
+        "citations": 3731,
         "h_index": 32,
         "recent_papers": 28,
-        "recent_citations": 1574
+        "recent_citations": 1584
       }
     },
     {
@@ -62008,7 +62089,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 1144,
+        "citations": 1143,
         "h_index": 18,
         "recent_papers": 19,
         "recent_citations": 683
@@ -62063,10 +62144,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 4417,
+        "citations": 4433,
         "h_index": 37,
         "recent_papers": 46,
-        "recent_citations": 2769
+        "recent_citations": 2782
       }
     },
     {
@@ -62118,10 +62199,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 4952,
+        "citations": 4968,
         "h_index": 45,
         "recent_papers": 18,
-        "recent_citations": 2022
+        "recent_citations": 2029
       }
     },
     {
@@ -62173,10 +62254,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 2549,
+        "citations": 2557,
         "h_index": 26,
         "recent_papers": 22,
-        "recent_citations": 830
+        "recent_citations": 834
       }
     },
     {
@@ -62226,10 +62307,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 2731,
+        "citations": 2747,
         "h_index": 29,
         "recent_papers": 18,
-        "recent_citations": 1365
+        "recent_citations": 1376
       }
     },
     {
@@ -62281,10 +62362,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 3611,
+        "citations": 3624,
         "h_index": 35,
         "recent_papers": 15,
-        "recent_citations": 1582
+        "recent_citations": 1588
       }
     },
     {
@@ -62335,10 +62416,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 4479,
+        "citations": 4508,
         "h_index": 28,
         "recent_papers": 10,
-        "recent_citations": 1059
+        "recent_citations": 1067
       }
     },
     {
@@ -62390,10 +62471,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 3044,
+        "citations": 3056,
         "h_index": 32,
         "recent_papers": 10,
-        "recent_citations": 1229
+        "recent_citations": 1236
       }
     },
     {
@@ -62444,10 +62525,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 2747,
+        "citations": 2756,
         "h_index": 30,
         "recent_papers": 14,
-        "recent_citations": 866
+        "recent_citations": 870
       }
     },
     {
@@ -62499,10 +62580,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 3567,
+        "citations": 3578,
         "h_index": 32,
         "recent_papers": 48,
-        "recent_citations": 1702
+        "recent_citations": 1710
       }
     },
     {
@@ -62553,10 +62634,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 1811,
+        "citations": 1822,
         "h_index": 23,
         "recent_papers": 10,
-        "recent_citations": 1117
+        "recent_citations": 1126
       }
     },
     {
@@ -62609,10 +62690,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 1818,
+        "citations": 1835,
         "h_index": 24,
         "recent_papers": 52,
-        "recent_citations": 1328
+        "recent_citations": 1345
       }
     },
     {
@@ -62665,10 +62746,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 2984,
+        "citations": 2989,
         "h_index": 30,
         "recent_papers": 15,
-        "recent_citations": 1068
+        "recent_citations": 1070
       }
     },
     {
@@ -62720,10 +62801,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 4655,
+        "citations": 4682,
         "h_index": 41,
         "recent_papers": 5,
-        "recent_citations": 1564
+        "recent_citations": 1578
       }
     },
     {
@@ -62755,8 +62836,8 @@ window.KOREA_BIO_MAP = {
       "techniques": [
         "초파리",
         "제브라피시",
-        "유전자변형 마우스",
         "RNA 치료제·siRNA",
+        "유전자변형 마우스",
         "줄기세포·iPSC"
       ],
       "department": "",
@@ -62775,10 +62856,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 4840,
+        "citations": 4852,
         "h_index": 39,
         "recent_papers": 8,
-        "recent_citations": 1510
+        "recent_citations": 1511
       }
     },
     {
@@ -62830,10 +62911,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 231,
-        "citations": 7645,
-        "h_index": 49,
+        "citations": 7687,
+        "h_index": 50,
         "recent_papers": 52,
-        "recent_citations": 3274
+        "recent_citations": 3307
       }
     },
     {
@@ -62884,10 +62965,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 204,
-        "citations": 6360,
+        "citations": 6385,
         "h_index": 46,
         "recent_papers": 10,
-        "recent_citations": 2057
+        "recent_citations": 2066
       }
     },
     {
@@ -62939,10 +63020,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 1773,
+        "citations": 1779,
         "h_index": 21,
         "recent_papers": 13,
-        "recent_citations": 618
+        "recent_citations": 622
       }
     },
     {
@@ -62994,10 +63075,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 2883,
+        "citations": 2891,
         "h_index": 30,
         "recent_papers": 39,
-        "recent_citations": 1485
+        "recent_citations": 1489
       }
     },
     {
@@ -63048,10 +63129,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 2093,
+        "citations": 2096,
         "h_index": 27,
         "recent_papers": 46,
-        "recent_citations": 1409
+        "recent_citations": 1411
       }
     },
     {
@@ -63075,8 +63156,8 @@ window.KOREA_BIO_MAP = {
         "Erwinia amylovora",
         "Fusarium graminearum",
         "Fusarium",
-        "Fungicides, Industrial",
         "tomato late blight",
+        "Fungicides, Industrial",
         "fire blight",
         "Phytophthora infestans"
       ],
@@ -63102,10 +63183,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 3059,
+        "citations": 3068,
         "h_index": 31,
         "recent_papers": 39,
-        "recent_citations": 1547
+        "recent_citations": 1556
       }
     },
     {
@@ -63157,10 +63238,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 4251,
+        "citations": 4274,
         "h_index": 26,
         "recent_papers": 14,
-        "recent_citations": 2286
+        "recent_citations": 2303
       }
     },
     {
@@ -63211,10 +63292,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 1909,
+        "citations": 1922,
         "h_index": 24,
         "recent_papers": 30,
-        "recent_citations": 937
+        "recent_citations": 944
       }
     },
     {
@@ -63247,8 +63328,8 @@ window.KOREA_BIO_MAP = {
         "제브라피시",
         "웨스턴블롯",
         "줄기세포·iPSC",
-        "RNA 치료제·siRNA",
-        "단백체"
+        "분자도킹·시뮬레이션",
+        "RNA 치료제·siRNA"
       ],
       "department": "",
       "lab": {},
@@ -63265,11 +63346,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 118,
-        "citations": 3070,
+        "papers": 119,
+        "citations": 3078,
         "h_index": 36,
-        "recent_papers": 11,
-        "recent_citations": 878
+        "recent_papers": 12,
+        "recent_citations": 882
       }
     },
     {
@@ -63307,9 +63388,9 @@ window.KOREA_BIO_MAP = {
       ],
       "department": "",
       "lab": {
-        "alumni": 6.0,
+        "alumni": 5.0,
         "phd_graduates": 0.0,
-        "ms_graduates": 6.0,
+        "ms_graduates": 5.0,
         "postdoc_alumni": 0.0,
         "phd_years_est": 0.0,
         "integrated_years_est": 0.0,
@@ -63327,7 +63408,7 @@ window.KOREA_BIO_MAP = {
           "hospital": 0,
           "institute": 0,
           "study": 0,
-          "other": 5
+          "other": 4
         },
         "recent": {
           "alumni": 3.0,
@@ -63355,7 +63436,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/pxslab/members/former-members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0009-0007-0906-1888",
       "retired": false,
@@ -63371,10 +63452,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 4796,
+        "citations": 4828,
         "h_index": 33,
         "recent_papers": 6,
-        "recent_citations": 1076
+        "recent_citations": 1094
       }
     },
     {
@@ -63426,10 +63507,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 2530,
+        "citations": 2536,
         "h_index": 28,
         "recent_papers": 29,
-        "recent_citations": 1207
+        "recent_citations": 1210
       }
     },
     {
@@ -63481,10 +63562,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 2456,
+        "citations": 2461,
         "h_index": 26,
         "recent_papers": 6,
-        "recent_citations": 708
+        "recent_citations": 711
       }
     },
     {
@@ -63533,10 +63614,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 2817,
+        "citations": 2822,
         "h_index": 30,
         "recent_papers": 7,
-        "recent_citations": 806
+        "recent_citations": 808
       }
     },
     {
@@ -63583,10 +63664,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 1071,
+        "citations": 1074,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 381
+        "recent_citations": 384
       }
     },
     {
@@ -63637,10 +63718,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1146,
+        "citations": 1147,
         "h_index": 20,
         "recent_papers": 41,
-        "recent_citations": 943
+        "recent_citations": 944
       }
     },
     {
@@ -63689,10 +63770,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 1832,
+        "citations": 1840,
         "h_index": 19,
         "recent_papers": 31,
-        "recent_citations": 1597
+        "recent_citations": 1604
       }
     },
     {
@@ -63742,10 +63823,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 1568,
+        "citations": 1574,
         "h_index": 20,
         "recent_papers": 14,
-        "recent_citations": 715
+        "recent_citations": 719
       }
     },
     {
@@ -63796,10 +63877,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 1330,
+        "citations": 1336,
         "h_index": 18,
         "recent_papers": 26,
-        "recent_citations": 864
+        "recent_citations": 869
       }
     },
     {
@@ -63850,10 +63931,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1569,
-        "h_index": 20,
+        "citations": 1573,
+        "h_index": 21,
         "recent_papers": 10,
-        "recent_citations": 634
+        "recent_citations": 637
       }
     },
     {
@@ -63997,10 +64078,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1971,
+        "citations": 1980,
         "h_index": 22,
         "recent_papers": 15,
-        "recent_citations": 787
+        "recent_citations": 792
       }
     },
     {
@@ -64051,10 +64132,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 45,
-        "citations": 3727,
+        "citations": 3738,
         "h_index": 22,
         "recent_papers": 18,
-        "recent_citations": 2200
+        "recent_citations": 2208
       }
     },
     {
@@ -64100,10 +64181,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 471,
+        "citations": 474,
         "h_index": 13,
         "recent_papers": 13,
-        "recent_citations": 242
+        "recent_citations": 243
       }
     },
     {
@@ -64154,10 +64235,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1741,
+        "citations": 1744,
         "h_index": 20,
         "recent_papers": 13,
-        "recent_citations": 773
+        "recent_citations": 774
       }
     },
     {
@@ -64184,7 +64265,7 @@ window.KOREA_BIO_MAP = {
         "Fusarium graminearum",
         "Brevibacillus",
         "Botrytis cinerea",
-        "FG-4592"
+        "Erwinia amylovora"
       ],
       "techniques": [
         "대사체·지질체",
@@ -64208,10 +64289,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1029,
+        "citations": 1034,
         "h_index": 17,
         "recent_papers": 16,
-        "recent_citations": 729
+        "recent_citations": 734
       }
     },
     {
@@ -64259,10 +64340,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 1171,
+        "citations": 1172,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 560
+        "recent_citations": 561
       }
     },
     {
@@ -64313,10 +64394,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 968,
+        "citations": 970,
         "h_index": 20,
         "recent_papers": 11,
-        "recent_citations": 375
+        "recent_citations": 377
       }
     },
     {
@@ -64368,10 +64449,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 885,
+        "citations": 891,
         "h_index": 17,
         "recent_papers": 23,
-        "recent_citations": 590
+        "recent_citations": 596
       }
     },
     {
@@ -64419,10 +64500,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 811,
+        "citations": 812,
         "h_index": 17,
         "recent_papers": 24,
-        "recent_citations": 646
+        "recent_citations": 647
       }
     },
     {
@@ -64470,10 +64551,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 1086,
+        "citations": 1087,
         "h_index": 20,
         "recent_papers": 6,
-        "recent_citations": 602
+        "recent_citations": 603
       }
     },
     {
@@ -64523,10 +64604,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 803,
+        "citations": 809,
         "h_index": 16,
         "recent_papers": 19,
-        "recent_citations": 507
+        "recent_citations": 512
       }
     },
     {
@@ -64574,10 +64655,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 53,
-        "citations": 1307,
+        "citations": 1321,
         "h_index": 23,
         "recent_papers": 18,
-        "recent_citations": 824
+        "recent_citations": 836
       }
     },
     {
@@ -64629,10 +64710,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1604,
+        "citations": 1608,
         "h_index": 23,
         "recent_papers": 11,
-        "recent_citations": 973
+        "recent_citations": 976
       }
     },
     {
@@ -64684,10 +64765,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 4029,
-        "h_index": 25,
+        "citations": 4039,
+        "h_index": 26,
         "recent_papers": 3,
-        "recent_citations": 2234
+        "recent_citations": 2241
       }
     },
     {
@@ -64738,10 +64819,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 552,
+        "citations": 554,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 371
+        "recent_citations": 372
       }
     },
     {
@@ -64787,10 +64868,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 1015,
+        "citations": 1018,
         "h_index": 17,
         "recent_papers": 17,
-        "recent_citations": 731
+        "recent_citations": 734
       }
     },
     {
@@ -64890,10 +64971,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 1449,
+        "citations": 1453,
         "h_index": 22,
         "recent_papers": 12,
-        "recent_citations": 907
+        "recent_citations": 911
       }
     },
     {
@@ -64945,10 +65026,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 345,
-        "citations": 9989,
+        "citations": 10053,
         "h_index": 51,
         "recent_papers": 90,
-        "recent_citations": 5919
+        "recent_citations": 5975
       }
     },
     {
@@ -65000,10 +65081,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 340,
-        "citations": 45900,
+        "citations": 46074,
         "h_index": 104,
         "recent_papers": 18,
-        "recent_citations": 13430
+        "recent_citations": 13530
       }
     },
     {
@@ -65030,7 +65111,7 @@ window.KOREA_BIO_MAP = {
         "Monoamine Oxidase",
         "BEST1",
         "reactive astrogliosis",
-        "tonic inhibition"
+        "Bestrophins"
       ],
       "techniques": [
         "유전자변형 마우스",
@@ -65055,10 +65136,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 254,
-        "citations": 21013,
-        "h_index": 75,
+        "citations": 21115,
+        "h_index": 76,
         "recent_papers": 80,
-        "recent_citations": 11557
+        "recent_citations": 11629
       }
     },
     {
@@ -65110,10 +65191,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 260,
-        "citations": 12669,
+        "citations": 12719,
         "h_index": 59,
         "recent_papers": 19,
-        "recent_citations": 3054
+        "recent_citations": 3077
       }
     },
     {
@@ -65165,10 +65246,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 216,
-        "citations": 9228,
+        "citations": 9271,
         "h_index": 49,
         "recent_papers": 33,
-        "recent_citations": 3936
+        "recent_citations": 3965
       }
     },
     {
@@ -65220,10 +65301,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 10635,
+        "citations": 10695,
         "h_index": 53,
         "recent_papers": 5,
-        "recent_citations": 3879
+        "recent_citations": 3915
       }
     },
     {
@@ -65275,10 +65356,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 197,
-        "citations": 10559,
+        "citations": 10593,
         "h_index": 55,
         "recent_papers": 42,
-        "recent_citations": 4660
+        "recent_citations": 4676
       }
     },
     {
@@ -65330,10 +65411,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 10544,
-        "h_index": 47,
+        "citations": 10611,
+        "h_index": 48,
         "recent_papers": 34,
-        "recent_citations": 4272
+        "recent_citations": 4299
       }
     },
     {
@@ -65392,7 +65473,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://yge.kr",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-4693-738X",
       "retired": false,
@@ -65408,10 +65489,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 15919,
+        "citations": 16033,
         "h_index": 61,
         "recent_papers": 31,
-        "recent_citations": 7050
+        "recent_citations": 7124
       }
     },
     {
@@ -65463,10 +65544,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 9339,
+        "citations": 9391,
         "h_index": 51,
         "recent_papers": 56,
-        "recent_citations": 2987
+        "recent_citations": 3001
       }
     },
     {
@@ -65490,14 +65571,14 @@ window.KOREA_BIO_MAP = {
         "Wearable Electronic Devices",
         "contact lenses",
         "smart contact lenses",
-        "smart contact lens",
         "Metals",
-        "wearable electronics",
-        "Electrodes"
+        "smart contact lens",
+        "Electrodes",
+        "wearable electronics"
       ],
       "techniques": [
-        "오가노이드",
         "전기생리",
+        "오가노이드",
         "머신러닝·AI",
         "조직공학·바이오프린팅",
         "미세유체·장기칩"
@@ -65518,10 +65599,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 17947,
+        "citations": 17997,
         "h_index": 70,
         "recent_papers": 57,
-        "recent_citations": 9633
+        "recent_citations": 9666
       }
     },
     {
@@ -65573,10 +65654,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 4722,
+        "citations": 4765,
         "h_index": 36,
         "recent_papers": 63,
-        "recent_citations": 3188
+        "recent_citations": 3224
       }
     },
     {
@@ -65628,10 +65709,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 211,
-        "citations": 19160,
+        "citations": 19235,
         "h_index": 74,
         "recent_papers": 11,
-        "recent_citations": 4202
+        "recent_citations": 4237
       }
     },
     {
@@ -65683,10 +65764,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 11495,
+        "citations": 11554,
         "h_index": 49,
         "recent_papers": 15,
-        "recent_citations": 3158
+        "recent_citations": 3187
       }
     },
     {
@@ -65738,10 +65819,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 21274,
+        "citations": 21402,
         "h_index": 58,
         "recent_papers": 34,
-        "recent_citations": 11260
+        "recent_citations": 11338
       }
     },
     {
@@ -65825,10 +65906,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 4402,
+        "citations": 4456,
         "h_index": 37,
         "recent_papers": 52,
-        "recent_citations": 3739
+        "recent_citations": 3789
       }
     },
     {
@@ -65879,10 +65960,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 14906,
+        "citations": 14938,
         "h_index": 44,
         "recent_papers": 73,
-        "recent_citations": 9029
+        "recent_citations": 9048
       }
     },
     {
@@ -65934,10 +66015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 4160,
+        "citations": 4174,
         "h_index": 31,
         "recent_papers": 32,
-        "recent_citations": 2252
+        "recent_citations": 2262
       }
     },
     {
@@ -66023,7 +66104,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cocoanlab.github.io/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-7423-5422",
       "retired": false,
@@ -66038,11 +66119,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 68,
-        "citations": 8384,
+        "papers": 66,
+        "citations": 8460,
         "h_index": 32,
-        "recent_papers": 36,
-        "recent_citations": 4583
+        "recent_papers": 34,
+        "recent_citations": 4640
       }
     },
     {
@@ -66063,13 +66144,13 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "tail-anchored proteins",
-        "Get3",
-        "Sgt2",
         "PEX19",
         "peroxisomal membrane proteins",
+        "Get3",
+        "Sgt2",
+        "peroxisomal targeting",
         "Saccharomyces cerevisiae Proteins",
-        "Cyclic GMP-Dependent Protein Kinase Type I",
-        "GET pathway"
+        "Cyclic GMP-Dependent Protein Kinase Type I"
       ],
       "techniques": [
         "제브라피시",
@@ -66094,10 +66175,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 2980,
+        "citations": 2998,
         "h_index": 31,
         "recent_papers": 14,
-        "recent_citations": 1264
+        "recent_citations": 1273
       }
     },
     {
@@ -66149,10 +66230,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 4028,
+        "citations": 4041,
         "h_index": 36,
         "recent_papers": 37,
-        "recent_citations": 2258
+        "recent_citations": 2266
       }
     },
     {
@@ -66204,10 +66285,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 3254,
+        "citations": 3273,
         "h_index": 27,
         "recent_papers": 53,
-        "recent_citations": 1667
+        "recent_citations": 1683
       }
     },
     {
@@ -66258,10 +66339,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 5242,
+        "citations": 5260,
         "h_index": 36,
         "recent_papers": 64,
-        "recent_citations": 4082
+        "recent_citations": 4098
       }
     },
     {
@@ -66337,7 +66418,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.affectiveneurosciencelab.com/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5886-8545",
       "retired": false,
@@ -66353,10 +66434,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 5421,
+        "citations": 5448,
         "h_index": 29,
         "recent_papers": 30,
-        "recent_citations": 1860
+        "recent_citations": 1875
       }
     },
     {
@@ -66405,10 +66486,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 2575,
+        "citations": 2587,
         "h_index": 22,
         "recent_papers": 9,
-        "recent_citations": 893
+        "recent_citations": 901
       }
     },
     {
@@ -66493,10 +66574,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 2875,
+        "citations": 2885,
         "h_index": 30,
         "recent_papers": 22,
-        "recent_citations": 1391
+        "recent_citations": 1399
       }
     },
     {
@@ -66544,10 +66625,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 2176,
+        "citations": 2184,
         "h_index": 26,
         "recent_papers": 16,
-        "recent_citations": 1223
+        "recent_citations": 1229
       }
     },
     {
@@ -66599,10 +66680,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1784,
+        "citations": 1791,
         "h_index": 26,
         "recent_papers": 13,
-        "recent_citations": 1085
+        "recent_citations": 1091
       }
     },
     {
@@ -66654,10 +66735,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1732,
+        "citations": 1743,
         "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 1000
+        "recent_citations": 1008
       }
     },
     {
@@ -66709,10 +66790,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1730,
+        "citations": 1735,
         "h_index": 26,
         "recent_papers": 22,
-        "recent_citations": 988
+        "recent_citations": 991
       }
     },
     {
@@ -66763,10 +66844,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 69,
-        "citations": 470,
+        "citations": 471,
         "h_index": 13,
         "recent_papers": 10,
-        "recent_citations": 312
+        "recent_citations": 313
       }
     },
     {
@@ -66814,10 +66895,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1823,
+        "citations": 1830,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 506
+        "recent_citations": 509
       }
     },
     {
@@ -66867,10 +66948,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 1792,
+        "citations": 1804,
         "h_index": 19,
         "recent_papers": 9,
-        "recent_citations": 788
+        "recent_citations": 796
       }
     },
     {
@@ -66922,10 +67003,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 4498,
+        "citations": 4509,
         "h_index": 25,
         "recent_papers": 2,
-        "recent_citations": 2387
+        "recent_citations": 2393
       }
     },
     {
@@ -66973,10 +67054,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 35,
-        "citations": 1721,
+        "citations": 1732,
         "h_index": 16,
         "recent_papers": 15,
-        "recent_citations": 1239
+        "recent_citations": 1246
       }
     },
     {
@@ -67028,10 +67109,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1447,
+        "citations": 1457,
         "h_index": 20,
         "recent_papers": 10,
-        "recent_citations": 808
+        "recent_citations": 814
       }
     },
     {
@@ -67082,10 +67163,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 2202,
+        "citations": 2217,
         "h_index": 23,
         "recent_papers": 8,
-        "recent_citations": 769
+        "recent_citations": 777
       }
     },
     {
@@ -67137,10 +67218,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 7282,
+        "citations": 7333,
         "h_index": 29,
         "recent_papers": 11,
-        "recent_citations": 2564
+        "recent_citations": 2603
       }
     },
     {
@@ -67192,10 +67273,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 291,
-        "citations": 20511,
+        "citations": 20608,
         "h_index": 77,
         "recent_papers": 13,
-        "recent_citations": 4565
+        "recent_citations": 4595
       }
     },
     {
@@ -67273,7 +67354,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/psyphylab/member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3098-5010",
       "retired": false,
@@ -67289,10 +67370,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 5362,
+        "citations": 5394,
         "h_index": 35,
         "recent_papers": 21,
-        "recent_citations": 2141
+        "recent_citations": 2165
       }
     },
     {
@@ -67344,10 +67425,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 5381,
+        "citations": 5399,
         "h_index": 38,
         "recent_papers": 38,
-        "recent_citations": 3225
+        "recent_citations": 3239
       }
     },
     {
@@ -67398,10 +67479,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 3711,
+        "citations": 3728,
         "h_index": 31,
         "recent_papers": 28,
-        "recent_citations": 1448
+        "recent_citations": 1458
       }
     },
     {
@@ -67454,10 +67535,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 2820,
+        "citations": 2837,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 1373
+        "recent_citations": 1386
       }
     },
     {
@@ -67507,10 +67588,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 6092,
+        "citations": 6116,
         "h_index": 29,
         "recent_papers": 13,
-        "recent_citations": 2573
+        "recent_citations": 2593
       }
     },
     {
@@ -67562,10 +67643,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 2200,
+        "citations": 2206,
         "h_index": 27,
         "recent_papers": 30,
-        "recent_citations": 1658
+        "recent_citations": 1663
       }
     },
     {
@@ -67616,10 +67697,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 10003,
+        "citations": 10033,
         "h_index": 42,
         "recent_papers": 18,
-        "recent_citations": 3362
+        "recent_citations": 3375
       }
     },
     {
@@ -67670,10 +67751,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1724,
+        "citations": 1730,
         "h_index": 24,
         "recent_papers": 17,
-        "recent_citations": 841
+        "recent_citations": 847
       }
     },
     {
@@ -67725,10 +67806,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 9106,
+        "citations": 9144,
         "h_index": 24,
         "recent_papers": 8,
-        "recent_citations": 1877
+        "recent_citations": 1885
       }
     },
     {
@@ -67776,10 +67857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 726,
+        "citations": 729,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 238
+        "recent_citations": 240
       }
     },
     {
@@ -67804,9 +67885,9 @@ window.KOREA_BIO_MAP = {
         "HCN channels",
         "Hyperpolarization-Activated Cyclic Nucleotide-Gated Channels",
         "Taste",
+        "transepithelial potential",
         "TRPA1 Cation Channel",
-        "Ion Channels",
-        "Anopheles gambiae"
+        "Ion Channels"
       ],
       "techniques": [
         "초파리",
@@ -67830,10 +67911,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 3787,
+        "citations": 3806,
         "h_index": 26,
         "recent_papers": 7,
-        "recent_citations": 1377
+        "recent_citations": 1390
       }
     },
     {
@@ -67885,10 +67966,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 1124,
+        "citations": 1129,
         "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 430
+        "recent_citations": 435
       }
     },
     {
@@ -67939,10 +68020,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 3025,
+        "citations": 3044,
         "h_index": 25,
         "recent_papers": 18,
-        "recent_citations": 2128
+        "recent_citations": 2146
       }
     },
     {
@@ -67993,10 +68074,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 1095,
+        "citations": 1100,
         "h_index": 20,
         "recent_papers": 9,
-        "recent_citations": 585
+        "recent_citations": 588
       }
     },
     {
@@ -68098,10 +68179,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 972,
+        "citations": 973,
         "h_index": 16,
         "recent_papers": 13,
-        "recent_citations": 776
+        "recent_citations": 777
       }
     },
     {
@@ -68154,10 +68235,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 1413,
+        "citations": 1420,
         "h_index": 19,
         "recent_papers": 9,
-        "recent_citations": 989
+        "recent_citations": 996
       }
     },
     {
@@ -68207,10 +68288,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1467,
+        "citations": 1476,
         "h_index": 20,
         "recent_papers": 12,
-        "recent_citations": 324
+        "recent_citations": 325
       }
     },
     {
@@ -68259,7 +68340,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 11.0,
         "first_author_per_student": 4.0,
         "fwci_median": 0.3,
-        "top10_share": 0.0,
+        "top10_share": 0.18,
         "careers": {
           "faculty": 2,
           "postdoc": 0,
@@ -68285,7 +68366,7 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 11.0,
           "first_author_per_student": 4.0,
           "fwci_median": 0.3,
-          "top10_share": 0.0,
+          "top10_share": 0.18,
           "careers": {
             "faculty": 2,
             "postdoc": 0,
@@ -68299,7 +68380,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://minyoungjung.com/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-9188-0549",
       "retired": false,
@@ -68315,10 +68396,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1721,
+        "citations": 1730,
         "h_index": 20,
         "recent_papers": 20,
-        "recent_citations": 1103
+        "recent_citations": 1112
       }
     },
     {
@@ -68369,10 +68450,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 697,
+        "citations": 702,
         "h_index": 12,
         "recent_papers": 10,
-        "recent_citations": 372
+        "recent_citations": 375
       }
     },
     {
@@ -68420,11 +68501,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 29,
-        "citations": 1056,
+        "papers": 28,
+        "citations": 1061,
         "h_index": 14,
-        "recent_papers": 14,
-        "recent_citations": 817
+        "recent_papers": 13,
+        "recent_citations": 822
       }
     },
     {
@@ -68472,10 +68553,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 599,
+        "citations": 601,
         "h_index": 11,
         "recent_papers": 7,
-        "recent_citations": 336
+        "recent_citations": 338
       }
     },
     {
@@ -68526,10 +68607,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 881,
+        "citations": 884,
         "h_index": 16,
         "recent_papers": 8,
-        "recent_citations": 556
+        "recent_citations": 559
       }
     },
     {
@@ -68577,10 +68658,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1893,
+        "citations": 1903,
         "h_index": 16,
         "recent_papers": 7,
-        "recent_citations": 595
+        "recent_citations": 601
       }
     },
     {
@@ -68630,7 +68711,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 672,
+        "citations": 674,
         "h_index": 16,
         "recent_papers": 4,
         "recent_citations": 369
@@ -68681,10 +68762,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 1871,
+        "citations": 1878,
         "h_index": 18,
         "recent_papers": 2,
-        "recent_citations": 877
+        "recent_citations": 883
       }
     },
     {
@@ -68733,10 +68814,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 1018,
+        "citations": 1022,
         "h_index": 17,
         "recent_papers": 10,
-        "recent_citations": 612
+        "recent_citations": 616
       }
     },
     {
@@ -68787,10 +68868,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 663,
+        "citations": 665,
         "h_index": 14,
         "recent_papers": 10,
-        "recent_citations": 147
+        "recent_citations": 148
       }
     },
     {
@@ -68816,8 +68897,8 @@ window.KOREA_BIO_MAP = {
         "traditional Korean medicine",
         "herbal medicine",
         "traditional, complementary and integrative medicine",
-        "Systematic Reviews as Topic",
-        "Integrative Medicine"
+        "Integrative Medicine",
+        "Systematic Reviews as Topic"
       ],
       "techniques": [
         "임상시험",
@@ -68842,10 +68923,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 456,
-        "citations": 25057,
+        "citations": 25276,
         "h_index": 83,
         "recent_papers": 83,
-        "recent_citations": 9739
+        "recent_citations": 9904
       }
     },
     {
@@ -68898,10 +68979,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 426,
-        "citations": 12960,
+        "citations": 13009,
         "h_index": 53,
         "recent_papers": 125,
-        "recent_citations": 8009
+        "recent_citations": 8049
       }
     },
     {
@@ -68952,10 +69033,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 362,
-        "citations": 6062,
+        "citations": 6087,
         "h_index": 39,
         "recent_papers": 55,
-        "recent_citations": 2666
+        "recent_citations": 2686
       }
     },
     {
@@ -69005,10 +69086,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 298,
-        "citations": 3991,
+        "citations": 3999,
         "h_index": 33,
         "recent_papers": 34,
-        "recent_citations": 1559
+        "recent_citations": 1566
       }
     },
     {
@@ -69061,10 +69142,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 234,
-        "citations": 6668,
+        "citations": 6680,
         "h_index": 42,
         "recent_papers": 57,
-        "recent_citations": 3541
+        "recent_citations": 3551
       }
     },
     {
@@ -69116,10 +69197,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 193,
-        "citations": 3467,
+        "citations": 3477,
         "h_index": 34,
         "recent_papers": 9,
-        "recent_citations": 1044
+        "recent_citations": 1052
       }
     },
     {
@@ -69168,10 +69249,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 3037,
+        "citations": 3073,
         "h_index": 29,
         "recent_papers": 59,
-        "recent_citations": 2405
+        "recent_citations": 2441
       }
     },
     {
@@ -69223,10 +69304,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 5013,
+        "citations": 5034,
         "h_index": 40,
         "recent_papers": 30,
-        "recent_citations": 1783
+        "recent_citations": 1798
       }
     },
     {
@@ -69278,10 +69359,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 192,
-        "citations": 6167,
+        "citations": 6198,
         "h_index": 40,
         "recent_papers": 22,
-        "recent_citations": 2943
+        "recent_citations": 2970
       }
     },
     {
@@ -69300,8 +69381,8 @@ window.KOREA_BIO_MAP = {
       "position": "",
       "company": "",
       "keywords": [
-        "herbal medicine authentication",
         "chloroplast genome",
+        "herbal medicine authentication",
         "herbal medicine adulteration",
         "DNA barcoding",
         "SCAR markers",
@@ -69332,10 +69413,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 197,
-        "citations": 4852,
+        "citations": 4865,
         "h_index": 35,
         "recent_papers": 33,
-        "recent_citations": 1993
+        "recent_citations": 2000
       }
     },
     {
@@ -69356,13 +69437,13 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "advanced glycation end products",
+        "Streptomyces",
         "isoliquiritin",
         "Aldehyde Reductase",
         "aldose reductase inhibition",
         "Diabetic Retinopathy",
         "Glycation End Products, Advanced",
-        "Digitaria ciliaris",
-        "methylglyoxal"
+        "Digitaria ciliaris"
       ],
       "techniques": [
         "제브라피시",
@@ -69387,10 +69468,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 202,
-        "citations": 4213,
+        "citations": 4230,
         "h_index": 37,
         "recent_papers": 30,
-        "recent_citations": 1159
+        "recent_citations": 1169
       }
     },
     {
@@ -69441,10 +69522,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 2474,
+        "citations": 2487,
         "h_index": 26,
         "recent_papers": 40,
-        "recent_citations": 1129
+        "recent_citations": 1140
       }
     },
     {
@@ -69495,10 +69576,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 1839,
+        "citations": 1846,
         "h_index": 25,
         "recent_papers": 15,
-        "recent_citations": 738
+        "recent_citations": 745
       }
     },
     {
@@ -69549,10 +69630,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 3035,
+        "citations": 3044,
         "h_index": 31,
         "recent_papers": 23,
-        "recent_citations": 1071
+        "recent_citations": 1077
       }
     },
     {
@@ -69602,10 +69683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 3140,
+        "citations": 3159,
         "h_index": 28,
         "recent_papers": 23,
-        "recent_citations": 1936
+        "recent_citations": 1952
       }
     },
     {
@@ -69654,10 +69735,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 2766,
+        "citations": 2773,
         "h_index": 27,
         "recent_papers": 18,
-        "recent_citations": 1238
+        "recent_citations": 1244
       }
     },
     {
@@ -69709,10 +69790,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 157,
-        "citations": 5181,
+        "citations": 5198,
         "h_index": 44,
         "recent_papers": 11,
-        "recent_citations": 1642
+        "recent_citations": 1656
       }
     },
     {
@@ -69762,10 +69843,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 2424,
+        "citations": 2440,
         "h_index": 26,
         "recent_papers": 42,
-        "recent_citations": 1568
+        "recent_citations": 1579
       }
     },
     {
@@ -69813,10 +69894,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 131,
-        "citations": 2440,
+        "citations": 2449,
         "h_index": 26,
         "recent_papers": 22,
-        "recent_citations": 1049
+        "recent_citations": 1057
       }
     },
     {
@@ -69864,10 +69945,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 2361,
+        "citations": 2367,
         "h_index": 28,
         "recent_papers": 10,
-        "recent_citations": 892
+        "recent_citations": 897
       }
     },
     {
@@ -69917,10 +69998,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 115,
-        "citations": 3203,
+        "citations": 3218,
         "h_index": 30,
         "recent_papers": 17,
-        "recent_citations": 1493
+        "recent_citations": 1502
       }
     },
     {
@@ -69968,10 +70049,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 2413,
-        "h_index": 29,
+        "citations": 2428,
+        "h_index": 30,
         "recent_papers": 52,
-        "recent_citations": 1484
+        "recent_citations": 1496
       }
     },
     {
@@ -70018,10 +70099,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 896,
+        "citations": 908,
         "h_index": 14,
         "recent_papers": 74,
-        "recent_citations": 709
+        "recent_citations": 721
       }
     },
     {
@@ -70073,10 +70154,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 2375,
+        "citations": 2381,
         "h_index": 27,
         "recent_papers": 46,
-        "recent_citations": 1321
+        "recent_citations": 1327
       }
     },
     {
@@ -70128,10 +70209,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 4897,
+        "citations": 4908,
         "h_index": 38,
         "recent_papers": 6,
-        "recent_citations": 1714
+        "recent_citations": 1723
       }
     },
     {
@@ -70157,8 +70238,8 @@ window.KOREA_BIO_MAP = {
         "acupuncture",
         "Acupuncture Points",
         "pharmacopuncture",
-        "manual acupuncture",
-        "acupotomy"
+        "acupotomy",
+        "manual acupuncture"
       ],
       "techniques": [
         "임상시험"
@@ -70179,10 +70260,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 755,
+        "citations": 759,
         "h_index": 15,
         "recent_papers": 28,
-        "recent_citations": 449
+        "recent_citations": 452
       }
     },
     {
@@ -70235,10 +70316,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 985,
+        "citations": 990,
         "h_index": 16,
         "recent_papers": 7,
-        "recent_citations": 460
+        "recent_citations": 464
       }
     },
     {
@@ -70285,10 +70366,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 3966,
+        "citations": 3995,
         "h_index": 37,
         "recent_papers": 7,
-        "recent_citations": 1675
+        "recent_citations": 1700
       }
     },
     {
@@ -70338,10 +70419,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 1791,
+        "citations": 1800,
         "h_index": 24,
         "recent_papers": 17,
-        "recent_citations": 963
+        "recent_citations": 971
       }
     },
     {
@@ -70389,10 +70470,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 1159,
+        "citations": 1168,
         "h_index": 17,
         "recent_papers": 46,
-        "recent_citations": 962
+        "recent_citations": 971
       }
     },
     {
@@ -70441,10 +70522,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 1119,
+        "citations": 1120,
         "h_index": 19,
         "recent_papers": 27,
-        "recent_citations": 704
+        "recent_citations": 705
       }
     },
     {
@@ -70496,10 +70577,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 1163,
+        "citations": 1171,
         "h_index": 18,
         "recent_papers": 61,
-        "recent_citations": 1027
+        "recent_citations": 1035
       }
     },
     {
@@ -70548,10 +70629,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 1219,
+        "citations": 1224,
         "h_index": 20,
         "recent_papers": 30,
-        "recent_citations": 858
+        "recent_citations": 863
       }
     },
     {
@@ -70602,10 +70683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 100,
-        "citations": 1588,
+        "citations": 1600,
         "h_index": 20,
         "recent_papers": 34,
-        "recent_citations": 834
+        "recent_citations": 842
       }
     },
     {
@@ -70657,10 +70738,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 15595,
-        "h_index": 32,
+        "citations": 15651,
+        "h_index": 33,
         "recent_papers": 27,
-        "recent_citations": 2936
+        "recent_citations": 2953
       }
     },
     {
@@ -70706,10 +70787,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 1462,
+        "citations": 1477,
         "h_index": 19,
         "recent_papers": 15,
-        "recent_citations": 481
+        "recent_citations": 488
       }
     },
     {
@@ -70757,10 +70838,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 3200,
+        "citations": 3212,
         "h_index": 31,
         "recent_papers": 17,
-        "recent_citations": 1694
+        "recent_citations": 1704
       }
     },
     {
@@ -70812,10 +70893,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 2096,
+        "citations": 2105,
         "h_index": 24,
         "recent_papers": 21,
-        "recent_citations": 985
+        "recent_citations": 986
       }
     },
     {
@@ -70865,10 +70946,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 3272,
+        "citations": 3278,
         "h_index": 32,
         "recent_papers": 21,
-        "recent_citations": 1220
+        "recent_citations": 1222
       }
     },
     {
@@ -70920,10 +71001,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 2795,
+        "citations": 2805,
         "h_index": 31,
         "recent_papers": 13,
-        "recent_citations": 1113
+        "recent_citations": 1122
       }
     },
     {
@@ -70972,10 +71053,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 1744,
+        "citations": 1749,
         "h_index": 24,
         "recent_papers": 23,
-        "recent_citations": 786
+        "recent_citations": 789
       }
     },
     {
@@ -71024,10 +71105,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 2037,
-        "h_index": 15,
+        "citations": 2058,
+        "h_index": 16,
         "recent_papers": 24,
-        "recent_citations": 1643
+        "recent_citations": 1662
       }
     },
     {
@@ -71077,10 +71158,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2534,
+        "citations": 2553,
         "h_index": 27,
         "recent_papers": 27,
-        "recent_citations": 1711
+        "recent_citations": 1729
       }
     },
     {
@@ -71131,10 +71212,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 3489,
+        "citations": 3504,
         "h_index": 34,
         "recent_papers": 25,
-        "recent_citations": 1611
+        "recent_citations": 1619
       }
     },
     {
@@ -71181,10 +71262,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 2343,
+        "citations": 2359,
         "h_index": 22,
         "recent_papers": 10,
-        "recent_citations": 823
+        "recent_citations": 835
       }
     },
     {
@@ -71229,10 +71310,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1362,
+        "citations": 1364,
         "h_index": 19,
         "recent_papers": 12,
-        "recent_citations": 390
+        "recent_citations": 391
       }
     },
     {
@@ -71283,10 +71364,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 3137,
+        "citations": 3149,
         "h_index": 29,
         "recent_papers": 12,
-        "recent_citations": 1171
+        "recent_citations": 1181
       }
     },
     {
@@ -71337,10 +71418,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1325,
+        "citations": 1331,
         "h_index": 21,
         "recent_papers": 14,
-        "recent_citations": 748
+        "recent_citations": 752
       }
     },
     {
@@ -71388,10 +71469,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 2874,
+        "citations": 2884,
         "h_index": 30,
         "recent_papers": 30,
-        "recent_citations": 1351
+        "recent_citations": 1356
       }
     },
     {
@@ -71438,10 +71519,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1799,
+        "citations": 1812,
         "h_index": 21,
         "recent_papers": 15,
-        "recent_citations": 1191
+        "recent_citations": 1203
       }
     },
     {
@@ -71490,10 +71571,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 574,
+        "citations": 576,
         "h_index": 13,
         "recent_papers": 31,
-        "recent_citations": 271
+        "recent_citations": 273
       }
     },
     {
@@ -71542,10 +71623,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1134,
+        "citations": 1138,
         "h_index": 21,
         "recent_papers": 13,
-        "recent_citations": 567
+        "recent_citations": 571
       }
     },
     {
@@ -71593,10 +71674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 2147,
+        "citations": 2162,
         "h_index": 21,
         "recent_papers": 26,
-        "recent_citations": 989
+        "recent_citations": 999
       }
     },
     {
@@ -71643,10 +71724,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 41,
-        "citations": 1205,
+        "citations": 1212,
         "h_index": 19,
         "recent_papers": 4,
-        "recent_citations": 778
+        "recent_citations": 783
       }
     },
     {
@@ -71694,10 +71775,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 1760,
+        "citations": 1764,
         "h_index": 24,
         "recent_papers": 13,
-        "recent_citations": 848
+        "recent_citations": 852
       }
     },
     {
@@ -71744,10 +71825,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 466,
+        "citations": 469,
         "h_index": 12,
         "recent_papers": 26,
-        "recent_citations": 228
+        "recent_citations": 231
       }
     },
     {
@@ -71798,10 +71879,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1694,
+        "citations": 1698,
         "h_index": 26,
         "recent_papers": 18,
-        "recent_citations": 673
+        "recent_citations": 675
       }
     },
     {
@@ -71853,10 +71934,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1232,
+        "citations": 1245,
         "h_index": 21,
         "recent_papers": 17,
-        "recent_citations": 719
+        "recent_citations": 730
       }
     },
     {
@@ -71907,10 +71988,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1590,
+        "citations": 1599,
         "h_index": 23,
         "recent_papers": 12,
-        "recent_citations": 632
+        "recent_citations": 641
       }
     },
     {
@@ -71959,10 +72040,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 1934,
+        "citations": 1944,
         "h_index": 25,
         "recent_papers": 20,
-        "recent_citations": 1044
+        "recent_citations": 1052
       }
     },
     {
@@ -72014,10 +72095,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 194,
-        "citations": 6835,
+        "citations": 6882,
         "h_index": 44,
         "recent_papers": 38,
-        "recent_citations": 3480
+        "recent_citations": 3507
       }
     },
     {
@@ -72069,10 +72150,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 6618,
+        "citations": 6640,
         "h_index": 46,
         "recent_papers": 29,
-        "recent_citations": 2128
+        "recent_citations": 2134
       }
     },
     {
@@ -72124,10 +72205,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 3173,
+        "citations": 3178,
         "h_index": 32,
         "recent_papers": 23,
-        "recent_citations": 1134
+        "recent_citations": 1136
       }
     },
     {
@@ -72179,10 +72260,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 2975,
+        "citations": 2989,
         "h_index": 30,
         "recent_papers": 31,
-        "recent_citations": 1460
+        "recent_citations": 1470
       }
     },
     {
@@ -72233,10 +72314,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 2265,
+        "citations": 2274,
         "h_index": 27,
         "recent_papers": 27,
-        "recent_citations": 1493
+        "recent_citations": 1501
       }
     },
     {
@@ -72288,10 +72369,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2219,
+        "citations": 2229,
         "h_index": 25,
         "recent_papers": 22,
-        "recent_citations": 855
+        "recent_citations": 863
       }
     },
     {
@@ -72312,11 +72393,11 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "safety pharmacology",
         "COVID-19 vaccines",
-        "COVID-19 Drug Treatment",
-        "repeated-dose toxicity",
         "SARS-CoV-2",
-        "Justicia procumbens",
+        "COVID-19 Drug Treatment",
         "COVID-19",
+        "repeated-dose toxicity",
+        "Justicia procumbens",
         "Mutagenicity Tests"
       ],
       "techniques": [
@@ -72342,10 +72423,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1266,
+        "citations": 1270,
         "h_index": 18,
         "recent_papers": 30,
-        "recent_citations": 563
+        "recent_citations": 565
       }
     },
     {
@@ -72396,10 +72477,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 1446,
+        "citations": 1451,
         "h_index": 23,
         "recent_papers": 21,
-        "recent_citations": 921
+        "recent_citations": 924
       }
     },
     {
@@ -72452,10 +72533,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 2129,
+        "citations": 2131,
         "h_index": 24,
         "recent_papers": 11,
-        "recent_citations": 1030
+        "recent_citations": 1031
       }
     },
     {
@@ -72504,10 +72585,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 498,
+        "citations": 502,
         "h_index": 13,
         "recent_papers": 13,
-        "recent_citations": 279
+        "recent_citations": 283
       }
     },
     {
@@ -72559,10 +72640,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 3986,
+        "citations": 4002,
         "h_index": 22,
         "recent_papers": 22,
-        "recent_citations": 1908
+        "recent_citations": 1915
       }
     },
     {
@@ -72585,8 +72666,8 @@ window.KOREA_BIO_MAP = {
         "Muromonab-CD3",
         "No-Observed-Adverse-Effect Level",
         "peripheral blood mononuclear cells",
-        "freeze-dried powder",
         "humanized mice",
+        "freeze-dried powder",
         "Diet, Western",
         "3D in vitro model",
         "Cytokine Release Syndrome"
@@ -72614,10 +72695,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1151,
+        "citations": 1155,
         "h_index": 19,
         "recent_papers": 32,
-        "recent_citations": 686
+        "recent_citations": 688
       }
     },
     {
@@ -72668,10 +72749,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1324,
-        "h_index": 21,
+        "citations": 1327,
+        "h_index": 22,
         "recent_papers": 23,
-        "recent_citations": 623
+        "recent_citations": 624
       }
     },
     {
@@ -72723,10 +72804,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 3297,
+        "citations": 3302,
         "h_index": 28,
         "recent_papers": 21,
-        "recent_citations": 1669
+        "recent_citations": 1673
       }
     },
     {
@@ -72777,10 +72858,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1674,
+        "citations": 1681,
         "h_index": 20,
         "recent_papers": 9,
-        "recent_citations": 623
+        "recent_citations": 627
       }
     },
     {
@@ -72829,10 +72910,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 1118,
+        "citations": 1120,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 604
+        "recent_citations": 606
       }
     },
     {
@@ -72885,10 +72966,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 1783,
+        "citations": 1785,
         "h_index": 23,
         "recent_papers": 9,
-        "recent_citations": 552
+        "recent_citations": 553
       }
     },
     {
@@ -72939,10 +73020,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1074,
+        "citations": 1082,
         "h_index": 15,
         "recent_papers": 9,
-        "recent_citations": 545
+        "recent_citations": 553
       }
     },
     {
@@ -72988,10 +73069,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1264,
-        "h_index": 21,
+        "citations": 1270,
+        "h_index": 22,
         "recent_papers": 16,
-        "recent_citations": 659
+        "recent_citations": 663
       }
     },
     {
@@ -73040,10 +73121,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 987,
+        "citations": 989,
         "h_index": 18,
         "recent_papers": 8,
-        "recent_citations": 426
+        "recent_citations": 427
       }
     },
     {
@@ -73113,10 +73194,10 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "SARS-CoV-2",
-        "repeated-dose toxicity",
         "COVID-19 vaccines",
-        "MERS-CoV",
         "COVID-19",
+        "repeated-dose toxicity",
+        "MERS-CoV",
         "Middle East Respiratory Syndrome Coronavirus",
         "Mutagenicity Tests",
         "safety pharmacology"
@@ -73141,10 +73222,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1555,
+        "citations": 1558,
         "h_index": 17,
         "recent_papers": 16,
-        "recent_citations": 892
+        "recent_citations": 893
       }
     },
     {
@@ -73196,10 +73277,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 706,
+        "citations": 712,
         "h_index": 15,
         "recent_papers": 22,
-        "recent_citations": 368
+        "recent_citations": 373
       }
     },
     {
@@ -73247,7 +73328,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1279,
+        "citations": 1282,
         "h_index": 17,
         "recent_papers": 13,
         "recent_citations": 592
@@ -73300,10 +73381,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 720,
+        "citations": 721,
         "h_index": 16,
         "recent_papers": 19,
-        "recent_citations": 559
+        "recent_citations": 560
       }
     },
     {
@@ -73352,10 +73433,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 781,
+        "citations": 782,
         "h_index": 15,
         "recent_papers": 4,
-        "recent_citations": 432
+        "recent_citations": 433
       }
     },
     {
@@ -73406,10 +73487,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1465,
+        "citations": 1473,
         "h_index": 21,
         "recent_papers": 11,
-        "recent_citations": 1305
+        "recent_citations": 1312
       }
     },
     {
@@ -73506,10 +73587,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 831,
+        "citations": 834,
         "h_index": 20,
         "recent_papers": 8,
-        "recent_citations": 552
+        "recent_citations": 554
       }
     },
     {
@@ -73561,10 +73642,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 237,
-        "citations": 11007,
+        "citations": 11054,
         "h_index": 57,
         "recent_papers": 44,
-        "recent_citations": 5258
+        "recent_citations": 5288
       }
     },
     {
@@ -73617,10 +73698,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 230,
-        "citations": 7265,
+        "citations": 7296,
         "h_index": 47,
         "recent_papers": 29,
-        "recent_citations": 1913
+        "recent_citations": 1929
       }
     },
     {
@@ -73673,10 +73754,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 6286,
+        "citations": 6309,
         "h_index": 36,
         "recent_papers": 36,
-        "recent_citations": 2296
+        "recent_citations": 2302
       }
     },
     {
@@ -73728,10 +73809,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 8858,
+        "citations": 8908,
         "h_index": 36,
         "recent_papers": 31,
-        "recent_citations": 4688
+        "recent_citations": 4721
       }
     },
     {
@@ -73783,10 +73864,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 6161,
+        "citations": 6178,
         "h_index": 40,
         "recent_papers": 26,
-        "recent_citations": 2420
+        "recent_citations": 2432
       }
     },
     {
@@ -73834,10 +73915,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 1846,
+        "citations": 1852,
         "h_index": 20,
         "recent_papers": 25,
-        "recent_citations": 631
+        "recent_citations": 634
       }
     },
     {
@@ -73890,10 +73971,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 11935,
+        "citations": 12002,
         "h_index": 39,
         "recent_papers": 29,
-        "recent_citations": 7594
+        "recent_citations": 7650
       }
     },
     {
@@ -73945,10 +74026,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 7295,
+        "citations": 7323,
         "h_index": 40,
         "recent_papers": 13,
-        "recent_citations": 3158
+        "recent_citations": 3178
       }
     },
     {
@@ -74000,10 +74081,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 6209,
+        "citations": 6241,
         "h_index": 37,
         "recent_papers": 2,
-        "recent_citations": 1761
+        "recent_citations": 1776
       }
     },
     {
@@ -74055,10 +74136,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 4257,
+        "citations": 4261,
         "h_index": 35,
         "recent_papers": 19,
-        "recent_citations": 1552
+        "recent_citations": 1553
       }
     },
     {
@@ -74081,8 +74162,8 @@ window.KOREA_BIO_MAP = {
         "carboxymethyllysine",
         "advanced glycation end products",
         "Killer Cells, Natural",
-        "mitochondrial stress",
         "Nitric Oxide Synthase Type III",
+        "mitochondrial stress",
         "CaMKKβ",
         "G protein-coupled estrogen receptor",
         "CD3+ T cell infiltration"
@@ -74110,10 +74191,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 139,
-        "citations": 4566,
+        "citations": 4584,
         "h_index": 38,
         "recent_papers": 35,
-        "recent_citations": 1857
+        "recent_citations": 1866
       }
     },
     {
@@ -74165,10 +74246,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 2771,
+        "citations": 2793,
         "h_index": 30,
         "recent_papers": 51,
-        "recent_citations": 2164
+        "recent_citations": 2182
       }
     },
     {
@@ -74219,10 +74300,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 4377,
+        "citations": 4391,
         "h_index": 34,
         "recent_papers": 28,
-        "recent_citations": 2446
+        "recent_citations": 2458
       }
     },
     {
@@ -74273,10 +74354,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 5908,
+        "citations": 5921,
         "h_index": 39,
         "recent_papers": 24,
-        "recent_citations": 2561
+        "recent_citations": 2569
       }
     },
     {
@@ -74328,10 +74409,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 1459,
+        "citations": 1466,
         "h_index": 21,
         "recent_papers": 3,
-        "recent_citations": 417
+        "recent_citations": 419
       }
     },
     {
@@ -74383,10 +74464,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 99,
-        "citations": 2526,
+        "citations": 2528,
         "h_index": 26,
         "recent_papers": 28,
-        "recent_citations": 1058
+        "recent_citations": 1060
       }
     },
     {
@@ -74437,10 +74518,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 2162,
+        "citations": 2178,
         "h_index": 28,
         "recent_papers": 21,
-        "recent_citations": 785
+        "recent_citations": 793
       }
     },
     {
@@ -74491,10 +74572,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 2788,
+        "citations": 2794,
         "h_index": 32,
         "recent_papers": 19,
-        "recent_citations": 972
+        "recent_citations": 976
       }
     },
     {
@@ -74547,10 +74628,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 1927,
+        "citations": 1931,
         "h_index": 22,
         "recent_papers": 13,
-        "recent_citations": 945
+        "recent_citations": 948
       }
     },
     {
@@ -74602,10 +74683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 95,
-        "citations": 3249,
+        "citations": 3261,
         "h_index": 31,
         "recent_papers": 24,
-        "recent_citations": 1221
+        "recent_citations": 1227
       }
     },
     {
@@ -74631,8 +74712,8 @@ window.KOREA_BIO_MAP = {
         "Parabacteroides merdae",
         "Intestinimonas butyriciproducens",
         "neuropharmacological activity",
-        "dysbiosis",
-        "Mice, Inbred MRL lpr"
+        "Feces",
+        "dysbiosis"
       ],
       "techniques": [
         "분자도킹·시뮬레이션",
@@ -74657,10 +74738,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 2250,
+        "citations": 2279,
         "h_index": 27,
         "recent_papers": 28,
-        "recent_citations": 1609
+        "recent_citations": 1638
       }
     },
     {
@@ -74708,10 +74789,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 1883,
+        "citations": 1889,
         "h_index": 23,
         "recent_papers": 23,
-        "recent_citations": 1605
+        "recent_citations": 1611
       }
     },
     {
@@ -74759,10 +74840,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1732,
+        "citations": 1746,
         "h_index": 25,
         "recent_papers": 10,
-        "recent_citations": 465
+        "recent_citations": 473
       }
     },
     {
@@ -74811,10 +74892,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1390,
+        "citations": 1395,
         "h_index": 16,
         "recent_papers": 13,
-        "recent_citations": 444
+        "recent_citations": 446
       }
     },
     {
@@ -74866,10 +74947,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 2870,
-        "h_index": 28,
+        "citations": 2876,
+        "h_index": 29,
         "recent_papers": 23,
-        "recent_citations": 1271
+        "recent_citations": 1274
       }
     },
     {
@@ -74921,10 +75002,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1910,
+        "citations": 1912,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 766
+        "recent_citations": 767
       }
     },
     {
@@ -74975,10 +75056,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1457,
+        "citations": 1463,
         "h_index": 22,
         "recent_papers": 24,
-        "recent_citations": 944
+        "recent_citations": 950
       }
     },
     {
@@ -75029,10 +75110,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 2833,
+        "citations": 2845,
         "h_index": 29,
         "recent_papers": 22,
-        "recent_citations": 1825
+        "recent_citations": 1835
       }
     },
     {
@@ -75081,10 +75162,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 2836,
+        "citations": 2849,
         "h_index": 30,
         "recent_papers": 15,
-        "recent_citations": 829
+        "recent_citations": 837
       }
     },
     {
@@ -75136,10 +75217,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1510,
+        "citations": 1513,
         "h_index": 21,
         "recent_papers": 13,
-        "recent_citations": 557
+        "recent_citations": 560
       }
     },
     {
@@ -75191,10 +75272,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 3461,
+        "citations": 3471,
         "h_index": 24,
         "recent_papers": 13,
-        "recent_citations": 2136
+        "recent_citations": 2145
       }
     },
     {
@@ -75246,10 +75327,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1430,
+        "citations": 1432,
         "h_index": 24,
         "recent_papers": 29,
-        "recent_citations": 1076
+        "recent_citations": 1078
       }
     },
     {
@@ -75300,10 +75381,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 860,
+        "citations": 863,
         "h_index": 17,
         "recent_papers": 23,
-        "recent_citations": 565
+        "recent_citations": 569
       }
     },
     {
@@ -75354,10 +75435,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 1117,
+        "citations": 1124,
         "h_index": 17,
         "recent_papers": 24,
-        "recent_citations": 799
+        "recent_citations": 806
       }
     },
     {
@@ -75409,10 +75490,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 863,
+        "citations": 865,
         "h_index": 18,
         "recent_papers": 23,
-        "recent_citations": 610
+        "recent_citations": 612
       }
     },
     {
@@ -75463,10 +75544,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 3154,
+        "citations": 3161,
         "h_index": 30,
         "recent_papers": 15,
-        "recent_citations": 1659
+        "recent_citations": 1662
       }
     },
     {
@@ -75514,10 +75595,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1121,
+        "citations": 1126,
         "h_index": 14,
         "recent_papers": 15,
-        "recent_citations": 413
+        "recent_citations": 415
       }
     },
     {
@@ -75570,7 +75651,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 849,
+        "citations": 850,
         "h_index": 15,
         "recent_papers": 8,
         "recent_citations": 404
@@ -75594,8 +75675,8 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "Gastrointestinal Microbiome",
-        "gut microbiota",
         "fecal microbiota transplantation",
+        "gut microbiota",
         "Feces",
         "fecal microbiota",
         "Mice, Inbred MRL lpr",
@@ -75619,10 +75700,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 28,
-        "citations": 668,
+        "citations": 674,
         "h_index": 14,
         "recent_papers": 13,
-        "recent_citations": 406
+        "recent_citations": 411
       }
     },
     {
@@ -75673,10 +75754,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 891,
+        "citations": 896,
         "h_index": 13,
         "recent_papers": 16,
-        "recent_citations": 601
+        "recent_citations": 604
       }
     },
     {
@@ -75725,10 +75806,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 1543,
+        "citations": 1550,
         "h_index": 18,
         "recent_papers": 2,
-        "recent_citations": 612
+        "recent_citations": 615
       }
     },
     {
@@ -75778,10 +75859,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 481,
+        "citations": 482,
         "h_index": 13,
         "recent_papers": 18,
-        "recent_citations": 361
+        "recent_citations": 362
       }
     },
     {
@@ -75830,10 +75911,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 656,
+        "citations": 658,
         "h_index": 15,
         "recent_papers": 10,
-        "recent_citations": 451
+        "recent_citations": 453
       }
     },
     {
@@ -75934,10 +76015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 509,
+        "citations": 512,
         "h_index": 13,
         "recent_papers": 6,
-        "recent_citations": 297
+        "recent_citations": 300
       }
     },
     {
@@ -75989,10 +76070,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 198,
-        "citations": 8602,
+        "citations": 8638,
         "h_index": 49,
         "recent_papers": 17,
-        "recent_citations": 3135
+        "recent_citations": 3166
       }
     },
     {
@@ -76017,9 +76098,9 @@ window.KOREA_BIO_MAP = {
         "RNA, Ribosomal, 16S",
         "Feces",
         "Phylogeny",
+        "Bacteria",
         "DNA, Bacterial",
-        "Base Composition",
-        "Sequence Analysis, DNA"
+        "Base Composition"
       ],
       "techniques": [
         "차세대 시퀀싱(NGS)",
@@ -76044,10 +76125,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 10053,
+        "citations": 10092,
         "h_index": 47,
         "recent_papers": 39,
-        "recent_citations": 4477
+        "recent_citations": 4501
       }
     },
     {
@@ -76094,10 +76175,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 3291,
+        "citations": 3307,
         "h_index": 31,
         "recent_papers": 8,
-        "recent_citations": 1411
+        "recent_citations": 1420
       }
     },
     {
@@ -76149,10 +76230,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 173,
-        "citations": 3790,
+        "citations": 3807,
         "h_index": 33,
         "recent_papers": 31,
-        "recent_citations": 1671
+        "recent_citations": 1682
       }
     },
     {
@@ -76204,10 +76285,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 165,
-        "citations": 5693,
+        "citations": 5716,
         "h_index": 40,
         "recent_papers": 41,
-        "recent_citations": 2503
+        "recent_citations": 2522
       }
     },
     {
@@ -76259,10 +76340,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 4387,
+        "citations": 4404,
         "h_index": 33,
         "recent_papers": 29,
-        "recent_citations": 2045
+        "recent_citations": 2060
       }
     },
     {
@@ -76310,10 +76391,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 164,
-        "citations": 5005,
+        "citations": 5030,
         "h_index": 39,
         "recent_papers": 55,
-        "recent_citations": 3868
+        "recent_citations": 3892
       }
     },
     {
@@ -76364,10 +76445,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 4120,
-        "h_index": 36,
+        "citations": 4137,
+        "h_index": 37,
         "recent_papers": 41,
-        "recent_citations": 1929
+        "recent_citations": 1944
       }
     },
     {
@@ -76417,10 +76498,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 3003,
+        "citations": 3010,
         "h_index": 33,
         "recent_papers": 10,
-        "recent_citations": 1380
+        "recent_citations": 1385
       }
     },
     {
@@ -76469,10 +76550,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 141,
-        "citations": 2583,
+        "citations": 2598,
         "h_index": 22,
         "recent_papers": 24,
-        "recent_citations": 1706
+        "recent_citations": 1720
       }
     },
     {
@@ -76521,10 +76602,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 130,
-        "citations": 3434,
+        "citations": 3456,
         "h_index": 31,
         "recent_papers": 42,
-        "recent_citations": 2413
+        "recent_citations": 2434
       }
     },
     {
@@ -76574,10 +76655,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 1933,
+        "citations": 1939,
         "h_index": 23,
         "recent_papers": 28,
-        "recent_citations": 747
+        "recent_citations": 752
       }
     },
     {
@@ -76626,10 +76707,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 4851,
+        "citations": 4865,
         "h_index": 42,
         "recent_papers": 60,
-        "recent_citations": 3134
+        "recent_citations": 3145
       }
     },
     {
@@ -76681,10 +76762,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 127,
-        "citations": 4218,
+        "citations": 4234,
         "h_index": 37,
         "recent_papers": 38,
-        "recent_citations": 2082
+        "recent_citations": 2094
       }
     },
     {
@@ -76736,10 +76817,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 4355,
+        "citations": 4377,
         "h_index": 36,
         "recent_papers": 30,
-        "recent_citations": 2285
+        "recent_citations": 2298
       }
     },
     {
@@ -76791,10 +76872,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 5255,
+        "citations": 5268,
         "h_index": 39,
         "recent_papers": 20,
-        "recent_citations": 1739
+        "recent_citations": 1748
       }
     },
     {
@@ -76845,10 +76926,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 1964,
+        "citations": 1984,
         "h_index": 22,
         "recent_papers": 13,
-        "recent_citations": 1231
+        "recent_citations": 1249
       }
     },
     {
@@ -76900,10 +76981,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 5111,
-        "h_index": 36,
+        "citations": 5132,
+        "h_index": 37,
         "recent_papers": 22,
-        "recent_citations": 1938
+        "recent_citations": 1957
       }
     },
     {
@@ -76954,10 +77035,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 2960,
+        "citations": 2970,
         "h_index": 29,
         "recent_papers": 38,
-        "recent_citations": 1794
+        "recent_citations": 1804
       }
     },
     {
@@ -77006,10 +77087,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 114,
-        "citations": 2779,
+        "citations": 2793,
         "h_index": 30,
         "recent_papers": 13,
-        "recent_citations": 1311
+        "recent_citations": 1320
       }
     },
     {
@@ -77059,10 +77140,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 2659,
+        "citations": 2675,
         "h_index": 28,
         "recent_papers": 21,
-        "recent_citations": 1540
+        "recent_citations": 1555
       }
     },
     {
@@ -77110,10 +77191,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1860,
+        "citations": 1873,
         "h_index": 26,
         "recent_papers": 33,
-        "recent_citations": 1225
+        "recent_citations": 1237
       }
     },
     {
@@ -77164,10 +77245,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 2317,
+        "citations": 2322,
         "h_index": 27,
         "recent_papers": 28,
-        "recent_citations": 1223
+        "recent_citations": 1227
       }
     },
     {
@@ -77212,10 +77293,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 1709,
+        "citations": 1713,
         "h_index": 23,
         "recent_papers": 20,
-        "recent_citations": 1141
+        "recent_citations": 1145
       }
     },
     {
@@ -77267,10 +77348,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 3916,
+        "citations": 3941,
         "h_index": 34,
         "recent_papers": 30,
-        "recent_citations": 2290
+        "recent_citations": 2310
       }
     },
     {
@@ -77320,10 +77401,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 2270,
+        "citations": 2285,
         "h_index": 28,
         "recent_papers": 29,
-        "recent_citations": 1462
+        "recent_citations": 1477
       }
     },
     {
@@ -77375,10 +77456,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 3462,
+        "citations": 3466,
         "h_index": 33,
         "recent_papers": 28,
-        "recent_citations": 1082
+        "recent_citations": 1085
       }
     },
     {
@@ -77426,10 +77507,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1301,
+        "citations": 1304,
         "h_index": 20,
         "recent_papers": 11,
-        "recent_citations": 569
+        "recent_citations": 572
       }
     },
     {
@@ -77478,10 +77559,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 2454,
+        "citations": 2460,
         "h_index": 30,
         "recent_papers": 11,
-        "recent_citations": 1334
+        "recent_citations": 1339
       }
     },
     {
@@ -77527,10 +77608,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2914,
+        "citations": 2924,
         "h_index": 30,
         "recent_papers": 34,
-        "recent_citations": 1826
+        "recent_citations": 1835
       }
     },
     {
@@ -77578,10 +77659,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 3951,
+        "citations": 3960,
         "h_index": 32,
         "recent_papers": 18,
-        "recent_citations": 1323
+        "recent_citations": 1329
       }
     },
     {
@@ -77630,10 +77711,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 1939,
+        "citations": 1948,
         "h_index": 22,
         "recent_papers": 43,
-        "recent_citations": 1045
+        "recent_citations": 1054
       }
     },
     {
@@ -77682,10 +77763,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 1703,
+        "citations": 1715,
         "h_index": 22,
         "recent_papers": 32,
-        "recent_citations": 974
+        "recent_citations": 985
       }
     },
     {
@@ -77734,10 +77815,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 3795,
+        "citations": 3805,
         "h_index": 28,
         "recent_papers": 13,
-        "recent_citations": 1797
+        "recent_citations": 1805
       }
     },
     {
@@ -77784,10 +77865,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 2201,
+        "citations": 2213,
         "h_index": 25,
         "recent_papers": 9,
-        "recent_citations": 1005
+        "recent_citations": 1014
       }
     },
     {
@@ -77836,10 +77917,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 3634,
+        "citations": 3643,
         "h_index": 28,
         "recent_papers": 18,
-        "recent_citations": 1840
+        "recent_citations": 1848
       }
     },
     {
@@ -77889,10 +77970,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1020,
+        "citations": 1026,
         "h_index": 20,
         "recent_papers": 16,
-        "recent_citations": 557
+        "recent_citations": 561
       }
     },
     {
@@ -77944,10 +78025,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 2748,
+        "citations": 2763,
         "h_index": 28,
         "recent_papers": 19,
-        "recent_citations": 1642
+        "recent_citations": 1656
       }
     },
     {
@@ -77997,10 +78078,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 2234,
+        "citations": 2250,
         "h_index": 29,
         "recent_papers": 13,
-        "recent_citations": 1156
+        "recent_citations": 1171
       }
     },
     {
@@ -78048,10 +78129,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 1855,
+        "citations": 1862,
         "h_index": 22,
         "recent_papers": 5,
-        "recent_citations": 706
+        "recent_citations": 709
       }
     },
     {
@@ -78101,10 +78182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 2358,
+        "citations": 2362,
         "h_index": 28,
         "recent_papers": 21,
-        "recent_citations": 954
+        "recent_citations": 958
       }
     },
     {
@@ -78154,10 +78235,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 2085,
+        "citations": 2094,
         "h_index": 26,
         "recent_papers": 23,
-        "recent_citations": 1231
+        "recent_citations": 1238
       }
     },
     {
@@ -78207,10 +78288,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 959,
+        "citations": 969,
         "h_index": 20,
         "recent_papers": 24,
-        "recent_citations": 754
+        "recent_citations": 764
       }
     },
     {
@@ -78262,10 +78343,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1757,
+        "citations": 1763,
         "h_index": 24,
         "recent_papers": 22,
-        "recent_citations": 971
+        "recent_citations": 974
       }
     },
     {
@@ -78312,10 +78393,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1088,
+        "citations": 1093,
         "h_index": 19,
         "recent_papers": 8,
-        "recent_citations": 621
+        "recent_citations": 625
       }
     },
     {
@@ -78363,10 +78444,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 1040,
+        "citations": 1051,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 718
+        "recent_citations": 728
       }
     },
     {
@@ -78418,10 +78499,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 61,
-        "citations": 2228,
+        "citations": 2241,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 1008
+        "recent_citations": 1016
       }
     },
     {
@@ -78471,10 +78552,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 693,
+        "citations": 701,
         "h_index": 15,
         "recent_papers": 40,
-        "recent_citations": 507
+        "recent_citations": 514
       }
     },
     {
@@ -78523,10 +78604,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1155,
+        "citations": 1158,
         "h_index": 17,
         "recent_papers": 37,
-        "recent_citations": 876
+        "recent_citations": 879
       }
     },
     {
@@ -78574,10 +78655,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1674,
+        "citations": 1677,
         "h_index": 23,
         "recent_papers": 21,
-        "recent_citations": 969
+        "recent_citations": 971
       }
     },
     {
@@ -78629,10 +78710,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 57,
-        "citations": 1090,
+        "citations": 1096,
         "h_index": 20,
         "recent_papers": 28,
-        "recent_citations": 745
+        "recent_citations": 751
       }
     },
     {
@@ -78680,10 +78761,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1369,
+        "citations": 1376,
         "h_index": 20,
         "recent_papers": 13,
-        "recent_citations": 812
+        "recent_citations": 819
       }
     },
     {
@@ -78702,14 +78783,14 @@ window.KOREA_BIO_MAP = {
       "position": "",
       "company": "",
       "keywords": [
-        "sequence similarity networks",
         "Markov clustering",
+        "sequence similarity networks",
         "bacterial lipase",
         "ethyl esters",
-        "Candida rugosa lipase",
         "OPLS-DA",
+        "Candida rugosa lipase",
         "cyclophosphamide-induced immunosuppression",
-        "lipase kinetics"
+        "medium-chain triglycerides"
       ],
       "techniques": [
         "대사체·지질체"
@@ -78730,10 +78811,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1243,
+        "citations": 1246,
         "h_index": 20,
         "recent_papers": 10,
-        "recent_citations": 648
+        "recent_citations": 651
       }
     },
     {
@@ -78781,10 +78862,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 2751,
+        "citations": 2769,
         "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 1107
+        "recent_citations": 1110
       }
     },
     {
@@ -78830,10 +78911,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 1023,
+        "citations": 1028,
         "h_index": 17,
         "recent_papers": 25,
-        "recent_citations": 801
+        "recent_citations": 806
       }
     },
     {
@@ -78881,10 +78962,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1694,
+        "citations": 1700,
         "h_index": 23,
         "recent_papers": 25,
-        "recent_citations": 1035
+        "recent_citations": 1041
       }
     },
     {
@@ -78982,10 +79063,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1986,
+        "citations": 1995,
         "h_index": 27,
         "recent_papers": 25,
-        "recent_citations": 1494
+        "recent_citations": 1503
       }
     },
     {
@@ -79037,10 +79118,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1865,
+        "citations": 1873,
         "h_index": 23,
         "recent_papers": 15,
-        "recent_citations": 952
+        "recent_citations": 957
       }
     },
     {
@@ -79086,10 +79167,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1279,
+        "citations": 1283,
         "h_index": 23,
         "recent_papers": 32,
-        "recent_citations": 1088
+        "recent_citations": 1092
       }
     },
     {
@@ -79142,10 +79223,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 716,
-        "citations": 19132,
+        "citations": 19199,
         "h_index": 70,
         "recent_papers": 50,
-        "recent_citations": 7985
+        "recent_citations": 8028
       }
     },
     {
@@ -79197,10 +79278,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 497,
-        "citations": 21493,
+        "citations": 21552,
         "h_index": 70,
         "recent_papers": 63,
-        "recent_citations": 9149
+        "recent_citations": 9192
       }
     },
     {
@@ -79252,11 +79333,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 505,
-        "citations": 16102,
+        "papers": 506,
+        "citations": 16145,
         "h_index": 65,
-        "recent_papers": 88,
-        "recent_citations": 5651
+        "recent_papers": 89,
+        "recent_citations": 5672
       }
     },
     {
@@ -79308,10 +79389,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 219,
-        "citations": 27829,
+        "citations": 27920,
         "h_index": 68,
         "recent_papers": 66,
-        "recent_citations": 14560
+        "recent_citations": 14631
       }
     },
     {
@@ -79363,10 +79444,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 307,
-        "citations": 7423,
+        "citations": 7453,
         "h_index": 44,
         "recent_papers": 99,
-        "recent_citations": 4358
+        "recent_citations": 4383
       }
     },
     {
@@ -79418,10 +79499,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 294,
-        "citations": 32124,
+        "citations": 32453,
         "h_index": 66,
         "recent_papers": 89,
-        "recent_citations": 22056
+        "recent_citations": 22326
       }
     },
     {
@@ -79474,10 +79555,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 365,
-        "citations": 14620,
+        "citations": 14666,
         "h_index": 57,
         "recent_papers": 30,
-        "recent_citations": 4684
+        "recent_citations": 4710
       }
     },
     {
@@ -79530,10 +79611,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 314,
-        "citations": 7933,
+        "citations": 7952,
         "h_index": 45,
         "recent_papers": 84,
-        "recent_citations": 3453
+        "recent_citations": 3460
       }
     },
     {
@@ -79586,10 +79667,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 335,
-        "citations": 7761,
+        "citations": 7813,
         "h_index": 44,
         "recent_papers": 52,
-        "recent_citations": 3878
+        "recent_citations": 3902
       }
     },
     {
@@ -79641,10 +79722,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 276,
-        "citations": 14310,
+        "citations": 14375,
         "h_index": 65,
         "recent_papers": 33,
-        "recent_citations": 5646
+        "recent_citations": 5683
       }
     },
     {
@@ -79696,10 +79777,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 229,
-        "citations": 7185,
+        "citations": 7204,
         "h_index": 43,
         "recent_papers": 61,
-        "recent_citations": 3328
+        "recent_citations": 3335
       }
     },
     {
@@ -79722,8 +79803,8 @@ window.KOREA_BIO_MAP = {
         "germline pathogenic variants",
         "genetic counseling",
         "circulating tumor DNA",
-        "PALB2",
         "hereditary cancer",
+        "PALB2",
         "liquid biopsy",
         "BRCA2",
         "ovarian cancer"
@@ -79732,8 +79813,8 @@ window.KOREA_BIO_MAP = {
         "오가노이드",
         "차세대 시퀀싱(NGS)",
         "종양 이종이식 모델",
-        "엑소좀·세포외소포",
-        "RNA-seq·전사체"
+        "RNA-seq·전사체",
+        "엑소좀·세포외소포"
       ],
       "department": "",
       "lab": {},
@@ -79751,10 +79832,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 236,
-        "citations": 6265,
+        "citations": 6298,
         "h_index": 42,
         "recent_papers": 76,
-        "recent_citations": 2899
+        "recent_citations": 2923
       }
     },
     {
@@ -79805,10 +79886,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 271,
-        "citations": 12024,
+        "citations": 12060,
         "h_index": 60,
         "recent_papers": 45,
-        "recent_citations": 4930
+        "recent_citations": 4961
       }
     },
     {
@@ -79860,10 +79941,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 309,
-        "citations": 12192,
+        "citations": 12212,
         "h_index": 53,
         "recent_papers": 52,
-        "recent_citations": 5159
+        "recent_citations": 5172
       }
     },
     {
@@ -79915,10 +79996,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 293,
-        "citations": 5591,
+        "citations": 5611,
         "h_index": 41,
         "recent_papers": 44,
-        "recent_citations": 2483
+        "recent_citations": 2501
       }
     },
     {
@@ -79970,10 +80051,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 201,
-        "citations": 19768,
+        "citations": 19888,
         "h_index": 54,
         "recent_papers": 46,
-        "recent_citations": 13236
+        "recent_citations": 13339
       }
     },
     {
@@ -80025,10 +80106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 219,
-        "citations": 66230,
+        "citations": 66514,
         "h_index": 91,
         "recent_papers": 20,
-        "recent_citations": 41098
+        "recent_citations": 41328
       }
     },
     {
@@ -80079,11 +80160,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 222,
-        "citations": 8398,
+        "papers": 223,
+        "citations": 8425,
         "h_index": 45,
-        "recent_papers": 38,
-        "recent_citations": 3462
+        "recent_papers": 39,
+        "recent_citations": 3481
       }
     },
     {
@@ -80136,10 +80217,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 210,
-        "citations": 18598,
+        "citations": 18697,
         "h_index": 46,
         "recent_papers": 21,
-        "recent_citations": 12052
+        "recent_citations": 12132
       }
     },
     {
@@ -80191,10 +80272,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 238,
-        "citations": 9386,
+        "citations": 9418,
         "h_index": 48,
         "recent_papers": 47,
-        "recent_citations": 4442
+        "recent_citations": 4468
       }
     },
     {
@@ -80247,10 +80328,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 225,
-        "citations": 6183,
+        "citations": 6194,
         "h_index": 39,
         "recent_papers": 30,
-        "recent_citations": 2879
+        "recent_citations": 2887
       }
     },
     {
@@ -80302,10 +80383,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 243,
-        "citations": 7785,
-        "h_index": 47,
+        "citations": 7810,
+        "h_index": 48,
         "recent_papers": 42,
-        "recent_citations": 2589
+        "recent_citations": 2606
       }
     },
     {
@@ -80356,11 +80437,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 216,
-        "citations": 15594,
+        "papers": 217,
+        "citations": 15651,
         "h_index": 59,
-        "recent_papers": 82,
-        "recent_citations": 9867
+        "recent_papers": 83,
+        "recent_citations": 9919
       }
     },
     {
@@ -80412,10 +80493,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 232,
-        "citations": 7596,
+        "citations": 7619,
         "h_index": 41,
         "recent_papers": 38,
-        "recent_citations": 3438
+        "recent_citations": 3455
       }
     },
     {
@@ -80467,10 +80548,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 249,
-        "citations": 8461,
+        "citations": 8473,
         "h_index": 45,
         "recent_papers": 60,
-        "recent_citations": 3430
+        "recent_citations": 3440
       }
     },
     {
@@ -80522,10 +80603,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 250,
-        "citations": 11723,
+        "citations": 11743,
         "h_index": 54,
         "recent_papers": 32,
-        "recent_citations": 3709
+        "recent_citations": 3721
       }
     },
     {
@@ -80576,10 +80657,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 217,
-        "citations": 9187,
+        "citations": 9227,
         "h_index": 51,
         "recent_papers": 59,
-        "recent_citations": 4641
+        "recent_citations": 4662
       }
     },
     {
@@ -80604,9 +80685,9 @@ window.KOREA_BIO_MAP = {
         "talazoparib",
         "abiraterone",
         "PARP inhibitors",
+        "Prostatic Neoplasms, Castration-Resistant",
         "prostate cancer",
-        "Prostatic Neoplasms",
-        "Prostatic Neoplasms, Castration-Resistant"
+        "Prostatic Neoplasms"
       ],
       "techniques": [
         "MRI·PET 영상",
@@ -80630,11 +80711,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 193,
-        "citations": 5505,
+        "papers": 194,
+        "citations": 5524,
         "h_index": 32,
-        "recent_papers": 62,
-        "recent_citations": 4181
+        "recent_papers": 63,
+        "recent_citations": 4199
       }
     },
     {
@@ -80685,10 +80766,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 210,
-        "citations": 10313,
+        "citations": 10330,
         "h_index": 50,
         "recent_papers": 7,
-        "recent_citations": 3044
+        "recent_citations": 3055
       }
     },
     {
@@ -80740,10 +80821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 265,
-        "citations": 22699,
+        "citations": 22772,
         "h_index": 78,
         "recent_papers": 19,
-        "recent_citations": 6834
+        "recent_citations": 6877
       }
     },
     {
@@ -80774,8 +80855,8 @@ window.KOREA_BIO_MAP = {
       ],
       "techniques": [
         "머신러닝·AI",
-        "임상시험",
-        "차세대 시퀀싱(NGS)"
+        "차세대 시퀀싱(NGS)",
+        "임상시험"
       ],
       "department": "",
       "lab": {},
@@ -80793,10 +80874,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 7739,
+        "citations": 7780,
         "h_index": 45,
         "recent_papers": 59,
-        "recent_citations": 4332
+        "recent_citations": 4369
       }
     },
     {
@@ -80848,10 +80929,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 175,
-        "citations": 5022,
-        "h_index": 42,
+        "citations": 5033,
+        "h_index": 43,
         "recent_papers": 45,
-        "recent_citations": 2283
+        "recent_citations": 2293
       }
     },
     {
@@ -80904,10 +80985,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 181,
-        "citations": 6770,
+        "citations": 6788,
         "h_index": 43,
         "recent_papers": 63,
-        "recent_citations": 3366
+        "recent_citations": 3376
       }
     },
     {
@@ -80958,10 +81039,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 146,
-        "citations": 2991,
+        "citations": 2998,
         "h_index": 25,
         "recent_papers": 25,
-        "recent_citations": 1243
+        "recent_citations": 1244
       }
     },
     {
@@ -81007,10 +81088,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 215,
-        "citations": 22348,
+        "citations": 22489,
         "h_index": 71,
         "recent_papers": 63,
-        "recent_citations": 10919
+        "recent_citations": 11051
       }
     },
     {
@@ -81062,10 +81143,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 9618,
+        "citations": 9659,
         "h_index": 53,
         "recent_papers": 26,
-        "recent_citations": 4458
+        "recent_citations": 4488
       }
     },
     {
@@ -81113,10 +81194,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 175,
-        "citations": 5481,
+        "citations": 5518,
         "h_index": 34,
         "recent_papers": 58,
-        "recent_citations": 2353
+        "recent_citations": 2378
       }
     },
     {
@@ -81168,10 +81249,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 152,
-        "citations": 4254,
+        "citations": 4273,
         "h_index": 40,
         "recent_papers": 50,
-        "recent_citations": 2092
+        "recent_citations": 2105
       }
     },
     {
@@ -81222,11 +81303,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 178,
-        "citations": 3894,
+        "papers": 179,
+        "citations": 3904,
         "h_index": 29,
-        "recent_papers": 45,
-        "recent_citations": 2297
+        "recent_papers": 46,
+        "recent_citations": 2305
       }
     },
     {
@@ -81278,10 +81359,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 6184,
+        "citations": 6200,
         "h_index": 42,
         "recent_papers": 36,
-        "recent_citations": 3178
+        "recent_citations": 3194
       }
     },
     {
@@ -81330,10 +81411,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 183,
-        "citations": 26216,
+        "citations": 26534,
         "h_index": 39,
         "recent_papers": 56,
-        "recent_citations": 18647
+        "recent_citations": 18914
       }
     },
     {
@@ -81382,10 +81463,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 193,
-        "citations": 938,
+        "citations": 944,
         "h_index": 13,
         "recent_papers": 7,
-        "recent_citations": 451
+        "recent_citations": 453
       }
     },
     {
@@ -81431,10 +81512,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 191,
-        "citations": 6468,
+        "citations": 6498,
         "h_index": 41,
         "recent_papers": 55,
-        "recent_citations": 3337
+        "recent_citations": 3363
       }
     },
     {
@@ -81483,10 +81564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 178,
-        "citations": 5950,
+        "citations": 5975,
         "h_index": 40,
         "recent_papers": 19,
-        "recent_citations": 2180
+        "recent_citations": 2193
       }
     },
     {
@@ -81536,11 +81617,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 187,
-        "citations": 3537,
+        "papers": 188,
+        "citations": 3543,
         "h_index": 30,
-        "recent_papers": 32,
-        "recent_citations": 1801
+        "recent_papers": 33,
+        "recent_citations": 1807
       }
     },
     {
@@ -81590,10 +81671,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 157,
-        "citations": 6376,
+        "citations": 6404,
         "h_index": 43,
         "recent_papers": 7,
-        "recent_citations": 2330
+        "recent_citations": 2354
       }
     },
     {
@@ -81645,10 +81726,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 4314,
+        "citations": 4324,
         "h_index": 36,
         "recent_papers": 16,
-        "recent_citations": 1164
+        "recent_citations": 1172
       }
     },
     {
@@ -81697,10 +81778,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 145,
-        "citations": 5205,
+        "citations": 5221,
         "h_index": 40,
         "recent_papers": 42,
-        "recent_citations": 3059
+        "recent_citations": 3075
       }
     },
     {
@@ -81752,10 +81833,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 5294,
+        "citations": 5381,
         "h_index": 41,
         "recent_papers": 34,
-        "recent_citations": 2919
+        "recent_citations": 3005
       }
     },
     {
@@ -81808,10 +81889,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 4024,
+        "citations": 4048,
         "h_index": 35,
         "recent_papers": 32,
-        "recent_citations": 1432
+        "recent_citations": 1449
       }
     },
     {
@@ -81836,9 +81917,9 @@ window.KOREA_BIO_MAP = {
         "multiple sclerosis",
         "aquaporin-4 antibodies",
         "Aquaporin 4",
+        "MOG antibody-associated disease",
         "disability progression",
-        "Myelin-Oligodendrocyte Glycoprotein",
-        "Expanded Disability Status Scale"
+        "anti-MOG antibodies"
       ],
       "techniques": [
         "MRI·PET 영상",
@@ -81862,11 +81943,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 1,
       "pubs": {
-        "papers": 163,
-        "citations": 6083,
+        "papers": 164,
+        "citations": 6107,
         "h_index": 42,
-        "recent_papers": 54,
-        "recent_citations": 3121
+        "recent_papers": 55,
+        "recent_citations": 3144
       }
     },
     {
@@ -81915,10 +81996,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 3789,
+        "citations": 3808,
         "h_index": 35,
         "recent_papers": 30,
-        "recent_citations": 1742
+        "recent_citations": 1756
       }
     },
     {
@@ -81970,10 +82051,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 2988,
+        "citations": 2999,
         "h_index": 30,
         "recent_papers": 6,
-        "recent_citations": 927
+        "recent_citations": 932
       }
     },
     {
@@ -82025,10 +82106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 5473,
+        "citations": 5489,
         "h_index": 43,
         "recent_papers": 13,
-        "recent_citations": 1855
+        "recent_citations": 1866
       }
     },
     {
@@ -82080,10 +82161,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 1508,
+        "citations": 1515,
         "h_index": 22,
         "recent_papers": 6,
-        "recent_citations": 858
+        "recent_citations": 864
       }
     },
     {
@@ -82133,10 +82214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 3987,
+        "citations": 4003,
         "h_index": 34,
         "recent_papers": 40,
-        "recent_citations": 2372
+        "recent_citations": 2388
       }
     },
     {
@@ -82188,10 +82269,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 10950,
+        "citations": 10976,
         "h_index": 45,
         "recent_papers": 14,
-        "recent_citations": 2922
+        "recent_citations": 2934
       }
     },
     {
@@ -82244,10 +82325,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 1184,
+        "citations": 1188,
         "h_index": 22,
         "recent_papers": 22,
-        "recent_citations": 678
+        "recent_citations": 681
       }
     },
     {
@@ -82298,10 +82379,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 8310,
+        "citations": 8341,
         "h_index": 32,
         "recent_papers": 15,
-        "recent_citations": 2473
+        "recent_citations": 2485
       }
     },
     {
@@ -82353,10 +82434,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 2763,
+        "citations": 2771,
         "h_index": 27,
         "recent_papers": 25,
-        "recent_citations": 1243
+        "recent_citations": 1249
       }
     },
     {
@@ -82407,10 +82488,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 39753,
+        "citations": 39989,
         "h_index": 56,
         "recent_papers": 25,
-        "recent_citations": 23514
+        "recent_citations": 23688
       }
     },
     {
@@ -82456,10 +82537,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 2104,
+        "citations": 2110,
         "h_index": 26,
         "recent_papers": 15,
-        "recent_citations": 729
+        "recent_citations": 734
       }
     },
     {
@@ -82511,10 +82592,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 4450,
+        "citations": 4466,
         "h_index": 35,
         "recent_papers": 14,
-        "recent_citations": 1951
+        "recent_citations": 1961
       }
     },
     {
@@ -82566,10 +82647,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 3652,
+        "citations": 3663,
         "h_index": 31,
         "recent_papers": 14,
-        "recent_citations": 1012
+        "recent_citations": 1020
       }
     },
     {
@@ -82620,10 +82701,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 31144,
+        "citations": 31311,
         "h_index": 33,
         "recent_papers": 31,
-        "recent_citations": 22337
+        "recent_citations": 22486
       }
     },
     {
@@ -82674,10 +82755,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 959,
+        "citations": 963,
         "h_index": 16,
         "recent_papers": 28,
-        "recent_citations": 702
+        "recent_citations": 706
       }
     },
     {
@@ -82728,10 +82809,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 3233,
+        "citations": 3244,
         "h_index": 26,
         "recent_papers": 12,
-        "recent_citations": 778
+        "recent_citations": 783
       }
     },
     {
@@ -82782,10 +82863,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 3673,
+        "citations": 3700,
         "h_index": 19,
         "recent_papers": 26,
-        "recent_citations": 2280
+        "recent_citations": 2302
       }
     },
     {
@@ -82835,10 +82916,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 994,
+        "citations": 999,
         "h_index": 15,
         "recent_papers": 23,
-        "recent_citations": 769
+        "recent_citations": 774
       }
     },
     {
@@ -82889,10 +82970,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 4327,
+        "citations": 4338,
         "h_index": 34,
         "recent_papers": 16,
-        "recent_citations": 1415
+        "recent_citations": 1419
       }
     },
     {
@@ -82943,10 +83024,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 3752,
+        "citations": 3779,
         "h_index": 20,
         "recent_papers": 24,
-        "recent_citations": 2079
+        "recent_citations": 2099
       }
     },
     {
@@ -82992,10 +83073,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 1162,
+        "citations": 1166,
         "h_index": 17,
         "recent_papers": 19,
-        "recent_citations": 641
+        "recent_citations": 645
       }
     },
     {
@@ -83044,10 +83125,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 16978,
+        "citations": 17074,
         "h_index": 39,
         "recent_papers": 6,
-        "recent_citations": 3889
+        "recent_citations": 3924
       }
     },
     {
@@ -83098,10 +83179,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 3740,
+        "citations": 3748,
         "h_index": 33,
         "recent_papers": 22,
-        "recent_citations": 2655
+        "recent_citations": 2661
       }
     },
     {
@@ -83151,10 +83232,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 3572,
+        "citations": 3592,
         "h_index": 33,
         "recent_papers": 10,
-        "recent_citations": 2011
+        "recent_citations": 2031
       }
     },
     {
@@ -83206,10 +83287,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1221,
+        "citations": 1223,
         "h_index": 22,
         "recent_papers": 3,
-        "recent_citations": 539
+        "recent_citations": 541
       }
     },
     {
@@ -83258,10 +83339,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1399,
+        "citations": 1407,
         "h_index": 19,
         "recent_papers": 8,
-        "recent_citations": 561
+        "recent_citations": 564
       }
     },
     {
@@ -83308,10 +83389,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 463,
+        "citations": 466,
         "h_index": 11,
         "recent_papers": 25,
-        "recent_citations": 270
+        "recent_citations": 271
       }
     },
     {
@@ -83361,10 +83442,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 4799,
-        "h_index": 22,
+        "citations": 4824,
+        "h_index": 23,
         "recent_papers": 3,
-        "recent_citations": 3704
+        "recent_citations": 3726
       }
     },
     {
@@ -83412,10 +83493,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 47,
-        "citations": 2070,
-        "h_index": 25,
+        "citations": 2076,
+        "h_index": 26,
         "recent_papers": 10,
-        "recent_citations": 773
+        "recent_citations": 777
       }
     },
     {
@@ -83462,11 +83543,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 56,
-        "citations": 1804,
+        "papers": 57,
+        "citations": 1819,
         "h_index": 24,
-        "recent_papers": 8,
-        "recent_citations": 997
+        "recent_papers": 9,
+        "recent_citations": 1010
       }
     },
     {
@@ -83515,10 +83596,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 2396,
-        "h_index": 23,
+        "citations": 2403,
+        "h_index": 24,
         "recent_papers": 14,
-        "recent_citations": 597
+        "recent_citations": 599
       }
     },
     {
@@ -83568,10 +83649,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1657,
+        "citations": 1665,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 426
+        "recent_citations": 430
       }
     },
     {
@@ -83619,10 +83700,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1696,
+        "citations": 1709,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 753
+        "recent_citations": 762
       }
     },
     {
@@ -83670,10 +83751,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 2160,
+        "citations": 2163,
         "h_index": 26,
         "recent_papers": 5,
-        "recent_citations": 581
+        "recent_citations": 584
       }
     },
     {
@@ -83721,10 +83802,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 912,
+        "citations": 917,
         "h_index": 17,
         "recent_papers": 16,
-        "recent_citations": 474
+        "recent_citations": 478
       }
     },
     {
@@ -83775,10 +83856,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 815,
+        "citations": 819,
         "h_index": 16,
         "recent_papers": 30,
-        "recent_citations": 590
+        "recent_citations": 594
       }
     },
     {
@@ -83825,10 +83906,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 11,
-        "citations": 3576,
+        "citations": 3599,
         "h_index": 10,
         "recent_papers": 8,
-        "recent_citations": 3404
+        "recent_citations": 3427
       }
     },
     {
@@ -83876,10 +83957,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 428,
+        "citations": 429,
         "h_index": 13,
         "recent_papers": 18,
-        "recent_citations": 274
+        "recent_citations": 275
       }
     },
     {
@@ -83926,10 +84007,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 9,
-        "citations": 4631,
+        "citations": 4660,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 4432
+        "recent_citations": 4461
       }
     },
     {
@@ -83977,10 +84058,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 769,
+        "citations": 775,
         "h_index": 16,
         "recent_papers": 26,
-        "recent_citations": 468
+        "recent_citations": 474
       }
     },
     {
@@ -84029,10 +84110,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 672,
+        "citations": 676,
         "h_index": 16,
         "recent_papers": 18,
-        "recent_citations": 252
+        "recent_citations": 253
       }
     },
     {
@@ -84082,10 +84163,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1884,
+        "citations": 1890,
         "h_index": 25,
         "recent_papers": 7,
-        "recent_citations": 868
+        "recent_citations": 873
       }
     },
     {
@@ -84136,10 +84217,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1039,
+        "citations": 1044,
         "h_index": 16,
         "recent_papers": 8,
-        "recent_citations": 352
+        "recent_citations": 354
       }
     },
     {
@@ -84165,8 +84246,8 @@ window.KOREA_BIO_MAP = {
         "Vero Cells",
         "Spike Glycoprotein, Coronavirus",
         "peptide epitopes",
-        "Antibodies, Viral",
-        "CpG DNA"
+        "CpG DNA",
+        "Antibodies, Viral"
       ],
       "techniques": [
         "항체 개발",
@@ -84190,7 +84271,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 645,
+        "citations": 646,
         "h_index": 17,
         "recent_papers": 7,
         "recent_citations": 357
@@ -84241,10 +84322,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 2050,
-        "h_index": 18,
+        "citations": 2058,
+        "h_index": 19,
         "recent_papers": 7,
-        "recent_citations": 539
+        "recent_citations": 542
       }
     },
     {
@@ -84291,10 +84372,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 394,
+        "citations": 395,
         "h_index": 12,
         "recent_papers": 27,
-        "recent_citations": 335
+        "recent_citations": 336
       }
     },
     {
@@ -84345,10 +84426,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 9054,
+        "citations": 9070,
         "h_index": 18,
         "recent_papers": 7,
-        "recent_citations": 6401
+        "recent_citations": 6414
       }
     },
     {
@@ -84399,10 +84480,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 1372,
+        "citations": 1380,
         "h_index": 14,
         "recent_papers": 10,
-        "recent_citations": 284
+        "recent_citations": 288
       }
     },
     {
@@ -84499,10 +84580,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 817,
+        "citations": 820,
         "h_index": 16,
         "recent_papers": 12,
-        "recent_citations": 660
+        "recent_citations": 663
       }
     },
     {
@@ -84548,10 +84629,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 1168,
+        "citations": 1173,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 377
+        "recent_citations": 379
       }
     },
     {
@@ -84599,10 +84680,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1524,
+        "citations": 1530,
         "h_index": 18,
         "recent_papers": 7,
-        "recent_citations": 341
+        "recent_citations": 344
       }
     },
     {
@@ -84653,10 +84734,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 499,
+        "citations": 500,
         "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 252
+        "recent_citations": 253
       }
     },
     {
@@ -84702,7 +84783,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 518,
+        "citations": 519,
         "h_index": 12,
         "recent_papers": 3,
         "recent_citations": 219
@@ -84756,10 +84837,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 3745,
+        "citations": 3764,
         "h_index": 29,
         "recent_papers": 33,
-        "recent_citations": 1937
+        "recent_citations": 1952
       }
     },
     {
@@ -84811,10 +84892,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 3099,
+        "citations": 3120,
         "h_index": 26,
         "recent_papers": 36,
-        "recent_citations": 2060
+        "recent_citations": 2077
       }
     },
     {
@@ -84863,10 +84944,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1210,
+        "citations": 1213,
         "h_index": 22,
         "recent_papers": 13,
-        "recent_citations": 636
+        "recent_citations": 638
       }
     },
     {
@@ -84914,10 +84995,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 2278,
+        "citations": 2286,
         "h_index": 25,
         "recent_papers": 24,
-        "recent_citations": 799
+        "recent_citations": 803
       }
     },
     {
@@ -84968,10 +85049,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 3318,
+        "citations": 3333,
         "h_index": 27,
         "recent_papers": 9,
-        "recent_citations": 1082
+        "recent_citations": 1087
       }
     },
     {
@@ -85023,10 +85104,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 1811,
+        "citations": 1813,
         "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 956
+        "recent_citations": 957
       }
     },
     {
@@ -85078,10 +85159,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 3796,
+        "citations": 3822,
         "h_index": 18,
         "recent_papers": 22,
-        "recent_citations": 2464
+        "recent_citations": 2484
       }
     },
     {
@@ -85182,10 +85263,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 1925,
+        "citations": 1935,
         "h_index": 18,
         "recent_papers": 15,
-        "recent_citations": 1036
+        "recent_citations": 1043
       }
     },
     {
@@ -85234,7 +85315,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1662,
+        "citations": 1663,
         "h_index": 25,
         "recent_papers": 12,
         "recent_citations": 944
@@ -85340,10 +85421,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 4787,
+        "citations": 4804,
         "h_index": 35,
         "recent_papers": 28,
-        "recent_citations": 1940
+        "recent_citations": 1954
       }
     },
     {
@@ -85395,10 +85476,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 3904,
+        "citations": 3918,
         "h_index": 36,
         "recent_papers": 9,
-        "recent_citations": 1149
+        "recent_citations": 1157
       }
     },
     {
@@ -85450,10 +85531,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 5435,
+        "citations": 5457,
         "h_index": 43,
         "recent_papers": 19,
-        "recent_citations": 1482
+        "recent_citations": 1491
       }
     },
     {
@@ -85505,10 +85586,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 3029,
+        "citations": 3038,
         "h_index": 33,
         "recent_papers": 25,
-        "recent_citations": 1045
+        "recent_citations": 1046
       }
     },
     {
@@ -85560,10 +85641,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 5149,
+        "citations": 5168,
         "h_index": 43,
         "recent_papers": 9,
-        "recent_citations": 1555
+        "recent_citations": 1562
       }
     },
     {
@@ -85616,10 +85697,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 129,
-        "citations": 6006,
+        "citations": 6029,
         "h_index": 41,
         "recent_papers": 21,
-        "recent_citations": 1942
+        "recent_citations": 1957
       }
     },
     {
@@ -85669,10 +85750,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 12789,
+        "citations": 12814,
         "h_index": 31,
         "recent_papers": 17,
-        "recent_citations": 5950
+        "recent_citations": 5960
       }
     },
     {
@@ -85725,10 +85806,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 3809,
+        "citations": 3817,
         "h_index": 38,
         "recent_papers": 8,
-        "recent_citations": 1183
+        "recent_citations": 1188
       }
     },
     {
@@ -85781,10 +85862,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 2113,
+        "citations": 2120,
         "h_index": 27,
         "recent_papers": 11,
-        "recent_citations": 618
+        "recent_citations": 620
       }
     },
     {
@@ -85835,10 +85916,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 2315,
+        "citations": 2327,
         "h_index": 27,
         "recent_papers": 4,
-        "recent_citations": 846
+        "recent_citations": 851
       }
     },
     {
@@ -85890,10 +85971,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 4647,
+        "citations": 4665,
         "h_index": 22,
         "recent_papers": 6,
-        "recent_citations": 996
+        "recent_citations": 1005
       }
     },
     {
@@ -85946,10 +86027,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 1304,
+        "citations": 1314,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 490
+        "recent_citations": 499
       }
     },
     {
@@ -86001,10 +86082,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 1890,
+        "citations": 1898,
         "h_index": 24,
         "recent_papers": 11,
-        "recent_citations": 636
+        "recent_citations": 641
       }
     },
     {
@@ -86057,7 +86138,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1252,
+        "citations": 1256,
         "h_index": 20,
         "recent_papers": 4,
         "recent_citations": 295
@@ -86108,10 +86189,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 2030,
+        "citations": 2039,
         "h_index": 29,
         "recent_papers": 14,
-        "recent_citations": 726
+        "recent_citations": 731
       }
     },
     {
@@ -86163,10 +86244,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 2299,
+        "citations": 2304,
         "h_index": 28,
         "recent_papers": 6,
-        "recent_citations": 512
+        "recent_citations": 515
       }
     },
     {
@@ -86216,10 +86297,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 775,
+        "citations": 781,
         "h_index": 17,
         "recent_papers": 15,
-        "recent_citations": 471
+        "recent_citations": 476
       }
     },
     {
@@ -86268,10 +86349,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 548,
-        "h_index": 12,
+        "citations": 551,
+        "h_index": 13,
         "recent_papers": 12,
-        "recent_citations": 424
+        "recent_citations": 426
       }
     },
     {
@@ -86323,10 +86404,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 1583,
+        "citations": 1586,
         "h_index": 20,
         "recent_papers": 19,
-        "recent_citations": 1125
+        "recent_citations": 1128
       }
     },
     {
@@ -86376,7 +86457,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 476,
+        "citations": 477,
         "h_index": 13,
         "recent_papers": 13,
         "recent_citations": 278
@@ -86431,10 +86512,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 565,
+        "citations": 570,
         "h_index": 14,
         "recent_papers": 10,
-        "recent_citations": 259
+        "recent_citations": 262
       }
     },
     {
@@ -86484,10 +86565,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 939,
+        "citations": 944,
         "h_index": 15,
         "recent_papers": 9,
-        "recent_citations": 421
+        "recent_citations": 424
       }
     },
     {
@@ -86539,10 +86620,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 488,
+        "citations": 493,
         "h_index": 12,
         "recent_papers": 5,
-        "recent_citations": 209
+        "recent_citations": 212
       }
     },
     {
@@ -86593,10 +86674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 2215,
+        "citations": 2223,
         "h_index": 22,
         "recent_papers": 5,
-        "recent_citations": 938
+        "recent_citations": 944
       }
     },
     {
@@ -86648,10 +86729,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1454,
+        "citations": 1459,
         "h_index": 19,
         "recent_papers": 14,
-        "recent_citations": 733
+        "recent_citations": 736
       }
     },
     {
@@ -86698,10 +86779,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 490,
+        "citations": 491,
         "h_index": 15,
         "recent_papers": 11,
-        "recent_citations": 295
+        "recent_citations": 296
       }
     },
     {
@@ -86752,10 +86833,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 28,
-        "citations": 802,
+        "citations": 803,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 332
+        "recent_citations": 333
       }
     },
     {
@@ -86860,7 +86941,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1044,
+        "citations": 1046,
         "h_index": 18,
         "recent_papers": 7,
         "recent_citations": 285
@@ -86910,10 +86991,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 1022,
+        "citations": 1028,
         "h_index": 15,
         "recent_papers": 19,
-        "recent_citations": 559
+        "recent_citations": 562
       }
     },
     {
@@ -86965,10 +87046,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2044,
+        "citations": 2049,
         "h_index": 26,
         "recent_papers": 15,
-        "recent_citations": 774
+        "recent_citations": 778
       }
     },
     {
@@ -87016,10 +87097,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 2123,
+        "citations": 2127,
         "h_index": 28,
         "recent_papers": 21,
-        "recent_citations": 1169
+        "recent_citations": 1170
       }
     },
     {
@@ -87071,10 +87152,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 2680,
-        "h_index": 29,
+        "citations": 2688,
+        "h_index": 30,
         "recent_papers": 20,
-        "recent_citations": 954
+        "recent_citations": 959
       }
     },
     {
@@ -87126,10 +87207,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 4266,
+        "citations": 4274,
         "h_index": 24,
         "recent_papers": 21,
-        "recent_citations": 1154
+        "recent_citations": 1160
       }
     },
     {
@@ -87181,10 +87262,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2221,
+        "citations": 2227,
         "h_index": 25,
         "recent_papers": 25,
-        "recent_citations": 1463
+        "recent_citations": 1469
       }
     },
     {
@@ -87235,10 +87316,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 1609,
+        "citations": 1616,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 875
+        "recent_citations": 879
       }
     },
     {
@@ -87337,10 +87418,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1418,
+        "citations": 1421,
         "h_index": 20,
         "recent_papers": 5,
-        "recent_citations": 524
+        "recent_citations": 527
       }
     },
     {
@@ -87391,10 +87472,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 3624,
+        "citations": 3639,
         "h_index": 32,
         "recent_papers": 18,
-        "recent_citations": 1410
+        "recent_citations": 1412
       }
     },
     {
@@ -87443,10 +87524,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1497,
+        "citations": 1506,
         "h_index": 20,
         "recent_papers": 18,
-        "recent_citations": 797
+        "recent_citations": 805
       }
     },
     {
@@ -87497,10 +87578,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 2873,
+        "citations": 2885,
         "h_index": 25,
         "recent_papers": 20,
-        "recent_citations": 840
+        "recent_citations": 842
       }
     },
     {
@@ -87550,10 +87631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 956,
+        "citations": 958,
         "h_index": 17,
         "recent_papers": 5,
-        "recent_citations": 321
+        "recent_citations": 323
       }
     },
     {
@@ -87604,10 +87685,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 610,
+        "citations": 612,
         "h_index": 13,
         "recent_papers": 7,
-        "recent_citations": 158
+        "recent_citations": 159
       }
     },
     {
@@ -87659,10 +87740,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1680,
+        "citations": 1693,
         "h_index": 16,
         "recent_papers": 8,
-        "recent_citations": 1011
+        "recent_citations": 1023
       }
     },
     {
@@ -87713,10 +87794,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1316,
+        "citations": 1333,
         "h_index": 19,
         "recent_papers": 4,
-        "recent_citations": 770
+        "recent_citations": 783
       }
     },
     {
@@ -87764,10 +87845,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 1307,
+        "citations": 1317,
         "h_index": 18,
         "recent_papers": 6,
-        "recent_citations": 480
+        "recent_citations": 484
       }
     },
     {
@@ -87819,10 +87900,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 4180,
+        "citations": 4202,
         "h_index": 38,
         "recent_papers": 30,
-        "recent_citations": 2349
+        "recent_citations": 2368
       }
     },
     {
@@ -87875,10 +87956,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 3944,
+        "citations": 3960,
         "h_index": 25,
         "recent_papers": 8,
-        "recent_citations": 2140
+        "recent_citations": 2153
       }
     },
     {
@@ -87977,7 +88058,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 1046,
+        "citations": 1049,
         "h_index": 16,
         "recent_papers": 3,
         "recent_citations": 282
@@ -88029,10 +88110,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 658,
+        "citations": 661,
         "h_index": 16,
         "recent_papers": 3,
-        "recent_citations": 317
+        "recent_citations": 320
       }
     },
     {
@@ -88129,10 +88210,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 512,
+        "citations": 513,
         "h_index": 9,
         "recent_papers": 12,
-        "recent_citations": 312
+        "recent_citations": 313
       }
     },
     {
@@ -88183,10 +88264,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 221,
+        "citations": 223,
         "h_index": 9,
         "recent_papers": 3,
-        "recent_citations": 115
+        "recent_citations": 117
       }
     },
     {
@@ -88233,10 +88314,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 241,
+        "citations": 242,
         "h_index": 7,
         "recent_papers": 12,
-        "recent_citations": 184
+        "recent_citations": 185
       }
     },
     {
@@ -88337,10 +88418,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 11,
-        "citations": 158,
+        "citations": 161,
         "h_index": 5,
         "recent_papers": 0,
-        "recent_citations": 106
+        "recent_citations": 109
       }
     },
     {
@@ -88387,10 +88468,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 146,
+        "citations": 147,
         "h_index": 6,
         "recent_papers": 5,
-        "recent_citations": 135
+        "recent_citations": 136
       }
     },
     {
@@ -88436,7 +88517,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 8,
-        "citations": 199,
+        "citations": 201,
         "h_index": 7,
         "recent_papers": 4,
         "recent_citations": 62
@@ -88640,10 +88721,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 2301,
+        "citations": 2330,
         "h_index": 24,
         "recent_papers": 8,
-        "recent_citations": 1023
+        "recent_citations": 1051
       }
     },
     {
@@ -88693,10 +88774,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1020,
+        "citations": 1027,
         "h_index": 19,
         "recent_papers": 14,
-        "recent_citations": 543
+        "recent_citations": 547
       }
     },
     {
@@ -88742,10 +88823,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 1332,
+        "citations": 1340,
         "h_index": 17,
         "recent_papers": 10,
-        "recent_citations": 577
+        "recent_citations": 583
       }
     },
     {
@@ -88798,7 +88879,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1097,
+        "citations": 1099,
         "h_index": 18,
         "recent_papers": 11,
         "recent_citations": 339
@@ -88849,10 +88930,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 526,
+        "citations": 527,
         "h_index": 13,
         "recent_papers": 6,
-        "recent_citations": 161
+        "recent_citations": 162
       }
     },
     {
@@ -88949,10 +89030,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 297,
+        "citations": 301,
         "h_index": 11,
         "recent_papers": 22,
-        "recent_citations": 274
+        "recent_citations": 278
       }
     },
     {
@@ -89002,10 +89083,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 667,
+        "citations": 672,
         "h_index": 15,
         "recent_papers": 10,
-        "recent_citations": 587
+        "recent_citations": 591
       }
     },
     {
@@ -89052,10 +89133,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 168,
+        "citations": 169,
         "h_index": 9,
         "recent_papers": 4,
-        "recent_citations": 105
+        "recent_citations": 106
       }
     },
     {
@@ -89106,10 +89187,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 570,
+        "citations": 573,
         "h_index": 10,
         "recent_papers": 1,
-        "recent_citations": 399
+        "recent_citations": 401
       }
     },
     {
@@ -89158,7 +89239,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 651,
+        "citations": 654,
         "h_index": 12,
         "recent_papers": 4,
         "recent_citations": 301
@@ -89260,10 +89341,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 344,
+        "citations": 346,
         "h_index": 9,
         "recent_papers": 10,
-        "recent_citations": 160
+        "recent_citations": 162
       }
     },
     {
@@ -89312,10 +89393,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 344,
+        "citations": 347,
         "h_index": 8,
         "recent_papers": 3,
-        "recent_citations": 289
+        "recent_citations": 292
       }
     },
     {
@@ -89471,10 +89552,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 8,
-        "citations": 134,
+        "citations": 135,
         "h_index": 5,
         "recent_papers": 3,
-        "recent_citations": 91
+        "recent_citations": 92
       }
     },
     {
@@ -89522,10 +89603,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 11,
-        "citations": 93,
+        "citations": 94,
         "h_index": 6,
         "recent_papers": 3,
-        "recent_citations": 48
+        "recent_citations": 49
       }
     },
     {
@@ -89575,10 +89656,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 8,
-        "citations": 149,
+        "citations": 150,
         "h_index": 6,
         "recent_papers": 4,
-        "recent_citations": 128
+        "recent_citations": 129
       }
     },
     {
@@ -89599,12 +89680,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "CCR4 antagonist",
         "network pharmacology",
+        "disease-modifying osteoarthritis drugs",
         "pembrolizumab",
         "Osteoarthritis",
         "extracellular matrix metabolism",
         "subchondral bone remodeling",
-        "metastatic solid tumors",
-        "monoiodoacetate-induced osteoarthritis"
+        "metastatic solid tumors"
       ],
       "techniques": [],
       "department": "",
@@ -89622,11 +89703,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 5,
-        "citations": 142,
-        "h_index": 6,
-        "recent_papers": 4,
-        "recent_citations": 133
+        "papers": 6,
+        "citations": 144,
+        "h_index": 7,
+        "recent_papers": 5,
+        "recent_citations": 135
       }
     },
     {
@@ -89678,10 +89759,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 2436,
+        "citations": 2451,
         "h_index": 26,
         "recent_papers": 9,
-        "recent_citations": 637
+        "recent_citations": 644
       }
     },
     {
@@ -89727,10 +89808,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 294,
+        "citations": 297,
         "h_index": 9,
         "recent_papers": 3,
-        "recent_citations": 179
+        "recent_citations": 181
       }
     },
     {
@@ -89778,10 +89859,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 100,
+        "citations": 101,
         "h_index": 5,
         "recent_papers": 10,
-        "recent_citations": 100
+        "recent_citations": 101
       }
     },
     {
@@ -89829,10 +89910,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 1476,
+        "citations": 1482,
         "h_index": 11,
         "recent_papers": 2,
-        "recent_citations": 550
+        "recent_citations": 556
       }
     },
     {
@@ -89878,10 +89959,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 122,
+        "citations": 123,
         "h_index": 5,
         "recent_papers": 2,
-        "recent_citations": 97
+        "recent_citations": 98
       }
     },
     {
@@ -89978,10 +90059,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 684,
+        "citations": 688,
         "h_index": 10,
         "recent_papers": 1,
-        "recent_citations": 94
+        "recent_citations": 96
       }
     },
     {
@@ -90031,10 +90112,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 2658,
+        "citations": 2666,
         "h_index": 24,
         "recent_papers": 10,
-        "recent_citations": 745
+        "recent_citations": 750
       }
     },
     {
@@ -90055,8 +90136,8 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Immunoconjugates",
         "Mucin-1",
-        "topoisomerase I inhibitor",
         "KRAS-mutant tumors",
+        "topoisomerase I inhibitor",
         "MUC1",
         "CLL-1",
         "CLEC12A",
@@ -90083,10 +90164,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1174,
+        "citations": 1180,
         "h_index": 17,
         "recent_papers": 10,
-        "recent_citations": 337
+        "recent_citations": 340
       }
     },
     {
@@ -90137,10 +90218,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 4808,
+        "citations": 4829,
         "h_index": 21,
         "recent_papers": 2,
-        "recent_citations": 605
+        "recent_citations": 609
       }
     },
     {
@@ -90188,10 +90269,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 253,
+        "citations": 255,
         "h_index": 8,
         "recent_papers": 4,
-        "recent_citations": 177
+        "recent_citations": 179
       }
     },
     {
@@ -90238,10 +90319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 440,
+        "citations": 444,
         "h_index": 8,
         "recent_papers": 5,
-        "recent_citations": 165
+        "recent_citations": 169
       }
     },
     {
@@ -90294,10 +90375,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 162,
-        "citations": 13509,
+        "citations": 13561,
         "h_index": 51,
         "recent_papers": 5,
-        "recent_citations": 5342
+        "recent_citations": 5369
       }
     },
     {
@@ -90348,10 +90429,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 2931,
+        "citations": 2944,
         "h_index": 23,
         "recent_papers": 11,
-        "recent_citations": 967
+        "recent_citations": 974
       }
     },
     {
@@ -90401,10 +90482,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 2920,
+        "citations": 2932,
         "h_index": 18,
         "recent_papers": 5,
-        "recent_citations": 1692
+        "recent_citations": 1699
       }
     },
     {
@@ -90453,10 +90534,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 3202,
+        "citations": 3222,
         "h_index": 14,
         "recent_papers": 9,
-        "recent_citations": 2767
+        "recent_citations": 2785
       }
     },
     {
@@ -90551,7 +90632,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1271,
+        "citations": 1272,
         "h_index": 20,
         "recent_papers": 3,
         "recent_citations": 706
@@ -90602,10 +90683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 654,
+        "citations": 660,
         "h_index": 15,
         "recent_papers": 10,
-        "recent_citations": 495
+        "recent_citations": 500
       }
     },
     {
@@ -90650,10 +90731,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 213,
+        "citations": 216,
         "h_index": 7,
         "recent_papers": 2,
-        "recent_citations": 39
+        "recent_citations": 40
       }
     },
     {
@@ -90698,10 +90779,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 551,
+        "citations": 552,
         "h_index": 12,
         "recent_papers": 2,
-        "recent_citations": 86
+        "recent_citations": 87
       }
     },
     {
@@ -90749,10 +90830,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 232,
+        "citations": 233,
         "h_index": 9,
         "recent_papers": 6,
-        "recent_citations": 190
+        "recent_citations": 191
       }
     },
     {
@@ -90800,10 +90881,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 318,
+        "citations": 321,
         "h_index": 9,
         "recent_papers": 5,
-        "recent_citations": 196
+        "recent_citations": 199
       }
     },
     {
@@ -90903,10 +90984,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 2017,
+        "citations": 2019,
         "h_index": 19,
         "recent_papers": 0,
-        "recent_citations": 974
+        "recent_citations": 976
       }
     },
     {
@@ -90991,10 +91072,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 1940,
+        "citations": 1947,
         "h_index": 25,
         "recent_papers": 28,
-        "recent_citations": 660
+        "recent_citations": 663
       }
     },
     {
@@ -91046,10 +91127,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 397,
-        "citations": 14643,
+        "citations": 14695,
         "h_index": 63,
         "recent_papers": 50,
-        "recent_citations": 4590
+        "recent_citations": 4625
       }
     },
     {
@@ -91101,10 +91182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 339,
-        "citations": 10130,
+        "citations": 10230,
         "h_index": 38,
         "recent_papers": 96,
-        "recent_citations": 7996
+        "recent_citations": 8095
       }
     },
     {
@@ -91155,10 +91236,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 278,
-        "citations": 6452,
+        "citations": 6478,
         "h_index": 44,
         "recent_papers": 77,
-        "recent_citations": 3706
+        "recent_citations": 3722
       }
     },
     {
@@ -91209,10 +91290,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 262,
-        "citations": 2711,
+        "citations": 2728,
         "h_index": 30,
         "recent_papers": 65,
-        "recent_citations": 1576
+        "recent_citations": 1590
       }
     },
     {
@@ -91234,8 +91315,8 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Cholangiopancreatography, Endoscopic Retrograde",
         "endoscopic retrograde cholangiopancreatography",
-        "cholestasis",
         "post-ERCP pancreatitis",
+        "cholestasis",
         "endobiliary radiofrequency ablation",
         "choledocholithiasis",
         "Sphincterotomy, Endoscopic",
@@ -91264,10 +91345,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 3933,
+        "citations": 3945,
         "h_index": 32,
         "recent_papers": 39,
-        "recent_citations": 1618
+        "recent_citations": 1630
       }
     },
     {
@@ -91319,10 +91400,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 4857,
+        "citations": 4875,
         "h_index": 31,
         "recent_papers": 60,
-        "recent_citations": 1949
+        "recent_citations": 1959
       }
     },
     {
@@ -91373,10 +91454,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 182,
-        "citations": 5412,
+        "citations": 5439,
         "h_index": 40,
         "recent_papers": 36,
-        "recent_citations": 2204
+        "recent_citations": 2222
       }
     },
     {
@@ -91428,10 +91509,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 257,
-        "citations": 4199,
-        "h_index": 36,
+        "citations": 4210,
+        "h_index": 37,
         "recent_papers": 9,
-        "recent_citations": 884
+        "recent_citations": 891
       }
     },
     {
@@ -91483,10 +91564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 232,
-        "citations": 3526,
+        "citations": 3552,
         "h_index": 33,
         "recent_papers": 28,
-        "recent_citations": 1441
+        "recent_citations": 1456
       }
     },
     {
@@ -91509,9 +91590,9 @@ window.KOREA_BIO_MAP = {
         "COVID-19",
         "Influenza, Human",
         "Vaccination",
-        "infection control",
         "Post-Acute COVID-19 Syndrome",
         "COVID-19 pandemic",
+        "infection control",
         "long-term care facilities",
         "SARS-CoV-2"
       ],
@@ -91538,10 +91619,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 205,
-        "citations": 4702,
+        "citations": 4728,
         "h_index": 36,
         "recent_papers": 71,
-        "recent_citations": 2640
+        "recent_citations": 2662
       }
     },
     {
@@ -91593,10 +91674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 181,
-        "citations": 4275,
+        "citations": 4283,
         "h_index": 35,
         "recent_papers": 14,
-        "recent_citations": 1502
+        "recent_citations": 1508
       }
     },
     {
@@ -91646,10 +91727,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 4439,
+        "citations": 4473,
         "h_index": 37,
         "recent_papers": 73,
-        "recent_citations": 3569
+        "recent_citations": 3602
       }
     },
     {
@@ -91699,10 +91780,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 2601,
+        "citations": 2614,
         "h_index": 29,
         "recent_papers": 16,
-        "recent_citations": 1040
+        "recent_citations": 1048
       }
     },
     {
@@ -91754,10 +91835,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 2755,
+        "citations": 2765,
         "h_index": 29,
         "recent_papers": 19,
-        "recent_citations": 900
+        "recent_citations": 907
       }
     },
     {
@@ -91808,10 +91889,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 5367,
+        "citations": 5380,
         "h_index": 39,
         "recent_papers": 27,
-        "recent_citations": 3008
+        "recent_citations": 3019
       }
     },
     {
@@ -91862,10 +91943,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 2700,
+        "citations": 2701,
         "h_index": 29,
         "recent_papers": 16,
-        "recent_citations": 778
+        "recent_citations": 779
       }
     },
     {
@@ -91917,10 +91998,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 157,
-        "citations": 2507,
+        "citations": 2524,
         "h_index": 30,
         "recent_papers": 30,
-        "recent_citations": 1247
+        "recent_citations": 1261
       }
     },
     {
@@ -91943,9 +92024,9 @@ window.KOREA_BIO_MAP = {
         "allergic rhinitis",
         "food allergy",
         "children",
-        "anaphylaxis",
         "wheat allergy",
         "Asthma",
+        "anaphylaxis",
         "oral food challenge",
         "Korean children"
       ],
@@ -91970,10 +92051,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 2480,
+        "citations": 2487,
         "h_index": 29,
         "recent_papers": 27,
-        "recent_citations": 1231
+        "recent_citations": 1237
       }
     },
     {
@@ -92023,10 +92104,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 152,
-        "citations": 3017,
-        "h_index": 27,
+        "citations": 3036,
+        "h_index": 28,
         "recent_papers": 23,
-        "recent_citations": 1364
+        "recent_citations": 1380
       }
     },
     {
@@ -92077,10 +92158,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 3133,
+        "citations": 3140,
         "h_index": 33,
         "recent_papers": 26,
-        "recent_citations": 1466
+        "recent_citations": 1470
       }
     },
     {
@@ -92128,10 +92209,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 2593,
+        "citations": 2617,
         "h_index": 27,
         "recent_papers": 15,
-        "recent_citations": 1157
+        "recent_citations": 1177
       }
     },
     {
@@ -92183,10 +92264,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 6908,
+        "citations": 6936,
         "h_index": 39,
         "recent_papers": 35,
-        "recent_citations": 2810
+        "recent_citations": 2832
       }
     },
     {
@@ -92237,10 +92318,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 7136,
+        "citations": 7171,
         "h_index": 47,
         "recent_papers": 21,
-        "recent_citations": 2831
+        "recent_citations": 2855
       }
     },
     {
@@ -92291,10 +92372,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 3275,
+        "citations": 3291,
         "h_index": 30,
         "recent_papers": 25,
-        "recent_citations": 1716
+        "recent_citations": 1730
       }
     },
     {
@@ -92344,10 +92425,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 1874,
+        "citations": 1886,
         "h_index": 22,
         "recent_papers": 17,
-        "recent_citations": 961
+        "recent_citations": 971
       }
     },
     {
@@ -92396,10 +92477,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 135,
-        "citations": 2444,
+        "citations": 2454,
         "h_index": 27,
         "recent_papers": 30,
-        "recent_citations": 1781
+        "recent_citations": 1789
       }
     },
     {
@@ -92451,10 +92532,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 1939,
+        "citations": 1944,
         "h_index": 25,
         "recent_papers": 24,
-        "recent_citations": 768
+        "recent_citations": 773
       }
     },
     {
@@ -92505,10 +92586,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2853,
+        "citations": 2869,
         "h_index": 27,
         "recent_papers": 18,
-        "recent_citations": 1252
+        "recent_citations": 1264
       }
     },
     {
@@ -92557,10 +92638,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 1830,
+        "citations": 1839,
         "h_index": 23,
         "recent_papers": 56,
-        "recent_citations": 1424
+        "recent_citations": 1432
       }
     },
     {
@@ -92611,10 +92692,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 3277,
+        "citations": 3289,
         "h_index": 32,
         "recent_papers": 35,
-        "recent_citations": 1956
+        "recent_citations": 1965
       }
     },
     {
@@ -92698,10 +92779,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 4923,
+        "citations": 4935,
         "h_index": 41,
         "recent_papers": 22,
-        "recent_citations": 1722
+        "recent_citations": 1729
       }
     },
     {
@@ -92753,10 +92834,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 143,
-        "citations": 2847,
+        "citations": 2854,
         "h_index": 31,
         "recent_papers": 7,
-        "recent_citations": 1116
+        "recent_citations": 1121
       }
     },
     {
@@ -92809,10 +92890,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 2961,
+        "citations": 2969,
         "h_index": 30,
         "recent_papers": 11,
-        "recent_citations": 832
+        "recent_citations": 837
       }
     },
     {
@@ -92863,10 +92944,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 1874,
+        "citations": 1885,
         "h_index": 24,
         "recent_papers": 18,
-        "recent_citations": 745
+        "recent_citations": 753
       }
     },
     {
@@ -92917,10 +92998,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 4804,
+        "citations": 4823,
         "h_index": 41,
         "recent_papers": 25,
-        "recent_citations": 2770
+        "recent_citations": 2784
       }
     },
     {
@@ -92971,10 +93052,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 3719,
+        "citations": 3734,
         "h_index": 35,
         "recent_papers": 12,
-        "recent_citations": 1095
+        "recent_citations": 1103
       }
     },
     {
@@ -93025,10 +93106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 5044,
+        "citations": 5063,
         "h_index": 43,
         "recent_papers": 12,
-        "recent_citations": 1404
+        "recent_citations": 1410
       }
     },
     {
@@ -93080,10 +93161,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 6606,
+        "citations": 6621,
         "h_index": 45,
         "recent_papers": 13,
-        "recent_citations": 3543
+        "recent_citations": 3556
       }
     },
     {
@@ -93135,10 +93216,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 122,
-        "citations": 1616,
+        "citations": 1627,
         "h_index": 19,
         "recent_papers": 30,
-        "recent_citations": 790
+        "recent_citations": 797
       }
     },
     {
@@ -93189,10 +93270,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 6816,
+        "citations": 6845,
         "h_index": 44,
         "recent_papers": 14,
-        "recent_citations": 2297
+        "recent_citations": 2314
       }
     },
     {
@@ -93240,10 +93321,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 1524,
+        "citations": 1533,
         "h_index": 19,
         "recent_papers": 1,
-        "recent_citations": 483
+        "recent_citations": 489
       }
     },
     {
@@ -93291,10 +93372,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 3304,
-        "h_index": 30,
+        "citations": 3316,
+        "h_index": 31,
         "recent_papers": 28,
-        "recent_citations": 1209
+        "recent_citations": 1217
       }
     },
     {
@@ -93346,10 +93427,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 2050,
+        "citations": 2064,
         "h_index": 28,
         "recent_papers": 28,
-        "recent_citations": 1088
+        "recent_citations": 1099
       }
     },
     {
@@ -93398,10 +93479,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 2499,
+        "citations": 2510,
         "h_index": 29,
         "recent_papers": 15,
-        "recent_citations": 1168
+        "recent_citations": 1175
       }
     },
     {
@@ -93451,10 +93532,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 1561,
+        "citations": 1563,
         "h_index": 24,
         "recent_papers": 15,
-        "recent_citations": 714
+        "recent_citations": 715
       }
     },
     {
@@ -93505,10 +93586,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 5526,
+        "citations": 5547,
         "h_index": 37,
         "recent_papers": 7,
-        "recent_citations": 1578
+        "recent_citations": 1587
       }
     },
     {
@@ -93556,10 +93637,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 3054,
+        "citations": 3070,
         "h_index": 29,
         "recent_papers": 29,
-        "recent_citations": 1507
+        "recent_citations": 1520
       }
     },
     {
@@ -93609,10 +93690,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 3405,
+        "citations": 3446,
         "h_index": 24,
         "recent_papers": 24,
-        "recent_citations": 2675
+        "recent_citations": 2714
       }
     },
     {
@@ -93661,10 +93742,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 1248,
+        "citations": 1255,
         "h_index": 19,
         "recent_papers": 10,
-        "recent_citations": 438
+        "recent_citations": 444
       }
     },
     {
@@ -93714,10 +93795,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 1429,
+        "citations": 1430,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 451
+        "recent_citations": 452
       }
     },
     {
@@ -93765,10 +93846,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 800,
+        "citations": 803,
         "h_index": 16,
         "recent_papers": 18,
-        "recent_citations": 431
+        "recent_citations": 432
       }
     },
     {
@@ -93818,10 +93899,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 1831,
+        "citations": 1836,
         "h_index": 25,
         "recent_papers": 17,
-        "recent_citations": 890
+        "recent_citations": 894
       }
     },
     {
@@ -93872,10 +93953,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 2998,
+        "citations": 3004,
         "h_index": 31,
         "recent_papers": 41,
-        "recent_citations": 1889
+        "recent_citations": 1893
       }
     },
     {
@@ -93924,10 +94005,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 4584,
-        "h_index": 32,
+        "citations": 4594,
+        "h_index": 33,
         "recent_papers": 8,
-        "recent_citations": 1576
+        "recent_citations": 1583
       }
     },
     {
@@ -93975,10 +94056,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 2028,
+        "citations": 2037,
         "h_index": 20,
         "recent_papers": 5,
-        "recent_citations": 648
+        "recent_citations": 654
       }
     },
     {
@@ -94029,10 +94110,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 5539,
+        "citations": 5556,
         "h_index": 44,
         "recent_papers": 17,
-        "recent_citations": 1441
+        "recent_citations": 1446
       }
     },
     {
@@ -94079,10 +94160,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 2363,
-        "h_index": 25,
+        "citations": 2369,
+        "h_index": 26,
         "recent_papers": 21,
-        "recent_citations": 1158
+        "recent_citations": 1164
       }
     },
     {
@@ -94133,10 +94214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2172,
+        "citations": 2175,
         "h_index": 28,
         "recent_papers": 15,
-        "recent_citations": 1064
+        "recent_citations": 1066
       }
     },
     {
@@ -94187,10 +94268,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 5165,
+        "citations": 5192,
         "h_index": 25,
         "recent_papers": 45,
-        "recent_citations": 2749
+        "recent_citations": 2773
       }
     },
     {
@@ -94238,10 +94319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 275,
-        "citations": 3981,
+        "citations": 3992,
         "h_index": 33,
         "recent_papers": 22,
-        "recent_citations": 1263
+        "recent_citations": 1271
       }
     },
     {
@@ -94293,10 +94374,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 220,
-        "citations": 4781,
+        "citations": 4799,
         "h_index": 34,
         "recent_papers": 31,
-        "recent_citations": 2545
+        "recent_citations": 2561
       }
     },
     {
@@ -94345,10 +94426,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 195,
-        "citations": 8308,
+        "citations": 8342,
         "h_index": 51,
         "recent_papers": 33,
-        "recent_citations": 4273
+        "recent_citations": 4302
       }
     },
     {
@@ -94399,10 +94480,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 7063,
+        "citations": 7083,
         "h_index": 52,
         "recent_papers": 11,
-        "recent_citations": 2233
+        "recent_citations": 2245
       }
     },
     {
@@ -94453,10 +94534,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 185,
-        "citations": 7841,
+        "citations": 7864,
         "h_index": 47,
         "recent_papers": 43,
-        "recent_citations": 2948
+        "recent_citations": 2961
       }
     },
     {
@@ -94508,10 +94589,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 4790,
+        "citations": 4811,
         "h_index": 38,
         "recent_papers": 15,
-        "recent_citations": 1091
+        "recent_citations": 1102
       }
     },
     {
@@ -94562,10 +94643,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 3740,
-        "h_index": 33,
+        "citations": 3749,
+        "h_index": 34,
         "recent_papers": 13,
-        "recent_citations": 1346
+        "recent_citations": 1352
       }
     },
     {
@@ -94617,10 +94698,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 3610,
+        "citations": 3619,
         "h_index": 34,
         "recent_papers": 41,
-        "recent_citations": 2049
+        "recent_citations": 2056
       }
     },
     {
@@ -94669,10 +94750,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 2485,
+        "citations": 2494,
         "h_index": 26,
         "recent_papers": 23,
-        "recent_citations": 1232
+        "recent_citations": 1240
       }
     },
     {
@@ -94724,10 +94805,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 3474,
+        "citations": 3493,
         "h_index": 34,
         "recent_papers": 13,
-        "recent_citations": 1432
+        "recent_citations": 1447
       }
     },
     {
@@ -94749,8 +94830,8 @@ window.KOREA_BIO_MAP = {
         "cultured meat",
         "plant-based meat",
         "growth performance",
-        "skeletal muscle satellite cells",
         "indole",
+        "skeletal muscle satellite cells",
         "deoxynivalenol",
         "Meat Substitutes",
         "Hanwoo cattle"
@@ -94778,10 +94859,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 3927,
+        "citations": 3957,
         "h_index": 34,
         "recent_papers": 39,
-        "recent_citations": 3149
+        "recent_citations": 3177
       }
     },
     {
@@ -94801,8 +94882,8 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "hydroxy fatty acids",
-        "triglyceride synthesis",
         "Seeds",
+        "triglyceride synthesis",
         "seed oil content",
         "Camelina sativa",
         "FAD2",
@@ -94832,10 +94913,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 5136,
-        "h_index": 37,
+        "citations": 5159,
+        "h_index": 38,
         "recent_papers": 24,
-        "recent_citations": 2817
+        "recent_citations": 2839
       }
     },
     {
@@ -94883,10 +94964,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 3369,
+        "citations": 3389,
         "h_index": 27,
         "recent_papers": 18,
-        "recent_citations": 1401
+        "recent_citations": 1416
       }
     },
     {
@@ -94938,10 +95019,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 2803,
+        "citations": 2820,
         "h_index": 31,
         "recent_papers": 48,
-        "recent_citations": 1784
+        "recent_citations": 1801
       }
     },
     {
@@ -94961,9 +95042,9 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "Caco-2 Cells",
+        "in vitro digestion",
         "transepithelial electrical resistance",
         "Intestinal Absorption",
-        "in vitro digestion",
         "bioaccessibility",
         "efflux ratio",
         "green tea extract",
@@ -94991,11 +95072,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 124,
-        "citations": 2725,
+        "papers": 125,
+        "citations": 2744,
         "h_index": 27,
-        "recent_papers": 31,
-        "recent_citations": 1329
+        "recent_papers": 32,
+        "recent_citations": 1342
       }
     },
     {
@@ -95046,10 +95127,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 4828,
+        "citations": 4853,
         "h_index": 30,
         "recent_papers": 31,
-        "recent_citations": 2577
+        "recent_citations": 2601
       }
     },
     {
@@ -95100,10 +95181,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 3644,
+        "citations": 3651,
         "h_index": 36,
         "recent_papers": 14,
-        "recent_citations": 1088
+        "recent_citations": 1092
       }
     },
     {
@@ -95150,10 +95231,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 721,
+        "citations": 725,
         "h_index": 15,
         "recent_papers": 9,
-        "recent_citations": 469
+        "recent_citations": 472
       }
     },
     {
@@ -95204,10 +95285,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 4313,
+        "citations": 4334,
         "h_index": 37,
         "recent_papers": 13,
-        "recent_citations": 1325
+        "recent_citations": 1334
       }
     },
     {
@@ -95259,10 +95340,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 3970,
+        "citations": 3983,
         "h_index": 33,
         "recent_papers": 13,
-        "recent_citations": 1207
+        "recent_citations": 1211
       }
     },
     {
@@ -95313,10 +95394,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 5435,
+        "citations": 5460,
         "h_index": 40,
         "recent_papers": 18,
-        "recent_citations": 1236
+        "recent_citations": 1247
       }
     },
     {
@@ -95368,10 +95449,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 3304,
+        "citations": 3314,
         "h_index": 33,
         "recent_papers": 16,
-        "recent_citations": 1153
+        "recent_citations": 1159
       }
     },
     {
@@ -95394,8 +95475,8 @@ window.KOREA_BIO_MAP = {
         "gene-gene interaction",
         "epistasis",
         "Carcinoma, Pancreatic Ductal",
-        "Cox proportional hazards model",
         "Pancreatic Neoplasms",
+        "Cox proportional hazards model",
         "martingale residuals",
         "pancreatic ductal adenocarcinoma"
       ],
@@ -95422,10 +95503,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 2132,
+        "citations": 2138,
         "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 846
+        "recent_citations": 848
       }
     },
     {
@@ -95531,10 +95612,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 2523,
+        "citations": 2532,
         "h_index": 30,
         "recent_papers": 8,
-        "recent_citations": 627
+        "recent_citations": 631
       }
     },
     {
@@ -95582,10 +95663,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 2186,
+        "citations": 2191,
         "h_index": 28,
         "recent_papers": 19,
-        "recent_citations": 1306
+        "recent_citations": 1310
       }
     },
     {
@@ -95632,10 +95713,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 2442,
+        "citations": 2450,
         "h_index": 18,
         "recent_papers": 18,
-        "recent_citations": 702
+        "recent_citations": 708
       }
     },
     {
@@ -95686,10 +95767,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 6483,
+        "citations": 6510,
         "h_index": 29,
         "recent_papers": 16,
-        "recent_citations": 1786
+        "recent_citations": 1797
       }
     },
     {
@@ -95740,10 +95821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 4208,
+        "citations": 4228,
         "h_index": 38,
         "recent_papers": 17,
-        "recent_citations": 2521
+        "recent_citations": 2539
       }
     },
     {
@@ -95794,10 +95875,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 5263,
+        "citations": 5279,
         "h_index": 28,
         "recent_papers": 12,
-        "recent_citations": 706
+        "recent_citations": 711
       }
     },
     {
@@ -95846,10 +95927,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 4547,
+        "citations": 4580,
         "h_index": 37,
         "recent_papers": 6,
-        "recent_citations": 1441
+        "recent_citations": 1466
       }
     },
     {
@@ -95899,10 +95980,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 1838,
+        "citations": 1848,
         "h_index": 27,
         "recent_papers": 24,
-        "recent_citations": 1320
+        "recent_citations": 1330
       }
     },
     {
@@ -95949,10 +96030,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1933,
+        "citations": 1941,
         "h_index": 25,
         "recent_papers": 25,
-        "recent_citations": 1094
+        "recent_citations": 1102
       }
     },
     {
@@ -96001,10 +96082,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1697,
+        "citations": 1709,
         "h_index": 21,
         "recent_papers": 9,
-        "recent_citations": 1325
+        "recent_citations": 1335
       }
     },
     {
@@ -96052,10 +96133,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1339,
+        "citations": 1342,
         "h_index": 16,
         "recent_papers": 20,
-        "recent_citations": 810
+        "recent_citations": 813
       }
     },
     {
@@ -96106,10 +96187,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 417,
-        "citations": 10615,
+        "citations": 10655,
         "h_index": 52,
         "recent_papers": 87,
-        "recent_citations": 5508
+        "recent_citations": 5536
       }
     },
     {
@@ -96159,10 +96240,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 239,
-        "citations": 1419,
+        "citations": 1424,
         "h_index": 16,
         "recent_papers": 20,
-        "recent_citations": 678
+        "recent_citations": 681
       }
     },
     {
@@ -96214,10 +96295,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 2922,
+        "citations": 2940,
         "h_index": 27,
         "recent_papers": 60,
-        "recent_citations": 1736
+        "recent_citations": 1752
       }
     },
     {
@@ -96267,11 +96348,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 187,
-        "citations": 4886,
+        "papers": 188,
+        "citations": 4901,
         "h_index": 33,
-        "recent_papers": 107,
-        "recent_citations": 2902
+        "recent_papers": 108,
+        "recent_citations": 2915
       }
     },
     {
@@ -96328,7 +96409,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.funnanolab.org/current-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-9579-9414",
       "retired": false,
@@ -96344,10 +96425,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 2926,
+        "citations": 2934,
         "h_index": 30,
         "recent_papers": 31,
-        "recent_citations": 1468
+        "recent_citations": 1474
       }
     },
     {
@@ -96395,10 +96476,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 2014,
+        "citations": 2023,
         "h_index": 23,
         "recent_papers": 28,
-        "recent_citations": 841
+        "recent_citations": 845
       }
     },
     {
@@ -96445,10 +96526,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 137,
-        "citations": 2197,
+        "citations": 2204,
         "h_index": 28,
         "recent_papers": 41,
-        "recent_citations": 1215
+        "recent_citations": 1217
       }
     },
     {
@@ -96500,10 +96581,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 2760,
+        "citations": 2769,
         "h_index": 27,
         "recent_papers": 11,
-        "recent_citations": 717
+        "recent_citations": 719
       }
     },
     {
@@ -96552,10 +96633,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 2388,
+        "citations": 2400,
         "h_index": 27,
         "recent_papers": 32,
-        "recent_citations": 1120
+        "recent_citations": 1126
       }
     },
     {
@@ -96606,10 +96687,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 5568,
+        "citations": 5577,
         "h_index": 42,
         "recent_papers": 29,
-        "recent_citations": 3155
+        "recent_citations": 3159
       }
     },
     {
@@ -96660,10 +96741,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 2785,
+        "citations": 2793,
         "h_index": 30,
         "recent_papers": 22,
-        "recent_citations": 1216
+        "recent_citations": 1222
       }
     },
     {
@@ -96714,10 +96795,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 5184,
+        "citations": 5199,
         "h_index": 37,
         "recent_papers": 21,
-        "recent_citations": 2368
+        "recent_citations": 2377
       }
     },
     {
@@ -96739,8 +96820,8 @@ window.KOREA_BIO_MAP = {
         "Peptides",
         "fusion peptide",
         "Gene Transfer Techniques",
-        "non-viral gene delivery",
         "MDA-MB-231 cells",
+        "non-viral gene delivery",
         "Triple Negative Breast Neoplasms",
         "cell-penetrating peptides",
         "citrate stabilization"
@@ -96768,10 +96849,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 2009,
+        "citations": 2013,
         "h_index": 24,
         "recent_papers": 11,
-        "recent_citations": 848
+        "recent_citations": 851
       }
     },
     {
@@ -96822,10 +96903,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 7956,
+        "citations": 7976,
         "h_index": 41,
         "recent_papers": 24,
-        "recent_citations": 4087
+        "recent_citations": 4102
       }
     },
     {
@@ -96874,10 +96955,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 5222,
+        "citations": 5259,
         "h_index": 22,
         "recent_papers": 40,
-        "recent_citations": 4118
+        "recent_citations": 4154
       }
     },
     {
@@ -96928,10 +97009,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1643,
+        "citations": 1657,
         "h_index": 18,
         "recent_papers": 12,
-        "recent_citations": 1108
+        "recent_citations": 1122
       }
     },
     {
@@ -96982,10 +97063,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 2054,
+        "citations": 2058,
         "h_index": 24,
         "recent_papers": 38,
-        "recent_citations": 936
+        "recent_citations": 940
       }
     },
     {
@@ -97036,10 +97117,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 2447,
+        "citations": 2454,
         "h_index": 25,
         "recent_papers": 21,
-        "recent_citations": 1355
+        "recent_citations": 1360
       }
     },
     {
@@ -97090,10 +97171,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 2091,
+        "citations": 2093,
         "h_index": 26,
         "recent_papers": 26,
-        "recent_citations": 1491
+        "recent_citations": 1492
       }
     },
     {
@@ -97142,10 +97223,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1498,
+        "citations": 1505,
         "h_index": 22,
         "recent_papers": 4,
-        "recent_citations": 281
+        "recent_citations": 285
       }
     },
     {
@@ -97196,10 +97277,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 5195,
+        "citations": 5204,
         "h_index": 35,
         "recent_papers": 16,
-        "recent_citations": 2574
+        "recent_citations": 2581
       }
     },
     {
@@ -97247,10 +97328,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 648,
+        "citations": 650,
         "h_index": 14,
         "recent_papers": 23,
-        "recent_citations": 432
+        "recent_citations": 433
       }
     },
     {
@@ -97301,10 +97382,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 1721,
-        "h_index": 20,
+        "citations": 1738,
+        "h_index": 21,
         "recent_papers": 9,
-        "recent_citations": 926
+        "recent_citations": 939
       }
     },
     {
@@ -97354,10 +97435,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 3092,
+        "citations": 3128,
         "h_index": 28,
         "recent_papers": 23,
-        "recent_citations": 2178
+        "recent_citations": 2205
       }
     },
     {
@@ -97405,10 +97486,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 2795,
+        "citations": 2803,
         "h_index": 26,
         "recent_papers": 12,
-        "recent_citations": 1032
+        "recent_citations": 1036
       }
     },
     {
@@ -97459,10 +97540,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 1873,
+        "citations": 1885,
         "h_index": 22,
         "recent_papers": 12,
-        "recent_citations": 1450
+        "recent_citations": 1461
       }
     },
     {
@@ -97507,10 +97588,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1316,
+        "citations": 1321,
         "h_index": 17,
         "recent_papers": 10,
-        "recent_citations": 683
+        "recent_citations": 687
       }
     },
     {
@@ -97559,10 +97640,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 3416,
+        "citations": 3426,
         "h_index": 30,
         "recent_papers": 26,
-        "recent_citations": 1702
+        "recent_citations": 1708
       }
     },
     {
@@ -97613,10 +97694,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 2302,
+        "citations": 2313,
         "h_index": 24,
         "recent_papers": 13,
-        "recent_citations": 1094
+        "recent_citations": 1101
       }
     },
     {
@@ -97664,10 +97745,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2505,
+        "citations": 2516,
         "h_index": 20,
         "recent_papers": 37,
-        "recent_citations": 1657
+        "recent_citations": 1667
       }
     },
     {
@@ -97715,10 +97796,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1112,
+        "citations": 1115,
         "h_index": 18,
         "recent_papers": 16,
-        "recent_citations": 673
+        "recent_citations": 675
       }
     },
     {
@@ -97766,10 +97847,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 2088,
+        "citations": 2101,
         "h_index": 20,
         "recent_papers": 20,
-        "recent_citations": 820
+        "recent_citations": 827
       }
     },
     {
@@ -97820,10 +97901,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 994,
+        "citations": 997,
         "h_index": 17,
         "recent_papers": 26,
-        "recent_citations": 640
+        "recent_citations": 641
       }
     },
     {
@@ -97874,10 +97955,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 2234,
+        "citations": 2248,
         "h_index": 20,
         "recent_papers": 19,
-        "recent_citations": 1196
+        "recent_citations": 1205
       }
     },
     {
@@ -97928,10 +98009,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 3969,
+        "citations": 3982,
         "h_index": 30,
         "recent_papers": 25,
-        "recent_citations": 1494
+        "recent_citations": 1499
       }
     },
     {
@@ -97979,11 +98060,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 39,
-        "citations": 1414,
-        "h_index": 21,
-        "recent_papers": 15,
-        "recent_citations": 837
+        "papers": 40,
+        "citations": 1457,
+        "h_index": 22,
+        "recent_papers": 16,
+        "recent_citations": 878
       }
     },
     {
@@ -98034,10 +98115,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 2218,
+        "citations": 2223,
         "h_index": 26,
         "recent_papers": 5,
-        "recent_citations": 947
+        "recent_citations": 949
       }
     },
     {
@@ -98085,10 +98166,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 2169,
+        "citations": 2172,
         "h_index": 18,
         "recent_papers": 26,
-        "recent_citations": 1315
+        "recent_citations": 1317
       }
     },
     {
@@ -98138,10 +98219,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 1321,
+        "citations": 1326,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 970
+        "recent_citations": 974
       }
     },
     {
@@ -98192,10 +98273,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1008,
+        "citations": 1009,
         "h_index": 20,
         "recent_papers": 19,
-        "recent_citations": 768
+        "recent_citations": 769
       }
     },
     {
@@ -98247,10 +98328,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 3671,
+        "citations": 3685,
         "h_index": 30,
         "recent_papers": 8,
-        "recent_citations": 1314
+        "recent_citations": 1320
       }
     },
     {
@@ -98295,10 +98376,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 987,
+        "citations": 990,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 613
+        "recent_citations": 616
       }
     },
     {
@@ -98349,10 +98430,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1983,
+        "citations": 1992,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 1072
+        "recent_citations": 1077
       }
     },
     {
@@ -98400,7 +98481,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 527,
+        "citations": 528,
         "h_index": 13,
         "recent_papers": 8,
         "recent_citations": 268
@@ -98452,10 +98533,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 1094,
+        "citations": 1103,
         "h_index": 14,
         "recent_papers": 22,
-        "recent_citations": 732
+        "recent_citations": 740
       }
     },
     {
@@ -98537,10 +98618,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 482,
+        "citations": 485,
         "h_index": 12,
         "recent_papers": 14,
-        "recent_citations": 289
+        "recent_citations": 292
       }
     },
     {
@@ -98592,10 +98673,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 295,
-        "citations": 7735,
-        "h_index": 48,
+        "citations": 7767,
+        "h_index": 49,
         "recent_papers": 19,
-        "recent_citations": 2420
+        "recent_citations": 2439
       }
     },
     {
@@ -98646,10 +98727,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 200,
-        "citations": 6146,
+        "citations": 6166,
         "h_index": 40,
         "recent_papers": 25,
-        "recent_citations": 2043
+        "recent_citations": 2052
       }
     },
     {
@@ -98700,10 +98781,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 258,
-        "citations": 5595,
+        "citations": 5626,
         "h_index": 35,
         "recent_papers": 39,
-        "recent_citations": 3051
+        "recent_citations": 3074
       }
     },
     {
@@ -98752,10 +98833,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 2655,
+        "citations": 2663,
         "h_index": 26,
         "recent_papers": 21,
-        "recent_citations": 1687
+        "recent_citations": 1692
       }
     },
     {
@@ -98806,10 +98887,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 8641,
+        "citations": 8668,
         "h_index": 55,
         "recent_papers": 12,
-        "recent_citations": 2925
+        "recent_citations": 2944
       }
     },
     {
@@ -98860,10 +98941,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 6471,
-        "h_index": 47,
+        "citations": 6486,
+        "h_index": 48,
         "recent_papers": 13,
-        "recent_citations": 1658
+        "recent_citations": 1663
       }
     },
     {
@@ -98910,10 +98991,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 180,
-        "citations": 1328,
+        "citations": 1333,
         "h_index": 16,
         "recent_papers": 41,
-        "recent_citations": 528
+        "recent_citations": 532
       }
     },
     {
@@ -99002,7 +99083,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.kyobinkanglab.org/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3290-1017",
       "retired": false,
@@ -99018,10 +99099,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 34175,
+        "citations": 34366,
         "h_index": 31,
         "recent_papers": 35,
-        "recent_citations": 28530
+        "recent_citations": 28706
       }
     },
     {
@@ -99072,10 +99153,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 10435,
+        "citations": 10482,
         "h_index": 45,
         "recent_papers": 10,
-        "recent_citations": 4771
+        "recent_citations": 4803
       }
     },
     {
@@ -99126,10 +99207,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 3291,
+        "citations": 3299,
         "h_index": 27,
         "recent_papers": 13,
-        "recent_citations": 1484
+        "recent_citations": 1491
       }
     },
     {
@@ -99150,12 +99231,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "L-alpha-glycerylphosphorylcholine",
         "lipase-catalyzed esterification",
+        "Food Contamination",
         "immobilized lipase",
         "pinolenic acid",
         "Lipase",
         "red pepper powder",
-        "phospholipase A1",
-        "Plant Oils"
+        "phospholipase A1"
       ],
       "techniques": [
         "머신러닝·AI"
@@ -99176,10 +99257,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 2115,
+        "citations": 2124,
         "h_index": 23,
         "recent_papers": 32,
-        "recent_citations": 1096
+        "recent_citations": 1102
       }
     },
     {
@@ -99230,10 +99311,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 4379,
+        "citations": 4394,
         "h_index": 34,
         "recent_papers": 19,
-        "recent_citations": 1681
+        "recent_citations": 1690
       }
     },
     {
@@ -99284,10 +99365,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 2082,
+        "citations": 2088,
         "h_index": 26,
         "recent_papers": 17,
-        "recent_citations": 703
+        "recent_citations": 706
       }
     },
     {
@@ -99339,10 +99420,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 1772,
+        "citations": 1777,
         "h_index": 24,
         "recent_papers": 17,
-        "recent_citations": 848
+        "recent_citations": 852
       }
     },
     {
@@ -99393,10 +99474,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 2557,
+        "citations": 2567,
         "h_index": 31,
         "recent_papers": 13,
-        "recent_citations": 870
+        "recent_citations": 873
       }
     },
     {
@@ -99446,10 +99527,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 2017,
+        "citations": 2023,
         "h_index": 24,
         "recent_papers": 8,
-        "recent_citations": 754
+        "recent_citations": 759
       }
     },
     {
@@ -99500,10 +99581,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2698,
+        "citations": 2709,
         "h_index": 25,
         "recent_papers": 23,
-        "recent_citations": 1410
+        "recent_citations": 1417
       }
     },
     {
@@ -99550,10 +99631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 1399,
+        "citations": 1407,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 1031
+        "recent_citations": 1039
       }
     },
     {
@@ -99604,10 +99685,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 3611,
-        "h_index": 28,
+        "citations": 3620,
+        "h_index": 29,
         "recent_papers": 9,
-        "recent_citations": 1439
+        "recent_citations": 1444
       }
     },
     {
@@ -99657,10 +99738,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 1682,
+        "citations": 1692,
         "h_index": 21,
         "recent_papers": 11,
-        "recent_citations": 1020
+        "recent_citations": 1029
       }
     },
     {
@@ -99712,10 +99793,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 3788,
+        "citations": 3799,
         "h_index": 28,
         "recent_papers": 20,
-        "recent_citations": 2409
+        "recent_citations": 2414
       }
     },
     {
@@ -99765,10 +99846,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 2800,
+        "citations": 2817,
         "h_index": 30,
         "recent_papers": 16,
-        "recent_citations": 1163
+        "recent_citations": 1175
       }
     },
     {
@@ -99813,10 +99894,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1730,
-        "h_index": 23,
+        "citations": 1745,
+        "h_index": 24,
         "recent_papers": 9,
-        "recent_citations": 1027
+        "recent_citations": 1041
       }
     },
     {
@@ -99867,10 +99948,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 2197,
+        "citations": 2202,
         "h_index": 26,
         "recent_papers": 4,
-        "recent_citations": 899
+        "recent_citations": 903
       }
     },
     {
@@ -99920,10 +100001,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 858,
+        "citations": 860,
         "h_index": 15,
         "recent_papers": 15,
-        "recent_citations": 446
+        "recent_citations": 448
       }
     },
     {
@@ -99974,10 +100055,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 2483,
+        "citations": 2495,
         "h_index": 21,
         "recent_papers": 11,
-        "recent_citations": 558
+        "recent_citations": 561
       }
     },
     {
@@ -100029,10 +100110,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 2535,
+        "citations": 2540,
         "h_index": 25,
         "recent_papers": 8,
-        "recent_citations": 1159
+        "recent_citations": 1162
       }
     },
     {
@@ -100079,10 +100160,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 1203,
+        "citations": 1216,
         "h_index": 16,
         "recent_papers": 17,
-        "recent_citations": 751
+        "recent_citations": 761
       }
     },
     {
@@ -100133,10 +100214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 919,
+        "citations": 924,
         "h_index": 16,
         "recent_papers": 9,
-        "recent_citations": 382
+        "recent_citations": 386
       }
     },
     {
@@ -100184,7 +100265,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 546,
+        "citations": 547,
         "h_index": 15,
         "recent_papers": 11,
         "recent_citations": 372
@@ -100236,10 +100317,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 2473,
-        "h_index": 23,
+        "citations": 2490,
+        "h_index": 24,
         "recent_papers": 5,
-        "recent_citations": 685
+        "recent_citations": 694
       }
     },
     {
@@ -100287,10 +100368,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 893,
+        "citations": 896,
         "h_index": 15,
         "recent_papers": 9,
-        "recent_citations": 661
+        "recent_citations": 664
       }
     },
     {
@@ -100342,10 +100423,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 1212,
+        "citations": 1228,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 902
+        "recent_citations": 915
       }
     },
     {
@@ -100449,10 +100530,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 724,
+        "citations": 730,
         "h_index": 16,
         "recent_papers": 12,
-        "recent_citations": 390
+        "recent_citations": 396
       }
     },
     {
@@ -100503,10 +100584,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1285,
+        "citations": 1291,
         "h_index": 17,
         "recent_papers": 7,
-        "recent_citations": 439
+        "recent_citations": 444
       }
     },
     {
@@ -100554,10 +100635,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 1265,
+        "citations": 1271,
         "h_index": 15,
         "recent_papers": 4,
-        "recent_citations": 516
+        "recent_citations": 520
       }
     },
     {
@@ -100608,10 +100689,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 1216,
+        "citations": 1217,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 442
+        "recent_citations": 443
       }
     },
     {
@@ -100658,10 +100739,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 2910,
+        "citations": 2925,
         "h_index": 14,
         "recent_papers": 8,
-        "recent_citations": 1210
+        "recent_citations": 1219
       }
     },
     {
@@ -100709,10 +100790,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 537,
+        "citations": 541,
         "h_index": 14,
         "recent_papers": 5,
-        "recent_citations": 310
+        "recent_citations": 313
       }
     },
     {
@@ -100731,14 +100812,14 @@ window.KOREA_BIO_MAP = {
       "position": "",
       "company": "",
       "keywords": [
+        "Glucuronosyltransferase",
         "tunneling nanotubes",
         "UGT isoforms",
         "mitochondrial transfer",
         "skeletal muscle development",
         "UDP-glucuronosyltransferase",
         "myeloid-derived suppressor cells",
-        "Osteosarcoma",
-        "oral-facial-digital syndrome type I"
+        "Osteosarcoma"
       ],
       "techniques": [
         "제브라피시",
@@ -100761,10 +100842,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 311,
+        "citations": 314,
         "h_index": 10,
         "recent_papers": 7,
-        "recent_citations": 187
+        "recent_citations": 190
       }
     },
     {
@@ -100813,10 +100894,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 1424,
+        "citations": 1430,
         "h_index": 20,
         "recent_papers": 57,
-        "recent_citations": 1096
+        "recent_citations": 1102
       }
     },
     {
@@ -100867,10 +100948,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 2828,
+        "citations": 2857,
         "h_index": 24,
         "recent_papers": 20,
-        "recent_citations": 2010
+        "recent_citations": 2036
       }
     },
     {
@@ -100920,10 +101001,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 2006,
+        "citations": 2014,
         "h_index": 23,
         "recent_papers": 17,
-        "recent_citations": 906
+        "recent_citations": 914
       }
     },
     {
@@ -100971,10 +101052,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 1286,
+        "citations": 1289,
         "h_index": 23,
         "recent_papers": 19,
-        "recent_citations": 676
+        "recent_citations": 677
       }
     },
     {
@@ -101025,10 +101106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1716,
+        "citations": 1721,
         "h_index": 26,
         "recent_papers": 15,
-        "recent_citations": 968
+        "recent_citations": 970
       }
     },
     {
@@ -101079,10 +101160,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 2021,
+        "citations": 2025,
         "h_index": 26,
         "recent_papers": 13,
-        "recent_citations": 637
+        "recent_citations": 639
       }
     },
     {
@@ -101130,10 +101211,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1697,
-        "h_index": 26,
+        "citations": 1707,
+        "h_index": 27,
         "recent_papers": 9,
-        "recent_citations": 622
+        "recent_citations": 627
       }
     },
     {
@@ -101183,10 +101264,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 981,
+        "citations": 986,
         "h_index": 15,
         "recent_papers": 4,
-        "recent_citations": 384
+        "recent_citations": 385
       }
     },
     {
@@ -101237,10 +101318,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 954,
+        "citations": 955,
         "h_index": 13,
         "recent_papers": 8,
-        "recent_citations": 778
+        "recent_citations": 779
       }
     },
     {
@@ -101292,10 +101373,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 466,
-        "citations": 9984,
+        "citations": 10055,
         "h_index": 52,
         "recent_papers": 161,
-        "recent_citations": 6006
+        "recent_citations": 6070
       }
     },
     {
@@ -101346,10 +101427,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 431,
-        "citations": 17525,
+        "citations": 17616,
         "h_index": 71,
         "recent_papers": 55,
-        "recent_citations": 7108
+        "recent_citations": 7181
       }
     },
     {
@@ -101369,8 +101450,8 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "aminoclay",
-        "microwave-assisted extraction",
         "Opuntia humifusa",
+        "microwave-assisted extraction",
         "Opuntia",
         "nanobiotechnology",
         "cosmetic formulation",
@@ -101400,10 +101481,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 358,
-        "citations": 14747,
-        "h_index": 59,
+        "citations": 14837,
+        "h_index": 60,
         "recent_papers": 30,
-        "recent_citations": 8255
+        "recent_citations": 8334
       }
     },
     {
@@ -101454,10 +101535,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 378,
-        "citations": 11168,
-        "h_index": 54,
+        "citations": 11209,
+        "h_index": 55,
         "recent_papers": 88,
-        "recent_citations": 5200
+        "recent_citations": 5233
       }
     },
     {
@@ -101508,10 +101589,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 283,
-        "citations": 9691,
-        "h_index": 52,
+        "citations": 9741,
+        "h_index": 53,
         "recent_papers": 49,
-        "recent_citations": 5077
+        "recent_citations": 5121
       }
     },
     {
@@ -101561,10 +101642,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 243,
-        "citations": 5247,
+        "citations": 5263,
         "h_index": 30,
         "recent_papers": 55,
-        "recent_citations": 2643
+        "recent_citations": 2654
       }
     },
     {
@@ -101616,10 +101697,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 217,
-        "citations": 6700,
+        "citations": 6736,
         "h_index": 41,
         "recent_papers": 31,
-        "recent_citations": 3153
+        "recent_citations": 3184
       }
     },
     {
@@ -101670,10 +101751,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 7352,
+        "citations": 7392,
         "h_index": 46,
         "recent_papers": 106,
-        "recent_citations": 5952
+        "recent_citations": 5990
       }
     },
     {
@@ -101724,10 +101805,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 196,
-        "citations": 6621,
+        "citations": 6645,
         "h_index": 41,
         "recent_papers": 33,
-        "recent_citations": 3267
+        "recent_citations": 3287
       }
     },
     {
@@ -101777,10 +101858,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 227,
-        "citations": 4307,
+        "citations": 4323,
         "h_index": 34,
         "recent_papers": 38,
-        "recent_citations": 1700
+        "recent_citations": 1713
       }
     },
     {
@@ -101826,10 +101907,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 2371,
+        "citations": 2381,
         "h_index": 24,
         "recent_papers": 32,
-        "recent_citations": 1092
+        "recent_citations": 1100
       }
     },
     {
@@ -101881,10 +101962,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 5135,
+        "citations": 5154,
         "h_index": 39,
         "recent_papers": 46,
-        "recent_citations": 2400
+        "recent_citations": 2408
       }
     },
     {
@@ -101935,10 +102016,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 192,
-        "citations": 4800,
+        "citations": 4818,
         "h_index": 39,
         "recent_papers": 50,
-        "recent_citations": 1748
+        "recent_citations": 1756
       }
     },
     {
@@ -101984,10 +102065,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 209,
-        "citations": 2295,
+        "citations": 2305,
         "h_index": 26,
         "recent_papers": 90,
-        "recent_citations": 1258
+        "recent_citations": 1267
       }
     },
     {
@@ -102012,8 +102093,8 @@ window.KOREA_BIO_MAP = {
         "PTH1R",
         "dimeric peptides",
         "osteoporosis",
-        "bone formation",
         "PTH1 receptor",
+        "bone formation",
         "receptor activation"
       ],
       "techniques": [
@@ -102039,10 +102120,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 160,
-        "citations": 4072,
+        "citations": 4094,
         "h_index": 25,
         "recent_papers": 34,
-        "recent_citations": 1539
+        "recent_citations": 1553
       }
     },
     {
@@ -102094,10 +102175,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 3522,
+        "citations": 3538,
         "h_index": 31,
         "recent_papers": 52,
-        "recent_citations": 2314
+        "recent_citations": 2328
       }
     },
     {
@@ -102146,10 +102227,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 145,
-        "citations": 3166,
+        "citations": 3174,
         "h_index": 28,
         "recent_papers": 28,
-        "recent_citations": 1449
+        "recent_citations": 1455
       }
     },
     {
@@ -102200,10 +102281,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 6764,
+        "citations": 6792,
         "h_index": 43,
         "recent_papers": 50,
-        "recent_citations": 4048
+        "recent_citations": 4064
       }
     },
     {
@@ -102254,10 +102335,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 165,
-        "citations": 2435,
+        "citations": 2440,
         "h_index": 28,
         "recent_papers": 47,
-        "recent_citations": 1376
+        "recent_citations": 1379
       }
     },
     {
@@ -102308,10 +102389,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 4118,
+        "citations": 4127,
         "h_index": 32,
         "recent_papers": 8,
-        "recent_citations": 1253
+        "recent_citations": 1257
       }
     },
     {
@@ -102362,10 +102443,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 3056,
+        "citations": 3065,
         "h_index": 29,
         "recent_papers": 23,
-        "recent_citations": 1585
+        "recent_citations": 1593
       }
     },
     {
@@ -102417,10 +102498,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 14533,
+        "citations": 14607,
         "h_index": 42,
         "recent_papers": 7,
-        "recent_citations": 8124
+        "recent_citations": 8182
       }
     },
     {
@@ -102470,10 +102551,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 3674,
+        "citations": 3687,
         "h_index": 35,
         "recent_papers": 20,
-        "recent_citations": 1715
+        "recent_citations": 1726
       }
     },
     {
@@ -102525,10 +102606,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 2998,
+        "citations": 3006,
         "h_index": 30,
         "recent_papers": 23,
-        "recent_citations": 1260
+        "recent_citations": 1267
       }
     },
     {
@@ -102577,10 +102658,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 4071,
+        "citations": 4084,
         "h_index": 38,
         "recent_papers": 29,
-        "recent_citations": 2069
+        "recent_citations": 2078
       }
     },
     {
@@ -102632,10 +102713,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 2570,
-        "h_index": 27,
+        "citations": 2580,
+        "h_index": 28,
         "recent_papers": 17,
-        "recent_citations": 1260
+        "recent_citations": 1268
       }
     },
     {
@@ -102684,10 +102765,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 285,
-        "citations": 3100,
+        "citations": 3112,
         "h_index": 21,
         "recent_papers": 123,
-        "recent_citations": 2369
+        "recent_citations": 2381
       }
     },
     {
@@ -102738,10 +102819,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 3669,
-        "h_index": 36,
+        "citations": 3685,
+        "h_index": 37,
         "recent_papers": 49,
-        "recent_citations": 2414
+        "recent_citations": 2423
       }
     },
     {
@@ -102790,10 +102871,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 2531,
+        "citations": 2546,
         "h_index": 28,
         "recent_papers": 23,
-        "recent_citations": 1221
+        "recent_citations": 1233
       }
     },
     {
@@ -102845,10 +102926,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 3596,
-        "h_index": 34,
+        "citations": 3608,
+        "h_index": 35,
         "recent_papers": 8,
-        "recent_citations": 600
+        "recent_citations": 603
       }
     },
     {
@@ -102900,10 +102981,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 141,
-        "citations": 3232,
+        "citations": 3250,
         "h_index": 31,
         "recent_papers": 58,
-        "recent_citations": 2459
+        "recent_citations": 2476
       }
     },
     {
@@ -102954,10 +103035,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 135,
-        "citations": 4853,
-        "h_index": 36,
+        "citations": 4870,
+        "h_index": 37,
         "recent_papers": 50,
-        "recent_citations": 2994
+        "recent_citations": 3009
       }
     },
     {
@@ -103007,10 +103088,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2008,
+        "citations": 2012,
         "h_index": 25,
         "recent_papers": 25,
-        "recent_citations": 1059
+        "recent_citations": 1063
       }
     },
     {
@@ -103036,8 +103117,8 @@ window.KOREA_BIO_MAP = {
         "occupational health services",
         "Korean Working Conditions Survey",
         "working conditions",
-        "long working hours",
-        "paid staff"
+        "employee health",
+        "long working hours"
       ],
       "techniques": [
         "MRI·PET 영상"
@@ -103058,10 +103139,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 2461,
+        "citations": 2485,
         "h_index": 28,
         "recent_papers": 8,
-        "recent_citations": 990
+        "recent_citations": 1006
       }
     },
     {
@@ -103113,10 +103194,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 2775,
+        "citations": 2784,
         "h_index": 31,
         "recent_papers": 18,
-        "recent_citations": 1270
+        "recent_citations": 1275
       }
     },
     {
@@ -103165,10 +103246,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 2190,
+        "citations": 2201,
         "h_index": 24,
         "recent_papers": 21,
-        "recent_citations": 641
+        "recent_citations": 647
       }
     },
     {
@@ -103219,10 +103300,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 1259,
+        "citations": 1262,
         "h_index": 16,
         "recent_papers": 17,
-        "recent_citations": 705
+        "recent_citations": 706
       }
     },
     {
@@ -103274,10 +103355,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 1971,
+        "citations": 1978,
         "h_index": 23,
         "recent_papers": 38,
-        "recent_citations": 1143
+        "recent_citations": 1148
       }
     },
     {
@@ -103328,10 +103409,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 3649,
+        "citations": 3665,
         "h_index": 35,
         "recent_papers": 9,
-        "recent_citations": 1569
+        "recent_citations": 1583
       }
     },
     {
@@ -103382,10 +103463,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 6306,
+        "citations": 6327,
         "h_index": 45,
         "recent_papers": 14,
-        "recent_citations": 2682
+        "recent_citations": 2696
       }
     },
     {
@@ -103433,10 +103514,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 2481,
+        "citations": 2490,
         "h_index": 24,
         "recent_papers": 45,
-        "recent_citations": 1531
+        "recent_citations": 1537
       }
     },
     {
@@ -103488,10 +103569,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 2633,
+        "citations": 2638,
         "h_index": 30,
         "recent_papers": 48,
-        "recent_citations": 1372
+        "recent_citations": 1374
       }
     },
     {
@@ -103542,10 +103623,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 7008,
+        "citations": 7023,
         "h_index": 43,
         "recent_papers": 27,
-        "recent_citations": 2456
+        "recent_citations": 2468
       }
     },
     {
@@ -103593,10 +103674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 95,
-        "citations": 1131,
+        "citations": 1135,
         "h_index": 17,
         "recent_papers": 20,
-        "recent_citations": 480
+        "recent_citations": 483
       }
     },
     {
@@ -103647,10 +103728,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 7953,
+        "citations": 7987,
         "h_index": 40,
         "recent_papers": 8,
-        "recent_citations": 2414
+        "recent_citations": 2438
       }
     },
     {
@@ -103701,10 +103782,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 3965,
+        "citations": 4027,
         "h_index": 31,
         "recent_papers": 34,
-        "recent_citations": 2771
+        "recent_citations": 2832
       }
     },
     {
@@ -103727,10 +103808,10 @@ window.KOREA_BIO_MAP = {
         "malignant biliary obstruction",
         "self-expanding metal stents",
         "Self Expandable Metallic Stents",
+        "Endosonography",
         "acute pancreatitis",
         "Pancreatitis",
         "cholestasis",
-        "Endosonography",
         "endobiliary radiofrequency ablation"
       ],
       "techniques": [
@@ -103752,10 +103833,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 1466,
+        "citations": 1472,
         "h_index": 23,
         "recent_papers": 39,
-        "recent_citations": 1043
+        "recent_citations": 1049
       }
     },
     {
@@ -103806,10 +103887,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 5384,
+        "citations": 5402,
         "h_index": 32,
         "recent_papers": 28,
-        "recent_citations": 3250
+        "recent_citations": 3265
       }
     },
     {
@@ -103855,10 +103936,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 2882,
+        "citations": 2892,
         "h_index": 22,
         "recent_papers": 18,
-        "recent_citations": 2092
+        "recent_citations": 2100
       }
     },
     {
@@ -103908,10 +103989,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 2581,
+        "citations": 2594,
         "h_index": 23,
         "recent_papers": 28,
-        "recent_citations": 1360
+        "recent_citations": 1369
       }
     },
     {
@@ -103959,11 +104040,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 108,
-        "citations": 1802,
+        "papers": 109,
+        "citations": 1814,
         "h_index": 25,
-        "recent_papers": 32,
-        "recent_citations": 1303
+        "recent_papers": 33,
+        "recent_citations": 1313
       }
     },
     {
@@ -104013,10 +104094,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 2551,
+        "citations": 2577,
         "h_index": 32,
         "recent_papers": 38,
-        "recent_citations": 1802
+        "recent_citations": 1826
       }
     },
     {
@@ -104065,10 +104146,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2717,
-        "h_index": 28,
+        "citations": 2730,
+        "h_index": 29,
         "recent_papers": 18,
-        "recent_citations": 1143
+        "recent_citations": 1154
       }
     },
     {
@@ -104119,10 +104200,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 2365,
+        "citations": 2375,
         "h_index": 25,
         "recent_papers": 16,
-        "recent_citations": 1000
+        "recent_citations": 1006
       }
     },
     {
@@ -104173,10 +104254,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 2463,
-        "h_index": 28,
+        "citations": 2476,
+        "h_index": 29,
         "recent_papers": 42,
-        "recent_citations": 1613
+        "recent_citations": 1625
       }
     },
     {
@@ -104221,10 +104302,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 3173,
+        "citations": 3199,
         "h_index": 31,
         "recent_papers": 34,
-        "recent_citations": 1931
+        "recent_citations": 1951
       }
     },
     {
@@ -104270,10 +104351,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 2395,
+        "citations": 2410,
         "h_index": 24,
         "recent_papers": 14,
-        "recent_citations": 850
+        "recent_citations": 861
       }
     },
     {
@@ -104320,10 +104401,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 4928,
+        "citations": 4959,
         "h_index": 40,
         "recent_papers": 22,
-        "recent_citations": 1593
+        "recent_citations": 1616
       }
     },
     {
@@ -104373,10 +104454,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 1467,
+        "citations": 1470,
         "h_index": 20,
         "recent_papers": 39,
-        "recent_citations": 823
+        "recent_citations": 824
       }
     },
     {
@@ -104428,10 +104509,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 272,
-        "citations": 14241,
+        "citations": 14276,
         "h_index": 55,
         "recent_papers": 62,
-        "recent_citations": 7675
+        "recent_citations": 7703
       }
     },
     {
@@ -104483,10 +104564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 366,
-        "citations": 7544,
+        "citations": 7578,
         "h_index": 41,
         "recent_papers": 65,
-        "recent_citations": 3805
+        "recent_citations": 3829
       }
     },
     {
@@ -104537,10 +104618,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 335,
-        "citations": 5298,
+        "citations": 5314,
         "h_index": 40,
         "recent_papers": 104,
-        "recent_citations": 3218
+        "recent_citations": 3227
       }
     },
     {
@@ -104593,10 +104674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 333,
-        "citations": 8387,
+        "citations": 8415,
         "h_index": 47,
         "recent_papers": 24,
-        "recent_citations": 2130
+        "recent_citations": 2146
       }
     },
     {
@@ -104648,10 +104729,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 286,
-        "citations": 11774,
-        "h_index": 55,
+        "citations": 11884,
+        "h_index": 56,
         "recent_papers": 59,
-        "recent_citations": 7628
+        "recent_citations": 7723
       }
     },
     {
@@ -104703,10 +104784,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 222,
-        "citations": 10146,
+        "citations": 10182,
         "h_index": 56,
         "recent_papers": 74,
-        "recent_citations": 6348
+        "recent_citations": 6378
       }
     },
     {
@@ -104756,10 +104837,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 292,
-        "citations": 8886,
+        "citations": 8919,
         "h_index": 52,
         "recent_papers": 100,
-        "recent_citations": 5140
+        "recent_citations": 5166
       }
     },
     {
@@ -104810,10 +104891,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 326,
-        "citations": 13620,
+        "citations": 13642,
         "h_index": 48,
         "recent_papers": 21,
-        "recent_citations": 2874
+        "recent_citations": 2885
       }
     },
     {
@@ -104866,10 +104947,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 225,
-        "citations": 6900,
+        "citations": 6923,
         "h_index": 42,
         "recent_papers": 103,
-        "recent_citations": 4956
+        "recent_citations": 4976
       }
     },
     {
@@ -104921,10 +105002,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 246,
-        "citations": 6005,
+        "citations": 6032,
         "h_index": 42,
         "recent_papers": 47,
-        "recent_citations": 2384
+        "recent_citations": 2405
       }
     },
     {
@@ -104976,10 +105057,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 216,
-        "citations": 7636,
+        "citations": 7671,
         "h_index": 47,
         "recent_papers": 42,
-        "recent_citations": 3769
+        "recent_citations": 3796
       }
     },
     {
@@ -105027,10 +105108,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 253,
-        "citations": 5145,
-        "h_index": 37,
+        "citations": 5161,
+        "h_index": 38,
         "recent_papers": 45,
-        "recent_citations": 2122
+        "recent_citations": 2133
       }
     },
     {
@@ -105082,10 +105163,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 223,
-        "citations": 6109,
+        "citations": 6138,
         "h_index": 34,
         "recent_papers": 39,
-        "recent_citations": 2912
+        "recent_citations": 2933
       }
     },
     {
@@ -105136,10 +105217,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 190,
-        "citations": 6986,
+        "citations": 7013,
         "h_index": 52,
         "recent_papers": 18,
-        "recent_citations": 2409
+        "recent_citations": 2428
       }
     },
     {
@@ -105191,10 +105272,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 207,
-        "citations": 6155,
+        "citations": 6190,
         "h_index": 35,
         "recent_papers": 92,
-        "recent_citations": 3835
+        "recent_citations": 3862
       }
     },
     {
@@ -105246,10 +105327,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 206,
-        "citations": 5955,
+        "citations": 5975,
         "h_index": 37,
         "recent_papers": 13,
-        "recent_citations": 2370
+        "recent_citations": 2382
       }
     },
     {
@@ -105297,10 +105378,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 247,
-        "citations": 5402,
+        "citations": 5422,
         "h_index": 40,
         "recent_papers": 29,
-        "recent_citations": 1785
+        "recent_citations": 1796
       }
     },
     {
@@ -105346,10 +105427,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 234,
-        "citations": 4742,
+        "citations": 4757,
         "h_index": 35,
         "recent_papers": 112,
-        "recent_citations": 2922
+        "recent_citations": 2934
       }
     },
     {
@@ -105374,8 +105455,8 @@ window.KOREA_BIO_MAP = {
         "atherosclerotic cardiovascular disease",
         "postoperative pain",
         "postoperative nausea and vomiting",
-        "computer-aided diagnosis",
         "gastroesophageal reflux disease",
+        "computer-aided diagnosis",
         "risk factor clustering"
       ],
       "techniques": [
@@ -105401,10 +105482,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 200,
-        "citations": 3573,
+        "citations": 3614,
         "h_index": 31,
         "recent_papers": 79,
-        "recent_citations": 2535
+        "recent_citations": 2573
       }
     },
     {
@@ -105456,10 +105537,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 219,
-        "citations": 10779,
+        "citations": 10838,
         "h_index": 44,
         "recent_papers": 53,
-        "recent_citations": 4191
+        "recent_citations": 4228
       }
     },
     {
@@ -105511,10 +105592,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 194,
-        "citations": 5028,
+        "citations": 5053,
         "h_index": 36,
         "recent_papers": 80,
-        "recent_citations": 2955
+        "recent_citations": 2978
       }
     },
     {
@@ -105565,10 +105646,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 4490,
+        "citations": 4514,
         "h_index": 39,
         "recent_papers": 66,
-        "recent_citations": 2766
+        "recent_citations": 2787
       }
     },
     {
@@ -105620,10 +105701,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 2907,
+        "citations": 2923,
         "h_index": 28,
         "recent_papers": 133,
-        "recent_citations": 1910
+        "recent_citations": 1926
       }
     },
     {
@@ -105674,10 +105755,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 146,
-        "citations": 3346,
+        "citations": 3366,
         "h_index": 32,
         "recent_papers": 35,
-        "recent_citations": 2134
+        "recent_citations": 2149
       }
     },
     {
@@ -105726,10 +105807,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 3439,
+        "citations": 3448,
         "h_index": 31,
         "recent_papers": 46,
-        "recent_citations": 1639
+        "recent_citations": 1645
       }
     },
     {
@@ -105775,10 +105856,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 202,
-        "citations": 2962,
+        "citations": 2980,
         "h_index": 30,
         "recent_papers": 40,
-        "recent_citations": 1352
+        "recent_citations": 1364
       }
     },
     {
@@ -105828,10 +105909,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 221,
-        "citations": 3013,
-        "h_index": 28,
+        "citations": 3036,
+        "h_index": 29,
         "recent_papers": 105,
-        "recent_citations": 2008
+        "recent_citations": 2022
       }
     },
     {
@@ -105880,10 +105961,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 193,
-        "citations": 2441,
+        "citations": 2457,
         "h_index": 23,
         "recent_papers": 31,
-        "recent_citations": 885
+        "recent_citations": 895
       }
     },
     {
@@ -105933,10 +106014,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 188,
-        "citations": 5285,
+        "citations": 5325,
         "h_index": 29,
         "recent_papers": 94,
-        "recent_citations": 3699
+        "recent_citations": 3734
       }
     },
     {
@@ -105986,10 +106067,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 182,
-        "citations": 3700,
+        "citations": 3719,
         "h_index": 34,
         "recent_papers": 26,
-        "recent_citations": 2111
+        "recent_citations": 2125
       }
     },
     {
@@ -106040,10 +106121,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 204,
-        "citations": 2194,
+        "citations": 2206,
         "h_index": 24,
         "recent_papers": 40,
-        "recent_citations": 1360
+        "recent_citations": 1371
       }
     },
     {
@@ -106095,10 +106176,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 3312,
+        "citations": 3330,
         "h_index": 30,
         "recent_papers": 70,
-        "recent_citations": 2455
+        "recent_citations": 2471
       }
     },
     {
@@ -106150,10 +106231,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 168,
-        "citations": 2666,
+        "citations": 2679,
         "h_index": 27,
         "recent_papers": 59,
-        "recent_citations": 2006
+        "recent_citations": 2017
       }
     },
     {
@@ -106175,8 +106256,8 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "acute ischemic stroke",
         "Ischemic Stroke",
-        "functional outcome",
         "stroke",
+        "functional outcome",
         "modified Rankin Scale",
         "endovascular treatment",
         "intravenous thrombolysis",
@@ -106203,10 +106284,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 178,
-        "citations": 2129,
+        "citations": 2146,
         "h_index": 23,
         "recent_papers": 95,
-        "recent_citations": 1806
+        "recent_citations": 1822
       }
     },
     {
@@ -106257,10 +106338,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 187,
-        "citations": 9168,
+        "citations": 9207,
         "h_index": 47,
         "recent_papers": 26,
-        "recent_citations": 2827
+        "recent_citations": 2847
       }
     },
     {
@@ -106309,10 +106390,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 160,
-        "citations": 7160,
+        "citations": 7211,
         "h_index": 29,
         "recent_papers": 16,
-        "recent_citations": 3092
+        "recent_citations": 3134
       }
     },
     {
@@ -106362,10 +106443,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 2810,
+        "citations": 2820,
         "h_index": 25,
         "recent_papers": 47,
-        "recent_citations": 2092
+        "recent_citations": 2099
       }
     },
     {
@@ -106414,10 +106495,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 2639,
+        "citations": 2657,
         "h_index": 30,
         "recent_papers": 34,
-        "recent_citations": 1290
+        "recent_citations": 1307
       }
     },
     {
@@ -106469,10 +106550,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 3310,
+        "citations": 3322,
         "h_index": 30,
         "recent_papers": 24,
-        "recent_citations": 1210
+        "recent_citations": 1215
       }
     },
     {
@@ -106523,10 +106604,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 175,
-        "citations": 4078,
+        "citations": 4089,
         "h_index": 36,
         "recent_papers": 26,
-        "recent_citations": 1680
+        "recent_citations": 1688
       }
     },
     {
@@ -106578,10 +106659,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 3091,
+        "citations": 3101,
         "h_index": 26,
         "recent_papers": 40,
-        "recent_citations": 1665
+        "recent_citations": 1670
       }
     },
     {
@@ -106631,10 +106712,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 2933,
+        "citations": 2964,
         "h_index": 27,
         "recent_papers": 51,
-        "recent_citations": 2315
+        "recent_citations": 2343
       }
     },
     {
@@ -106683,10 +106764,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 987,
+        "citations": 990,
         "h_index": 15,
         "recent_papers": 22,
-        "recent_citations": 447
+        "recent_citations": 449
       }
     },
     {
@@ -106737,10 +106818,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 139,
-        "citations": 17439,
+        "citations": 17484,
         "h_index": 51,
         "recent_papers": 19,
-        "recent_citations": 4193
+        "recent_citations": 4209
       }
     },
     {
@@ -106792,10 +106873,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 2768,
+        "citations": 2781,
         "h_index": 27,
         "recent_papers": 57,
-        "recent_citations": 1839
+        "recent_citations": 1849
       }
     },
     {
@@ -106846,10 +106927,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 4806,
+        "citations": 4821,
         "h_index": 42,
         "recent_papers": 19,
-        "recent_citations": 1627
+        "recent_citations": 1636
       }
     },
     {
@@ -106898,10 +106979,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 3234,
+        "citations": 3246,
         "h_index": 31,
         "recent_papers": 30,
-        "recent_citations": 1700
+        "recent_citations": 1708
       }
     },
     {
@@ -106952,10 +107033,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 2542,
+        "citations": 2552,
         "h_index": 27,
         "recent_papers": 23,
-        "recent_citations": 1134
+        "recent_citations": 1141
       }
     },
     {
@@ -107006,10 +107087,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 3796,
+        "citations": 3805,
         "h_index": 34,
         "recent_papers": 25,
-        "recent_citations": 1101
+        "recent_citations": 1102
       }
     },
     {
@@ -107057,10 +107138,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 1800,
+        "citations": 1809,
         "h_index": 25,
         "recent_papers": 33,
-        "recent_citations": 1032
+        "recent_citations": 1039
       }
     },
     {
@@ -107111,10 +107192,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 5278,
+        "citations": 5299,
         "h_index": 43,
         "recent_papers": 5,
-        "recent_citations": 1206
+        "recent_citations": 1215
       }
     },
     {
@@ -107163,10 +107244,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 2039,
+        "citations": 2053,
         "h_index": 27,
         "recent_papers": 44,
-        "recent_citations": 1283
+        "recent_citations": 1295
       }
     },
     {
@@ -107218,10 +107299,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 2851,
+        "citations": 2857,
         "h_index": 31,
         "recent_papers": 17,
-        "recent_citations": 1409
+        "recent_citations": 1413
       }
     },
     {
@@ -107271,10 +107352,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 1674,
+        "citations": 1682,
         "h_index": 24,
         "recent_papers": 28,
-        "recent_citations": 937
+        "recent_citations": 944
       }
     },
     {
@@ -107323,10 +107404,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 2007,
+        "citations": 2016,
         "h_index": 27,
         "recent_papers": 9,
-        "recent_citations": 591
+        "recent_citations": 598
       }
     },
     {
@@ -107377,10 +107458,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 2259,
+        "citations": 2270,
         "h_index": 25,
         "recent_papers": 58,
-        "recent_citations": 1376
+        "recent_citations": 1385
       }
     },
     {
@@ -107430,10 +107511,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 2805,
+        "citations": 2821,
         "h_index": 29,
         "recent_papers": 35,
-        "recent_citations": 1664
+        "recent_citations": 1678
       }
     },
     {
@@ -107483,10 +107564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 111,
-        "citations": 1722,
+        "citations": 1727,
         "h_index": 22,
         "recent_papers": 45,
-        "recent_citations": 817
+        "recent_citations": 821
       }
     },
     {
@@ -107537,10 +107618,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 2093,
+        "citations": 2102,
         "h_index": 27,
         "recent_papers": 77,
-        "recent_citations": 1519
+        "recent_citations": 1527
       }
     },
     {
@@ -107591,10 +107672,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 6779,
+        "citations": 6800,
         "h_index": 42,
         "recent_papers": 11,
-        "recent_citations": 1735
+        "recent_citations": 1741
       }
     },
     {
@@ -107621,7 +107702,7 @@ window.KOREA_BIO_MAP = {
         "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
         "miRNA-induced silencing complex",
         "cardiomyocyte injury",
-        "Myocardial Reperfusion Injury"
+        "cardioprotection"
       ],
       "techniques": [
         "줄기세포·iPSC",
@@ -107646,10 +107727,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 320,
-        "citations": 10859,
+        "citations": 10913,
         "h_index": 55,
         "recent_papers": 44,
-        "recent_citations": 3182
+        "recent_citations": 3218
       }
     },
     {
@@ -107701,10 +107782,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 206,
-        "citations": 10008,
+        "citations": 10042,
         "h_index": 38,
         "recent_papers": 22,
-        "recent_citations": 2428
+        "recent_citations": 2448
       }
     },
     {
@@ -107755,10 +107836,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 179,
-        "citations": 2560,
+        "citations": 2572,
         "h_index": 24,
         "recent_papers": 19,
-        "recent_citations": 1112
+        "recent_citations": 1120
       }
     },
     {
@@ -107810,10 +107891,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 165,
-        "citations": 21847,
+        "citations": 21952,
         "h_index": 44,
         "recent_papers": 11,
-        "recent_citations": 7835
+        "recent_citations": 7905
       }
     },
     {
@@ -107861,10 +107942,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 5951,
+        "citations": 5969,
         "h_index": 38,
         "recent_papers": 0,
-        "recent_citations": 1182
+        "recent_citations": 1192
       }
     },
     {
@@ -107916,10 +107997,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 3669,
+        "citations": 3682,
         "h_index": 34,
         "recent_papers": 16,
-        "recent_citations": 1172
+        "recent_citations": 1178
       }
     },
     {
@@ -107968,10 +108049,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 4455,
+        "citations": 4463,
         "h_index": 31,
         "recent_papers": 30,
-        "recent_citations": 2886
+        "recent_citations": 2894
       }
     },
     {
@@ -108016,10 +108097,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 2778,
+        "citations": 2789,
         "h_index": 33,
         "recent_papers": 23,
-        "recent_citations": 1416
+        "recent_citations": 1425
       }
     },
     {
@@ -108071,10 +108152,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 3443,
+        "citations": 3457,
         "h_index": 28,
         "recent_papers": 19,
-        "recent_citations": 1193
+        "recent_citations": 1202
       }
     },
     {
@@ -108126,10 +108207,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2093,
+        "citations": 2102,
         "h_index": 25,
         "recent_papers": 27,
-        "recent_citations": 1075
+        "recent_citations": 1083
       }
     },
     {
@@ -108181,10 +108262,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1562,
+        "citations": 1567,
         "h_index": 22,
         "recent_papers": 18,
-        "recent_citations": 499
+        "recent_citations": 501
       }
     },
     {
@@ -108232,10 +108313,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 4223,
+        "citations": 4242,
         "h_index": 31,
         "recent_papers": 27,
-        "recent_citations": 2198
+        "recent_citations": 2210
       }
     },
     {
@@ -108284,10 +108365,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 2643,
+        "citations": 2650,
         "h_index": 32,
         "recent_papers": 7,
-        "recent_citations": 859
+        "recent_citations": 863
       }
     },
     {
@@ -108339,10 +108420,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 2467,
+        "citations": 2474,
         "h_index": 28,
         "recent_papers": 22,
-        "recent_citations": 859
+        "recent_citations": 865
       }
     },
     {
@@ -108391,10 +108472,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 1323,
+        "citations": 1327,
         "h_index": 21,
         "recent_papers": 45,
-        "recent_citations": 828
+        "recent_citations": 832
       }
     },
     {
@@ -108446,10 +108527,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 2283,
+        "citations": 2290,
         "h_index": 26,
         "recent_papers": 7,
-        "recent_citations": 870
+        "recent_citations": 876
       }
     },
     {
@@ -108532,10 +108613,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 1371,
+        "citations": 1381,
         "h_index": 21,
         "recent_papers": 39,
-        "recent_citations": 1084
+        "recent_citations": 1093
       }
     },
     {
@@ -108584,10 +108665,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 1850,
+        "citations": 1856,
         "h_index": 23,
         "recent_papers": 12,
-        "recent_citations": 618
+        "recent_citations": 624
       }
     },
     {
@@ -108638,10 +108719,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 903,
+        "citations": 908,
         "h_index": 15,
         "recent_papers": 56,
-        "recent_citations": 882
+        "recent_citations": 887
       }
     },
     {
@@ -108686,10 +108767,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 1828,
+        "citations": 1834,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 567
+        "recent_citations": 572
       }
     },
     {
@@ -108740,10 +108821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1305,
+        "citations": 1306,
         "h_index": 24,
         "recent_papers": 22,
-        "recent_citations": 504
+        "recent_citations": 505
       }
     },
     {
@@ -108795,10 +108876,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1912,
+        "citations": 1917,
         "h_index": 20,
         "recent_papers": 12,
-        "recent_citations": 653
+        "recent_citations": 655
       }
     },
     {
@@ -108846,7 +108927,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 889,
+        "citations": 891,
         "h_index": 17,
         "recent_papers": 30,
         "recent_citations": 534
@@ -108897,10 +108978,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 1179,
+        "citations": 1186,
         "h_index": 20,
         "recent_papers": 15,
-        "recent_citations": 490
+        "recent_citations": 494
       }
     },
     {
@@ -108951,10 +109032,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 1908,
+        "citations": 1928,
         "h_index": 15,
         "recent_papers": 28,
-        "recent_citations": 1298
+        "recent_citations": 1317
       }
     },
     {
@@ -109000,10 +109081,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 1315,
+        "citations": 1325,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 880
+        "recent_citations": 889
       }
     },
     {
@@ -109053,10 +109134,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1150,
+        "citations": 1153,
         "h_index": 20,
         "recent_papers": 10,
-        "recent_citations": 528
+        "recent_citations": 530
       }
     },
     {
@@ -109106,10 +109187,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 897,
+        "citations": 899,
         "h_index": 17,
         "recent_papers": 5,
-        "recent_citations": 217
+        "recent_citations": 218
       }
     },
     {
@@ -109134,8 +109215,8 @@ window.KOREA_BIO_MAP = {
         "tissue repair and regeneration",
         "turmeric",
         "phosphoric acid modification",
-        "neurodegenerative diseases",
-        "neurorehabilitation"
+        "neurorehabilitation",
+        "neurodegenerative diseases"
       ],
       "techniques": [
         "엑소좀·세포외소포",
@@ -109159,10 +109240,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 1386,
+        "citations": 1393,
         "h_index": 16,
         "recent_papers": 6,
-        "recent_citations": 524
+        "recent_citations": 529
       }
     },
     {
@@ -109212,10 +109293,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1138,
+        "citations": 1139,
         "h_index": 15,
         "recent_papers": 7,
-        "recent_citations": 443
+        "recent_citations": 444
       }
     },
     {
@@ -109264,10 +109345,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 824,
+        "citations": 831,
         "h_index": 18,
         "recent_papers": 24,
-        "recent_citations": 613
+        "recent_citations": 619
       }
     },
     {
@@ -109319,10 +109400,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 1432,
+        "citations": 1439,
         "h_index": 18,
         "recent_papers": 14,
-        "recent_citations": 598
+        "recent_citations": 602
       }
     },
     {
@@ -109367,10 +109448,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 1539,
+        "citations": 1547,
         "h_index": 24,
         "recent_papers": 10,
-        "recent_citations": 900
+        "recent_citations": 908
       }
     },
     {
@@ -109419,10 +109500,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 832,
+        "citations": 834,
         "h_index": 18,
         "recent_papers": 6,
-        "recent_citations": 547
+        "recent_citations": 549
       }
     },
     {
@@ -109470,10 +109551,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 905,
+        "citations": 906,
         "h_index": 18,
         "recent_papers": 8,
-        "recent_citations": 366
+        "recent_citations": 367
       }
     },
     {
@@ -109521,10 +109602,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 910,
+        "citations": 916,
         "h_index": 14,
         "recent_papers": 5,
-        "recent_citations": 310
+        "recent_citations": 314
       }
     },
     {
@@ -109572,7 +109653,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 920,
+        "citations": 921,
         "h_index": 16,
         "recent_papers": 7,
         "recent_citations": 462
@@ -109620,10 +109701,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 1018,
+        "citations": 1030,
         "h_index": 15,
         "recent_papers": 19,
-        "recent_citations": 692
+        "recent_citations": 702
       }
     },
     {
@@ -109671,10 +109752,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 1269,
+        "citations": 1275,
         "h_index": 13,
         "recent_papers": 4,
-        "recent_citations": 713
+        "recent_citations": 718
       }
     },
     {
@@ -109726,10 +109807,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 656,
-        "citations": 28369,
+        "citations": 28443,
         "h_index": 89,
         "recent_papers": 85,
-        "recent_citations": 7286
+        "recent_citations": 7329
       }
     },
     {
@@ -109777,10 +109858,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 349,
-        "citations": 20475,
+        "citations": 20527,
         "h_index": 77,
         "recent_papers": 84,
-        "recent_citations": 8515
+        "recent_citations": 8553
       }
     },
     {
@@ -109831,10 +109912,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 533,
-        "citations": 30087,
+        "citations": 30201,
         "h_index": 85,
         "recent_papers": 67,
-        "recent_citations": 9489
+        "recent_citations": 9565
       }
     },
     {
@@ -109886,10 +109967,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 412,
-        "citations": 9668,
+        "citations": 9698,
         "h_index": 50,
         "recent_papers": 78,
-        "recent_citations": 4067
+        "recent_citations": 4092
       }
     },
     {
@@ -109941,10 +110022,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 425,
-        "citations": 7385,
+        "citations": 7412,
         "h_index": 44,
         "recent_papers": 86,
-        "recent_citations": 4000
+        "recent_citations": 4021
       }
     },
     {
@@ -109994,10 +110075,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 394,
-        "citations": 3858,
+        "citations": 3884,
         "h_index": 30,
         "recent_papers": 71,
-        "recent_citations": 1801
+        "recent_citations": 1824
       }
     },
     {
@@ -110048,10 +110129,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 204,
-        "citations": 13836,
+        "citations": 13904,
         "h_index": 61,
         "recent_papers": 38,
-        "recent_citations": 4708
+        "recent_citations": 4745
       }
     },
     {
@@ -110102,10 +110183,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 308,
-        "citations": 6558,
+        "citations": 6580,
         "h_index": 44,
         "recent_papers": 33,
-        "recent_citations": 2123
+        "recent_citations": 2131
       }
     },
     {
@@ -110156,10 +110237,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 317,
-        "citations": 5730,
+        "citations": 5759,
         "h_index": 40,
         "recent_papers": 72,
-        "recent_citations": 3150
+        "recent_citations": 3176
       }
     },
     {
@@ -110210,10 +110291,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 305,
-        "citations": 6587,
+        "citations": 6612,
         "h_index": 41,
         "recent_papers": 26,
-        "recent_citations": 2679
+        "recent_citations": 2693
       }
     },
     {
@@ -110265,10 +110346,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 324,
-        "citations": 3744,
+        "citations": 3769,
         "h_index": 31,
         "recent_papers": 53,
-        "recent_citations": 1810
+        "recent_citations": 1833
       }
     },
     {
@@ -110320,10 +110401,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 254,
-        "citations": 6567,
+        "citations": 6588,
         "h_index": 38,
         "recent_papers": 57,
-        "recent_citations": 3584
+        "recent_citations": 3595
       }
     },
     {
@@ -110375,10 +110456,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 320,
-        "citations": 7561,
+        "citations": 7604,
         "h_index": 40,
         "recent_papers": 41,
-        "recent_citations": 2670
+        "recent_citations": 2687
       }
     },
     {
@@ -110430,10 +110511,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 327,
-        "citations": 4173,
+        "citations": 4180,
         "h_index": 34,
         "recent_papers": 51,
-        "recent_citations": 1995
+        "recent_citations": 2000
       }
     },
     {
@@ -110485,10 +110566,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 205,
-        "citations": 11231,
+        "citations": 11275,
         "h_index": 51,
         "recent_papers": 36,
-        "recent_citations": 5758
+        "recent_citations": 5788
       }
     },
     {
@@ -110539,10 +110620,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 243,
-        "citations": 7525,
+        "citations": 7555,
         "h_index": 51,
         "recent_papers": 44,
-        "recent_citations": 3280
+        "recent_citations": 3301
       }
     },
     {
@@ -110593,10 +110674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 258,
-        "citations": 9369,
+        "citations": 9444,
         "h_index": 46,
         "recent_papers": 93,
-        "recent_citations": 5521
+        "recent_citations": 5589
       }
     },
     {
@@ -110648,10 +110729,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 260,
-        "citations": 5388,
+        "citations": 5430,
         "h_index": 38,
         "recent_papers": 59,
-        "recent_citations": 3679
+        "recent_citations": 3718
       }
     },
     {
@@ -110703,10 +110784,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 271,
-        "citations": 5647,
+        "citations": 5663,
         "h_index": 38,
         "recent_papers": 48,
-        "recent_citations": 3175
+        "recent_citations": 3185
       }
     },
     {
@@ -110757,10 +110838,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 273,
-        "citations": 7667,
+        "citations": 7729,
         "h_index": 44,
         "recent_papers": 58,
-        "recent_citations": 3632
+        "recent_citations": 3673
       }
     },
     {
@@ -110809,10 +110890,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 262,
-        "citations": 6278,
+        "citations": 6303,
         "h_index": 42,
         "recent_papers": 40,
-        "recent_citations": 2356
+        "recent_citations": 2372
       }
     },
     {
@@ -110863,10 +110944,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 253,
-        "citations": 6430,
+        "citations": 6451,
         "h_index": 43,
         "recent_papers": 45,
-        "recent_citations": 2593
+        "recent_citations": 2609
       }
     },
     {
@@ -110918,10 +110999,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 250,
-        "citations": 5663,
-        "h_index": 36,
+        "citations": 5705,
+        "h_index": 37,
         "recent_papers": 37,
-        "recent_citations": 2249
+        "recent_citations": 2276
       }
     },
     {
@@ -110972,10 +111053,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 265,
-        "citations": 7916,
+        "citations": 7943,
         "h_index": 44,
         "recent_papers": 35,
-        "recent_citations": 3028
+        "recent_citations": 3045
       }
     },
     {
@@ -111025,10 +111106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 258,
-        "citations": 4361,
+        "citations": 4380,
         "h_index": 31,
         "recent_papers": 42,
-        "recent_citations": 2286
+        "recent_citations": 2302
       }
     },
     {
@@ -111077,11 +111158,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 191,
-        "citations": 2913,
+        "papers": 193,
+        "citations": 2919,
         "h_index": 31,
-        "recent_papers": 46,
-        "recent_citations": 1273
+        "recent_papers": 48,
+        "recent_citations": 1279
       }
     },
     {
@@ -111133,10 +111214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 226,
-        "citations": 6862,
+        "citations": 6881,
         "h_index": 42,
         "recent_papers": 9,
-        "recent_citations": 3366
+        "recent_citations": 3380
       }
     },
     {
@@ -111189,10 +111270,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 189,
-        "citations": 3583,
+        "citations": 3605,
         "h_index": 29,
         "recent_papers": 27,
-        "recent_citations": 1428
+        "recent_citations": 1442
       }
     },
     {
@@ -111241,10 +111322,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 248,
-        "citations": 2907,
+        "citations": 2925,
         "h_index": 27,
         "recent_papers": 79,
-        "recent_citations": 1975
+        "recent_citations": 1991
       }
     },
     {
@@ -111295,10 +111376,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 245,
-        "citations": 7993,
+        "citations": 8037,
         "h_index": 45,
         "recent_papers": 67,
-        "recent_citations": 5395
+        "recent_citations": 5433
       }
     },
     {
@@ -111350,10 +111431,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 4079,
+        "citations": 4100,
         "h_index": 35,
         "recent_papers": 11,
-        "recent_citations": 1812
+        "recent_citations": 1828
       }
     },
     {
@@ -111404,10 +111485,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 246,
-        "citations": 7144,
+        "citations": 7160,
         "h_index": 48,
         "recent_papers": 30,
-        "recent_citations": 2671
+        "recent_citations": 2682
       }
     },
     {
@@ -111459,10 +111540,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 178,
-        "citations": 4052,
+        "citations": 4061,
         "h_index": 33,
         "recent_papers": 49,
-        "recent_citations": 2105
+        "recent_citations": 2113
       }
     },
     {
@@ -111513,11 +111594,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 221,
-        "citations": 3228,
+        "papers": 222,
+        "citations": 3233,
         "h_index": 31,
-        "recent_papers": 21,
-        "recent_citations": 752
+        "recent_papers": 22,
+        "recent_citations": 755
       }
     },
     {
@@ -111549,8 +111630,8 @@ window.KOREA_BIO_MAP = {
       "techniques": [
         "미세유체·장기칩",
         "조직공학·바이오프린팅",
-        "머신러닝·AI",
         "MRI·PET 영상",
+        "머신러닝·AI",
         "질량분석"
       ],
       "department": "",
@@ -111569,10 +111650,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 218,
-        "citations": 3222,
+        "citations": 3234,
         "h_index": 27,
         "recent_papers": 78,
-        "recent_citations": 1913
+        "recent_citations": 1925
       }
     },
     {
@@ -111624,10 +111705,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 190,
-        "citations": 4911,
+        "citations": 4929,
         "h_index": 35,
         "recent_papers": 62,
-        "recent_citations": 3528
+        "recent_citations": 3546
       }
     },
     {
@@ -111650,9 +111731,9 @@ window.KOREA_BIO_MAP = {
         "Endoscopic Mucosal Resection",
         "endoscopic submucosal dissection",
         "Stomach Neoplasms",
+        "underwater endoscopic mucosal resection",
         "early gastric cancer",
         "en bloc resection",
-        "underwater endoscopic mucosal resection",
         "Gastric Mucosa",
         "Esophageal Neoplasms"
       ],
@@ -111678,11 +111759,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 1,
       "pubs": {
-        "papers": 203,
-        "citations": 2297,
+        "papers": 205,
+        "citations": 2300,
         "h_index": 27,
-        "recent_papers": 54,
-        "recent_citations": 1259
+        "recent_papers": 56,
+        "recent_citations": 1262
       }
     },
     {
@@ -111734,10 +111815,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 4141,
+        "citations": 4167,
         "h_index": 32,
         "recent_papers": 49,
-        "recent_citations": 1784
+        "recent_citations": 1799
       }
     },
     {
@@ -111787,10 +111868,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 3962,
+        "citations": 3978,
         "h_index": 33,
         "recent_papers": 41,
-        "recent_citations": 2172
+        "recent_citations": 2187
       }
     },
     {
@@ -111841,10 +111922,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 160,
-        "citations": 4090,
+        "citations": 4114,
         "h_index": 35,
         "recent_papers": 92,
-        "recent_citations": 3329
+        "recent_citations": 3353
       }
     },
     {
@@ -111867,9 +111948,9 @@ window.KOREA_BIO_MAP = {
         "Renal Dialysis",
         "diabetic nephropathy",
         "kidney transplantation",
-        "end-stage renal disease",
         "Acute Kidney Injury",
         "Diabetic Nephropathies",
+        "end-stage renal disease",
         "chronic kidney disease",
         "Kidney Failure, Chronic"
       ],
@@ -111896,10 +111977,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 197,
-        "citations": 3217,
+        "citations": 3233,
         "h_index": 30,
         "recent_papers": 62,
-        "recent_citations": 1698
+        "recent_citations": 1708
       }
     },
     {
@@ -111951,10 +112032,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 201,
-        "citations": 4213,
+        "citations": 4229,
         "h_index": 34,
         "recent_papers": 44,
-        "recent_citations": 2161
+        "recent_citations": 2173
       }
     },
     {
@@ -112006,10 +112087,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 6357,
-        "h_index": 45,
+        "citations": 6410,
+        "h_index": 46,
         "recent_papers": 34,
-        "recent_citations": 2342
+        "recent_citations": 2383
       }
     },
     {
@@ -112057,10 +112138,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 1427,
+        "citations": 1445,
         "h_index": 18,
         "recent_papers": 5,
-        "recent_citations": 628
+        "recent_citations": 643
       }
     },
     {
@@ -112111,10 +112192,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 216,
-        "citations": 7904,
+        "citations": 7928,
         "h_index": 50,
         "recent_papers": 28,
-        "recent_citations": 2885
+        "recent_citations": 2900
       }
     },
     {
@@ -112166,10 +112247,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 216,
-        "citations": 4816,
+        "citations": 4841,
         "h_index": 36,
         "recent_papers": 72,
-        "recent_citations": 2354
+        "recent_citations": 2372
       }
     },
     {
@@ -112218,10 +112299,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 226,
-        "citations": 1970,
+        "citations": 1975,
         "h_index": 24,
         "recent_papers": 15,
-        "recent_citations": 783
+        "recent_citations": 784
       }
     },
     {
@@ -112273,10 +112354,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 190,
-        "citations": 4202,
+        "citations": 4221,
         "h_index": 38,
         "recent_papers": 38,
-        "recent_citations": 1947
+        "recent_citations": 1961
       }
     },
     {
@@ -112325,10 +112406,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 194,
-        "citations": 2278,
+        "citations": 2291,
         "h_index": 24,
         "recent_papers": 55,
-        "recent_citations": 1220
+        "recent_citations": 1233
       }
     },
     {
@@ -112385,7 +112466,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://tjkim77.wixsite.com/cmbl/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7678-0478",
       "retired": false,
@@ -112401,10 +112482,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 162,
-        "citations": 4704,
-        "h_index": 37,
+        "citations": 4721,
+        "h_index": 38,
         "recent_papers": 45,
-        "recent_citations": 2160
+        "recent_citations": 2171
       }
     },
     {
@@ -112428,8 +112509,8 @@ window.KOREA_BIO_MAP = {
         "Monocrotaline",
         "pulmonary arterial hypertension",
         "Mucocutaneous Lymph Node Syndrome",
-        "ETA receptor",
         "endothelin-1",
+        "ETA receptor",
         "brain natriuretic peptide",
         "right ventricular hypertrophy"
       ],
@@ -112456,10 +112537,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 199,
-        "citations": 3588,
+        "citations": 3601,
         "h_index": 34,
         "recent_papers": 8,
-        "recent_citations": 1309
+        "recent_citations": 1319
       }
     },
     {
@@ -112510,10 +112591,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 194,
-        "citations": 3816,
-        "h_index": 33,
+        "citations": 3836,
+        "h_index": 34,
         "recent_papers": 15,
-        "recent_citations": 1474
+        "recent_citations": 1491
       }
     },
     {
@@ -112564,10 +112645,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 208,
-        "citations": 3174,
+        "citations": 3190,
         "h_index": 27,
         "recent_papers": 54,
-        "recent_citations": 1607
+        "recent_citations": 1621
       }
     },
     {
@@ -112615,10 +112696,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 209,
-        "citations": 1430,
+        "citations": 1443,
         "h_index": 17,
         "recent_papers": 91,
-        "recent_citations": 1008
+        "recent_citations": 1020
       }
     },
     {
@@ -112667,11 +112748,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 152,
-        "citations": 2465,
+        "papers": 154,
+        "citations": 2469,
         "h_index": 29,
-        "recent_papers": 45,
-        "recent_citations": 1248
+        "recent_papers": 47,
+        "recent_citations": 1252
       }
     },
     {
@@ -112723,10 +112804,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 220,
-        "citations": 3842,
+        "citations": 3853,
         "h_index": 34,
         "recent_papers": 13,
-        "recent_citations": 1099
+        "recent_citations": 1104
       }
     },
     {
@@ -112775,7 +112856,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 5.1,
         "first_author_per_student": 1.7,
         "fwci_median": 1.2,
-        "top10_share": 0.23,
+        "top10_share": 0.22,
         "careers": {
           "faculty": 0,
           "postdoc": 0,
@@ -112799,12 +112880,12 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 9.1,
           "first_author_per_student": 2.8,
           "fwci_median": 1.2,
-          "top10_share": 0.2,
+          "top10_share": 0.18,
           "top_journals": "Applied Sciences; Advanced Functional Materials; Advanced Materials"
         },
         "alumni_url": "https://sites.google.com/site/nanofablab/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7291-1020",
       "retired": false,
@@ -112820,10 +112901,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 7525,
+        "citations": 7546,
         "h_index": 48,
         "recent_papers": 57,
-        "recent_citations": 3863
+        "recent_citations": 3879
       }
     },
     {
@@ -112875,10 +112956,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 6918,
+        "citations": 6953,
         "h_index": 35,
         "recent_papers": 57,
-        "recent_citations": 3973
+        "recent_citations": 4006
       }
     },
     {
@@ -112930,10 +113011,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 194,
-        "citations": 3334,
+        "citations": 3346,
         "h_index": 33,
         "recent_papers": 28,
-        "recent_citations": 1471
+        "recent_citations": 1477
       }
     },
     {
@@ -112983,11 +113064,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 174,
-        "citations": 4030,
+        "papers": 175,
+        "citations": 4036,
         "h_index": 33,
-        "recent_papers": 61,
-        "recent_citations": 2388
+        "recent_papers": 62,
+        "recent_citations": 2394
       }
     },
     {
@@ -113038,10 +113119,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 228,
-        "citations": 4119,
+        "citations": 4134,
         "h_index": 33,
         "recent_papers": 34,
-        "recent_citations": 1504
+        "recent_citations": 1513
       }
     },
     {
@@ -113088,10 +113169,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 247,
-        "citations": 4974,
+        "citations": 5001,
         "h_index": 30,
         "recent_papers": 39,
-        "recent_citations": 3344
+        "recent_citations": 3363
       }
     },
     {
@@ -113122,8 +113203,8 @@ window.KOREA_BIO_MAP = {
       ],
       "techniques": [
         "MRI·PET 영상",
-        "머신러닝·AI",
-        "전기생리"
+        "전기생리",
+        "머신러닝·AI"
       ],
       "department": "",
       "lab": {},
@@ -113141,10 +113222,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 1227,
-        "h_index": 19,
+        "citations": 1235,
+        "h_index": 20,
         "recent_papers": 39,
-        "recent_citations": 833
+        "recent_citations": 840
       }
     },
     {
@@ -113196,10 +113277,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 206,
-        "citations": 4392,
+        "citations": 4408,
         "h_index": 36,
         "recent_papers": 20,
-        "recent_citations": 1416
+        "recent_citations": 1420
       }
     },
     {
@@ -113249,10 +113330,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 173,
-        "citations": 2210,
+        "citations": 2222,
         "h_index": 24,
         "recent_papers": 26,
-        "recent_citations": 1115
+        "recent_citations": 1123
       }
     },
     {
@@ -113278,7 +113359,7 @@ window.KOREA_BIO_MAP = {
         "Helicobacter pylori infection",
         "functional dyspepsia",
         "bismuth quadruple therapy",
-        "gastroesophageal reflux disease"
+        "esophageal motility disorders"
       ],
       "techniques": [
         "MRI·PET 영상",
@@ -113301,10 +113382,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 2781,
+        "citations": 2791,
         "h_index": 27,
         "recent_papers": 42,
-        "recent_citations": 1703
+        "recent_citations": 1712
       }
     },
     {
@@ -113355,10 +113436,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 186,
-        "citations": 5022,
+        "citations": 5038,
         "h_index": 38,
         "recent_papers": 37,
-        "recent_citations": 2523
+        "recent_citations": 2529
       }
     },
     {
@@ -113409,10 +113490,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 191,
-        "citations": 166056,
+        "citations": 167194,
         "h_index": 65,
         "recent_papers": 32,
-        "recent_citations": 101006
+        "recent_citations": 101897
       }
     },
     {
@@ -113433,11 +113514,11 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "Percutaneous Coronary Intervention",
-        "Drug-Eluting Stents",
         "coronary artery disease",
+        "Drug-Eluting Stents",
+        "Coronary Angiography",
         "distal transradial access",
         "atrial fibrillation",
-        "Coronary Angiography",
         "Radial Artery",
         "factor Xa inhibitors"
       ],
@@ -113462,10 +113543,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 3385,
+        "citations": 3397,
         "h_index": 28,
         "recent_papers": 69,
-        "recent_citations": 1715
+        "recent_citations": 1722
       }
     },
     {
@@ -113516,10 +113597,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 4508,
+        "citations": 4514,
         "h_index": 38,
         "recent_papers": 14,
-        "recent_citations": 2119
+        "recent_citations": 2124
       }
     },
     {
@@ -113571,10 +113652,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 127,
-        "citations": 5400,
+        "citations": 5418,
         "h_index": 32,
         "recent_papers": 12,
-        "recent_citations": 1395
+        "recent_citations": 1403
       }
     },
     {
@@ -113619,10 +113700,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 103,
-        "citations": 1366,
+        "citations": 1372,
         "h_index": 20,
         "recent_papers": 33,
-        "recent_citations": 987
+        "recent_citations": 993
       }
     },
     {
@@ -113672,10 +113753,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2021,
+        "citations": 2032,
         "h_index": 17,
         "recent_papers": 19,
-        "recent_citations": 1234
+        "recent_citations": 1245
       }
     },
     {
@@ -113725,10 +113806,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 855,
+        "citations": 862,
         "h_index": 19,
         "recent_papers": 38,
-        "recent_citations": 491
+        "recent_citations": 497
       }
     },
     {
@@ -113776,10 +113857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 2446,
+        "citations": 2459,
         "h_index": 26,
         "recent_papers": 7,
-        "recent_citations": 924
+        "recent_citations": 934
       }
     },
     {
@@ -113831,10 +113912,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 1873,
+        "citations": 1875,
         "h_index": 23,
         "recent_papers": 29,
-        "recent_citations": 949
+        "recent_citations": 951
       }
     },
     {
@@ -113881,10 +113962,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 1185,
+        "citations": 1190,
         "h_index": 18,
         "recent_papers": 14,
-        "recent_citations": 407
+        "recent_citations": 408
       }
     },
     {
@@ -113934,10 +114015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 2540,
+        "citations": 2550,
         "h_index": 27,
         "recent_papers": 30,
-        "recent_citations": 1465
+        "recent_citations": 1474
       }
     },
     {
@@ -113982,10 +114063,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 110,
-        "citations": 1896,
+        "citations": 1900,
         "h_index": 24,
         "recent_papers": 30,
-        "recent_citations": 819
+        "recent_citations": 822
       }
     },
     {
@@ -114034,10 +114115,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 1495,
+        "citations": 1501,
         "h_index": 22,
         "recent_papers": 22,
-        "recent_citations": 557
+        "recent_citations": 561
       }
     },
     {
@@ -114084,10 +114165,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 1190,
+        "citations": 1192,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 462
+        "recent_citations": 464
       }
     },
     {
@@ -114138,10 +114219,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 1054,
+        "citations": 1060,
         "h_index": 20,
         "recent_papers": 6,
-        "recent_citations": 415
+        "recent_citations": 420
       }
     },
     {
@@ -114189,10 +114270,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 763,
-        "h_index": 14,
+        "citations": 769,
+        "h_index": 15,
         "recent_papers": 32,
-        "recent_citations": 573
+        "recent_citations": 579
       }
     },
     {
@@ -114241,10 +114322,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 874,
+        "citations": 880,
         "h_index": 17,
         "recent_papers": 19,
-        "recent_citations": 407
+        "recent_citations": 411
       }
     },
     {
@@ -114339,10 +114420,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 912,
+        "citations": 913,
         "h_index": 18,
         "recent_papers": 13,
-        "recent_citations": 456
+        "recent_citations": 457
       }
     },
     {
@@ -114391,10 +114472,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 1510,
+        "citations": 1515,
         "h_index": 19,
         "recent_papers": 12,
-        "recent_citations": 857
+        "recent_citations": 861
       }
     },
     {
@@ -114442,10 +114523,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 786,
+        "citations": 789,
         "h_index": 18,
         "recent_papers": 30,
-        "recent_citations": 613
+        "recent_citations": 616
       }
     },
     {
@@ -114494,10 +114575,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1084,
+        "citations": 1089,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 530
+        "recent_citations": 532
       }
     },
     {
@@ -114547,10 +114628,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1592,
+        "citations": 1597,
         "h_index": 22,
         "recent_papers": 14,
-        "recent_citations": 649
+        "recent_citations": 653
       }
     },
     {
@@ -114596,10 +114677,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 929,
+        "citations": 935,
         "h_index": 19,
         "recent_papers": 23,
-        "recent_citations": 615
+        "recent_citations": 621
       }
     },
     {
@@ -114621,12 +114702,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "heart failure with preserved ejection fraction",
         "pulmonary hypertension",
-        "heart failure with mildly reduced ejection fraction",
         "end-stage renal disease",
         "right ventricular free wall strain",
         "right ventricular systolic pressure",
-        "guideline-directed medical therapy",
-        "hemodialysis"
+        "hemodialysis",
+        "left atrial pressure",
+        "heart failure diagnosis"
       ],
       "techniques": [
         "MRI·PET 영상"
@@ -114647,10 +114728,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 796,
+        "citations": 802,
         "h_index": 16,
         "recent_papers": 30,
-        "recent_citations": 390
+        "recent_citations": 396
       }
     },
     {
@@ -114698,10 +114779,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 1346,
+        "citations": 1352,
         "h_index": 21,
         "recent_papers": 12,
-        "recent_citations": 944
+        "recent_citations": 950
       }
     },
     {
@@ -114800,10 +114881,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 754,
+        "citations": 758,
         "h_index": 14,
         "recent_papers": 35,
-        "recent_citations": 482
+        "recent_citations": 486
       }
     },
     {
@@ -114853,10 +114934,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 904,
+        "citations": 907,
         "h_index": 16,
         "recent_papers": 20,
-        "recent_citations": 458
+        "recent_citations": 461
       }
     },
     {
@@ -114907,10 +114988,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 5091,
+        "citations": 5103,
         "h_index": 22,
         "recent_papers": 10,
-        "recent_citations": 1624
+        "recent_citations": 1632
       }
     },
     {
@@ -114961,10 +115042,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 4390,
+        "citations": 4398,
         "h_index": 20,
         "recent_papers": 4,
-        "recent_citations": 1044
+        "recent_citations": 1051
       }
     },
     {
@@ -114984,8 +115065,8 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "Liver Neoplasms",
-        "hepatocellular carcinoma",
         "Carcinoma, Hepatocellular",
+        "hepatocellular carcinoma",
         "alpha-Fetoproteins",
         "alpha-fetoprotein",
         "Biomarkers, Tumor",
@@ -115067,10 +115148,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 781,
+        "citations": 784,
         "h_index": 13,
         "recent_papers": 12,
-        "recent_citations": 467
+        "recent_citations": 470
       }
     },
     {
@@ -115118,10 +115199,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1921,
+        "citations": 1926,
         "h_index": 25,
         "recent_papers": 7,
-        "recent_citations": 824
+        "recent_citations": 828
       }
     },
     {
@@ -115170,10 +115251,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 2587,
+        "citations": 2608,
         "h_index": 20,
         "recent_papers": 4,
-        "recent_citations": 791
+        "recent_citations": 803
       }
     },
     {
@@ -115221,10 +115302,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 1058,
+        "citations": 1059,
         "h_index": 13,
         "recent_papers": 10,
-        "recent_citations": 594
+        "recent_citations": 595
       }
     },
     {
@@ -115272,10 +115353,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 705,
+        "citations": 710,
         "h_index": 15,
         "recent_papers": 8,
-        "recent_citations": 273
+        "recent_citations": 276
       }
     },
     {
@@ -115326,10 +115407,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 2178,
+        "citations": 2191,
         "h_index": 25,
         "recent_papers": 16,
-        "recent_citations": 1729
+        "recent_citations": 1742
       }
     },
     {
@@ -115374,10 +115455,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 411,
+        "citations": 416,
         "h_index": 12,
         "recent_papers": 8,
-        "recent_citations": 222
+        "recent_citations": 226
       }
     },
     {
@@ -115424,10 +115505,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 1749,
+        "citations": 1754,
         "h_index": 21,
         "recent_papers": 6,
-        "recent_citations": 540
+        "recent_citations": 541
       }
     },
     {
@@ -115475,10 +115556,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 1028,
+        "citations": 1031,
         "h_index": 11,
         "recent_papers": 1,
-        "recent_citations": 182
+        "recent_citations": 184
       }
     },
     {
@@ -115526,10 +115607,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 579,
+        "citations": 583,
         "h_index": 13,
         "recent_papers": 5,
-        "recent_citations": 243
+        "recent_citations": 246
       }
     },
     {
@@ -115579,10 +115660,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1001,
+        "citations": 1003,
         "h_index": 16,
         "recent_papers": 6,
-        "recent_citations": 531
+        "recent_citations": 534
       }
     },
     {
@@ -115630,10 +115711,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 880,
+        "citations": 886,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 412
+        "recent_citations": 418
       }
     },
     {
@@ -115685,10 +115766,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 381,
-        "citations": 38189,
-        "h_index": 80,
+        "citations": 38360,
+        "h_index": 81,
         "recent_papers": 38,
-        "recent_citations": 12494
+        "recent_citations": 12567
       }
     },
     {
@@ -115713,9 +115794,9 @@ window.KOREA_BIO_MAP = {
         "endoscopic ultrasound",
         "nursing students",
         "Endosonography",
-        "endoscopic ultrasound-guided fine-needle aspiration",
         "carbon pricing",
-        "Crohn Disease"
+        "Crohn Disease",
+        "Cholecystectomy, Laparoscopic"
       ],
       "techniques": [
         "머신러닝·AI",
@@ -115740,10 +115821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 302,
-        "citations": 4476,
+        "citations": 4487,
         "h_index": 34,
         "recent_papers": 53,
-        "recent_citations": 1775
+        "recent_citations": 1784
       }
     },
     {
@@ -115795,10 +115876,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 289,
-        "citations": 8539,
+        "citations": 8572,
         "h_index": 49,
         "recent_papers": 34,
-        "recent_citations": 3875
+        "recent_citations": 3900
       }
     },
     {
@@ -115850,10 +115931,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 192,
-        "citations": 5542,
+        "citations": 5565,
         "h_index": 39,
         "recent_papers": 37,
-        "recent_citations": 3157
+        "recent_citations": 3175
       }
     },
     {
@@ -115903,10 +115984,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 3231,
+        "citations": 3234,
         "h_index": 31,
         "recent_papers": 48,
-        "recent_citations": 1316
+        "recent_citations": 1319
       }
     },
     {
@@ -115956,10 +116037,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 157,
-        "citations": 2417,
+        "citations": 2429,
         "h_index": 29,
         "recent_papers": 23,
-        "recent_citations": 1235
+        "recent_citations": 1244
       }
     },
     {
@@ -116011,10 +116092,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 2214,
+        "citations": 2227,
         "h_index": 24,
         "recent_papers": 29,
-        "recent_citations": 1054
+        "recent_citations": 1060
       }
     },
     {
@@ -116066,10 +116147,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 177,
-        "citations": 4243,
+        "citations": 4257,
         "h_index": 38,
         "recent_papers": 22,
-        "recent_citations": 1975
+        "recent_citations": 1988
       }
     },
     {
@@ -116119,10 +116200,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 2133,
+        "citations": 2137,
         "h_index": 26,
         "recent_papers": 21,
-        "recent_citations": 746
+        "recent_citations": 748
       }
     },
     {
@@ -116170,10 +116251,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 166,
-        "citations": 3337,
+        "citations": 3353,
         "h_index": 31,
         "recent_papers": 12,
-        "recent_citations": 1238
+        "recent_citations": 1245
       }
     },
     {
@@ -116224,10 +116305,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 166,
-        "citations": 5641,
+        "citations": 5662,
         "h_index": 42,
         "recent_papers": 12,
-        "recent_citations": 1782
+        "recent_citations": 1794
       }
     },
     {
@@ -116278,10 +116359,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 160,
-        "citations": 5412,
+        "citations": 5462,
         "h_index": 27,
         "recent_papers": 60,
-        "recent_citations": 4249
+        "recent_citations": 4295
       }
     },
     {
@@ -116329,10 +116410,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 152,
-        "citations": 1595,
+        "citations": 1600,
         "h_index": 23,
         "recent_papers": 36,
-        "recent_citations": 741
+        "recent_citations": 746
       }
     },
     {
@@ -116384,10 +116465,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 2472,
+        "citations": 2478,
         "h_index": 26,
         "recent_papers": 25,
-        "recent_citations": 1352
+        "recent_citations": 1355
       }
     },
     {
@@ -116437,10 +116518,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 2380,
+        "citations": 2389,
         "h_index": 28,
         "recent_papers": 22,
-        "recent_citations": 1349
+        "recent_citations": 1358
       }
     },
     {
@@ -116461,12 +116542,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "chronic rhinosinusitis",
         "Sinusitis",
+        "nasal epithelial cells",
         "rhinitis",
         "Nasal Polyps",
-        "nasal epithelial cells",
+        "Aspergillus fumigatus",
         "Alternaria",
-        "fungal biofilms",
-        "Aspergillus fumigatus"
+        "fungal biofilms"
       ],
       "techniques": [
         "항체 개발",
@@ -116487,11 +116568,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 145,
-        "citations": 2230,
+        "papers": 146,
+        "citations": 2250,
         "h_index": 24,
-        "recent_papers": 28,
-        "recent_citations": 697
+        "recent_papers": 29,
+        "recent_citations": 713
       }
     },
     {
@@ -116537,10 +116618,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 7939,
+        "citations": 7997,
         "h_index": 27,
         "recent_papers": 9,
-        "recent_citations": 4094
+        "recent_citations": 4146
       }
     },
     {
@@ -116591,10 +116672,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 2928,
+        "citations": 2937,
         "h_index": 33,
         "recent_papers": 11,
-        "recent_citations": 1351
+        "recent_citations": 1360
       }
     },
     {
@@ -116616,12 +116697,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "critically ill patients",
         "secondary organizing pneumonia",
-        "methylprednisolone pulse therapy",
         "BioFire FilmArray Pneumonia Panel",
         "antibiotic escalation",
         "organizing pneumonia",
         "COVID-19 pandemic",
-        "in-hospital mortality"
+        "in-hospital mortality",
+        "antibiotic de-escalation"
       ],
       "techniques": [],
       "department": "",
@@ -116640,10 +116721,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 2371,
+        "citations": 2383,
         "h_index": 24,
         "recent_papers": 12,
-        "recent_citations": 1193
+        "recent_citations": 1202
       }
     },
     {
@@ -116694,10 +116775,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 2094,
+        "citations": 2098,
         "h_index": 28,
         "recent_papers": 17,
-        "recent_citations": 1148
+        "recent_citations": 1150
       }
     },
     {
@@ -116850,10 +116931,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 1620,
+        "citations": 1628,
         "h_index": 22,
         "recent_papers": 27,
-        "recent_citations": 832
+        "recent_citations": 840
       }
     },
     {
@@ -116899,10 +116980,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 6088,
-        "h_index": 19,
+        "citations": 6135,
+        "h_index": 20,
         "recent_papers": 32,
-        "recent_citations": 4248
+        "recent_citations": 4291
       }
     },
     {
@@ -116947,10 +117028,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 1680,
+        "citations": 1683,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 481
+        "recent_citations": 483
       }
     },
     {
@@ -117000,10 +117081,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 1782,
+        "citations": 1788,
         "h_index": 23,
         "recent_papers": 16,
-        "recent_citations": 732
+        "recent_citations": 736
       }
     },
     {
@@ -117050,10 +117131,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 971,
-        "h_index": 14,
+        "citations": 976,
+        "h_index": 15,
         "recent_papers": 19,
-        "recent_citations": 311
+        "recent_citations": 314
       }
     },
     {
@@ -117103,10 +117184,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 2476,
+        "citations": 2488,
         "h_index": 26,
         "recent_papers": 14,
-        "recent_citations": 1069
+        "recent_citations": 1079
       }
     },
     {
@@ -117156,10 +117237,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 1968,
+        "citations": 1978,
         "h_index": 23,
         "recent_papers": 12,
-        "recent_citations": 730
+        "recent_citations": 739
       }
     },
     {
@@ -117207,10 +117288,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 941,
+        "citations": 949,
         "h_index": 16,
         "recent_papers": 35,
-        "recent_citations": 677
+        "recent_citations": 682
       }
     },
     {
@@ -117260,10 +117341,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 1274,
+        "citations": 1277,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 420
+        "recent_citations": 422
       }
     },
     {
@@ -117310,11 +117391,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 84,
-        "citations": 3084,
-        "h_index": 30,
-        "recent_papers": 10,
-        "recent_citations": 1084
+        "papers": 83,
+        "citations": 3096,
+        "h_index": 31,
+        "recent_papers": 9,
+        "recent_citations": 1089
       }
     },
     {
@@ -117335,12 +117416,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Taste Disorders",
         "maxillary sinus",
-        "Nasal Polyps",
         "chronic rhinosinusitis",
+        "Nasal Polyps",
         "olfactory dysfunction",
         "Maxillary Sinus Neoplasms",
-        "Taste Threshold",
-        "cholesteatoma"
+        "nasal epithelial cells",
+        "Taste Threshold"
       ],
       "techniques": [
         "나노입자·약물전달"
@@ -117360,11 +117441,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 93,
-        "citations": 1081,
+        "papers": 94,
+        "citations": 1087,
         "h_index": 17,
-        "recent_papers": 20,
-        "recent_citations": 424
+        "recent_papers": 21,
+        "recent_citations": 429
       }
     },
     {
@@ -117412,10 +117493,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 730,
+        "citations": 732,
         "h_index": 13,
         "recent_papers": 7,
-        "recent_citations": 300
+        "recent_citations": 302
       }
     },
     {
@@ -117460,10 +117541,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 1310,
+        "citations": 1322,
         "h_index": 20,
         "recent_papers": 52,
-        "recent_citations": 828
+        "recent_citations": 834
       }
     },
     {
@@ -117511,10 +117592,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 1591,
+        "citations": 1601,
         "h_index": 22,
         "recent_papers": 17,
-        "recent_citations": 1036
+        "recent_citations": 1046
       }
     },
     {
@@ -117560,10 +117641,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 2011,
+        "citations": 2025,
         "h_index": 24,
         "recent_papers": 20,
-        "recent_citations": 1415
+        "recent_citations": 1427
       }
     },
     {
@@ -117613,10 +117694,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 877,
+        "citations": 881,
         "h_index": 17,
         "recent_papers": 10,
-        "recent_citations": 284
+        "recent_citations": 286
       }
     },
     {
@@ -117666,10 +117747,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 3219,
+        "citations": 3231,
         "h_index": 25,
         "recent_papers": 8,
-        "recent_citations": 1701
+        "recent_citations": 1709
       }
     },
     {
@@ -117717,10 +117798,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 1269,
+        "citations": 1280,
         "h_index": 20,
         "recent_papers": 17,
-        "recent_citations": 349
+        "recent_citations": 356
       }
     },
     {
@@ -117771,10 +117852,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 2420,
+        "citations": 2430,
         "h_index": 28,
         "recent_papers": 9,
-        "recent_citations": 898
+        "recent_citations": 907
       }
     },
     {
@@ -117820,10 +117901,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 2443,
+        "citations": 2461,
         "h_index": 27,
         "recent_papers": 16,
-        "recent_citations": 806
+        "recent_citations": 820
       }
     },
     {
@@ -117875,10 +117956,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 1972,
+        "citations": 1980,
         "h_index": 21,
         "recent_papers": 12,
-        "recent_citations": 690
+        "recent_citations": 696
       }
     },
     {
@@ -117927,10 +118008,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 889,
+        "citations": 893,
         "h_index": 16,
         "recent_papers": 14,
-        "recent_citations": 303
+        "recent_citations": 306
       }
     },
     {
@@ -117955,8 +118036,8 @@ window.KOREA_BIO_MAP = {
         "Isodon rubescens",
         "immune cell infiltration",
         "decoy oligonucleotides",
-        "tubulointerstitial fibrosis",
-        "fibrosis"
+        "fibrosis",
+        "tubulointerstitial fibrosis"
       ],
       "techniques": [
         "면역조직화학",
@@ -117978,10 +118059,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 1075,
+        "citations": 1079,
         "h_index": 19,
         "recent_papers": 17,
-        "recent_citations": 508
+        "recent_citations": 512
       }
     },
     {
@@ -118028,10 +118109,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 1687,
+        "citations": 1694,
         "h_index": 23,
         "recent_papers": 10,
-        "recent_citations": 750
+        "recent_citations": 754
       }
     },
     {
@@ -118080,10 +118161,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 1144,
+        "citations": 1145,
         "h_index": 20,
         "recent_papers": 8,
-        "recent_citations": 390
+        "recent_citations": 391
       }
     },
     {
@@ -118133,10 +118214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 1453,
+        "citations": 1474,
         "h_index": 21,
         "recent_papers": 8,
-        "recent_citations": 680
+        "recent_citations": 701
       }
     },
     {
@@ -118184,10 +118265,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 1201,
+        "citations": 1205,
         "h_index": 19,
         "recent_papers": 8,
-        "recent_citations": 246
+        "recent_citations": 250
       }
     },
     {
@@ -118238,10 +118319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 2022,
-        "h_index": 21,
+        "citations": 2037,
+        "h_index": 22,
         "recent_papers": 26,
-        "recent_citations": 958
+        "recent_citations": 969
       }
     },
     {
@@ -118289,7 +118370,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 1191,
+        "citations": 1192,
         "h_index": 13,
         "recent_papers": 18,
         "recent_citations": 460
@@ -118340,10 +118421,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 1249,
+        "citations": 1259,
         "h_index": 19,
         "recent_papers": 14,
-        "recent_citations": 710
+        "recent_citations": 718
       }
     },
     {
@@ -118395,10 +118476,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 2159,
+        "citations": 2170,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 766
+        "recent_citations": 771
       }
     },
     {
@@ -118444,10 +118525,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 932,
+        "citations": 940,
         "h_index": 14,
         "recent_papers": 20,
-        "recent_citations": 788
+        "recent_citations": 796
       }
     },
     {
@@ -118495,7 +118576,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 923,
+        "citations": 924,
         "h_index": 18,
         "recent_papers": 17,
         "recent_citations": 380
@@ -118550,10 +118631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 2623,
+        "citations": 2635,
         "h_index": 18,
         "recent_papers": 7,
-        "recent_citations": 549
+        "recent_citations": 555
       }
     },
     {
@@ -118602,10 +118683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 63,
-        "citations": 657,
+        "citations": 664,
         "h_index": 14,
         "recent_papers": 20,
-        "recent_citations": 348
+        "recent_citations": 354
       }
     },
     {
@@ -118656,10 +118737,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 17,
-        "citations": 1403,
+        "citations": 1413,
         "h_index": 14,
         "recent_papers": 0,
-        "recent_citations": 766
+        "recent_citations": 776
       }
     },
     {
@@ -118707,10 +118788,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 3033,
+        "citations": 3047,
         "h_index": 27,
         "recent_papers": 13,
-        "recent_citations": 1229
+        "recent_citations": 1239
       }
     },
     {
@@ -118758,7 +118839,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 684,
+        "citations": 685,
         "h_index": 15,
         "recent_papers": 3,
         "recent_citations": 214
@@ -118860,10 +118941,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 355,
-        "citations": 7325,
-        "h_index": 42,
+        "citations": 7361,
+        "h_index": 43,
         "recent_papers": 65,
-        "recent_citations": 3652
+        "recent_citations": 3682
       }
     },
     {
@@ -118915,10 +118996,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 245,
-        "citations": 7676,
+        "citations": 7737,
         "h_index": 32,
         "recent_papers": 38,
-        "recent_citations": 4506
+        "recent_citations": 4549
       }
     },
     {
@@ -118969,10 +119050,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 250,
-        "citations": 11356,
+        "citations": 11404,
         "h_index": 61,
         "recent_papers": 38,
-        "recent_citations": 4565
+        "recent_citations": 4596
       }
     },
     {
@@ -119024,10 +119105,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 241,
-        "citations": 5232,
+        "citations": 5247,
         "h_index": 43,
         "recent_papers": 22,
-        "recent_citations": 1579
+        "recent_citations": 1591
       }
     },
     {
@@ -119079,10 +119160,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 206,
-        "citations": 6436,
+        "citations": 6478,
         "h_index": 40,
         "recent_papers": 70,
-        "recent_citations": 3558
+        "recent_citations": 3591
       }
     },
     {
@@ -119133,10 +119214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 251,
-        "citations": 4153,
+        "citations": 4182,
         "h_index": 32,
         "recent_papers": 47,
-        "recent_citations": 1985
+        "recent_citations": 2008
       }
     },
     {
@@ -119187,10 +119268,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 204,
-        "citations": 5037,
-        "h_index": 37,
+        "citations": 5063,
+        "h_index": 38,
         "recent_papers": 56,
-        "recent_citations": 2197
+        "recent_citations": 2215
       }
     },
     {
@@ -119238,10 +119319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 232,
-        "citations": 3989,
+        "citations": 4001,
         "h_index": 36,
         "recent_papers": 29,
-        "recent_citations": 1432
+        "recent_citations": 1439
       }
     },
     {
@@ -119263,8 +119344,8 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Percutaneous Coronary Intervention",
         "Fractional Flow Reserve, Myocardial",
-        "fractional flow reserve",
         "acute myocardial infarction",
+        "fractional flow reserve",
         "coronary artery disease",
         "myocardial infarction",
         "Coronary Angiography",
@@ -119291,10 +119372,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 4377,
+        "citations": 4389,
         "h_index": 33,
         "recent_papers": 73,
-        "recent_citations": 3042
+        "recent_citations": 3048
       }
     },
     {
@@ -119342,10 +119423,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 209,
-        "citations": 1843,
+        "citations": 1846,
         "h_index": 24,
         "recent_papers": 42,
-        "recent_citations": 859
+        "recent_citations": 861
       }
     },
     {
@@ -119396,10 +119477,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 195,
-        "citations": 4530,
+        "citations": 4551,
         "h_index": 40,
         "recent_papers": 23,
-        "recent_citations": 1823
+        "recent_citations": 1835
       }
     },
     {
@@ -119450,10 +119531,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 183,
-        "citations": 6357,
+        "citations": 6371,
         "h_index": 50,
         "recent_papers": 17,
-        "recent_citations": 1739
+        "recent_citations": 1746
       }
     },
     {
@@ -119500,7 +119581,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 173,
-        "citations": 2570,
+        "citations": 2571,
         "h_index": 23,
         "recent_papers": 23,
         "recent_citations": 1516
@@ -119550,10 +119631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 5459,
+        "citations": 5488,
         "h_index": 33,
         "recent_papers": 39,
-        "recent_citations": 2993
+        "recent_citations": 3016
       }
     },
     {
@@ -119602,10 +119683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 154,
-        "citations": 2926,
+        "citations": 2939,
         "h_index": 33,
         "recent_papers": 7,
-        "recent_citations": 985
+        "recent_citations": 990
       }
     },
     {
@@ -119655,10 +119736,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 162,
-        "citations": 1856,
+        "citations": 1871,
         "h_index": 24,
         "recent_papers": 29,
-        "recent_citations": 932
+        "recent_citations": 945
       }
     },
     {
@@ -119706,10 +119787,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 168,
-        "citations": 3485,
+        "citations": 3496,
         "h_index": 31,
         "recent_papers": 26,
-        "recent_citations": 1250
+        "recent_citations": 1258
       }
     },
     {
@@ -119758,10 +119839,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 2761,
+        "citations": 2775,
         "h_index": 29,
         "recent_papers": 34,
-        "recent_citations": 1857
+        "recent_citations": 1869
       }
     },
     {
@@ -119787,8 +119868,8 @@ window.KOREA_BIO_MAP = {
         "Ventricular Fibrillation",
         "atrial fibrillation",
         "acute myocardial infarction",
-        "Percutaneous Coronary Intervention",
-        "right ventricular pacing"
+        "right ventricular pacing",
+        "Percutaneous Coronary Intervention"
       ],
       "techniques": [
         "전기생리",
@@ -119812,7 +119893,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 1332,
+        "citations": 1334,
         "h_index": 19,
         "recent_papers": 39,
         "recent_citations": 545
@@ -119860,10 +119941,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 170,
-        "citations": 2129,
+        "citations": 2135,
         "h_index": 24,
         "recent_papers": 15,
-        "recent_citations": 878
+        "recent_citations": 881
       }
     },
     {
@@ -119914,10 +119995,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 143,
-        "citations": 2447,
+        "citations": 2458,
         "h_index": 25,
         "recent_papers": 44,
-        "recent_citations": 1112
+        "recent_citations": 1120
       }
     },
     {
@@ -119967,10 +120048,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 150,
-        "citations": 1673,
+        "citations": 1682,
         "h_index": 22,
         "recent_papers": 47,
-        "recent_citations": 836
+        "recent_citations": 843
       }
     },
     {
@@ -120018,10 +120099,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 152,
-        "citations": 2667,
+        "citations": 2681,
         "h_index": 30,
         "recent_papers": 20,
-        "recent_citations": 1308
+        "recent_citations": 1320
       }
     },
     {
@@ -120066,10 +120147,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 1104,
+        "citations": 1107,
         "h_index": 17,
         "recent_papers": 23,
-        "recent_citations": 533
+        "recent_citations": 536
       }
     },
     {
@@ -120119,10 +120200,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 3898,
-        "h_index": 34,
+        "citations": 3919,
+        "h_index": 35,
         "recent_papers": 18,
-        "recent_citations": 1727
+        "recent_citations": 1745
       }
     },
     {
@@ -120173,10 +120254,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 1866,
+        "citations": 1877,
         "h_index": 22,
         "recent_papers": 43,
-        "recent_citations": 1045
+        "recent_citations": 1053
       }
     },
     {
@@ -120226,11 +120307,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 148,
-        "citations": 4362,
+        "papers": 149,
+        "citations": 4385,
         "h_index": 38,
-        "recent_papers": 21,
-        "recent_citations": 1280
+        "recent_papers": 22,
+        "recent_citations": 1292
       }
     },
     {
@@ -120255,8 +120336,8 @@ window.KOREA_BIO_MAP = {
         "Liver Cirrhosis",
         "Sestrins",
         "hepatic stellate cell activation",
-        "Transforming Growth Factor beta",
-        "NF-E2-Related Factor 2"
+        "NF-E2-Related Factor 2",
+        "Transforming Growth Factor beta"
       ],
       "techniques": [
         "단백체",
@@ -120281,10 +120362,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 7918,
+        "citations": 7953,
         "h_index": 48,
         "recent_papers": 20,
-        "recent_citations": 3332
+        "recent_citations": 3355
       }
     },
     {
@@ -120334,10 +120415,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 1647,
+        "citations": 1648,
         "h_index": 21,
         "recent_papers": 17,
-        "recent_citations": 461
+        "recent_citations": 462
       }
     },
     {
@@ -120388,10 +120469,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 4990,
+        "citations": 5003,
         "h_index": 42,
         "recent_papers": 22,
-        "recent_citations": 1533
+        "recent_citations": 1543
       }
     },
     {
@@ -120442,10 +120523,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 131,
-        "citations": 3757,
+        "citations": 3770,
         "h_index": 33,
         "recent_papers": 16,
-        "recent_citations": 979
+        "recent_citations": 983
       }
     },
     {
@@ -120496,10 +120577,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 2919,
+        "citations": 2928,
         "h_index": 25,
         "recent_papers": 49,
-        "recent_citations": 1908
+        "recent_citations": 1916
       }
     },
     {
@@ -120550,10 +120631,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 5097,
+        "citations": 5119,
         "h_index": 42,
         "recent_papers": 6,
-        "recent_citations": 2194
+        "recent_citations": 2212
       }
     },
     {
@@ -120603,10 +120684,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 2139,
+        "citations": 2157,
         "h_index": 24,
         "recent_papers": 23,
-        "recent_citations": 1193
+        "recent_citations": 1206
       }
     },
     {
@@ -120656,11 +120737,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 79,
-        "citations": 3509,
+        "papers": 80,
+        "citations": 3521,
         "h_index": 33,
-        "recent_papers": 6,
-        "recent_citations": 756
+        "recent_papers": 7,
+        "recent_citations": 763
       }
     },
     {
@@ -120710,10 +120791,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 2111,
+        "citations": 2115,
         "h_index": 22,
         "recent_papers": 22,
-        "recent_citations": 919
+        "recent_citations": 922
       }
     },
     {
@@ -120764,10 +120845,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 8486,
+        "citations": 8512,
         "h_index": 41,
         "recent_papers": 11,
-        "recent_citations": 1323
+        "recent_citations": 1334
       }
     },
     {
@@ -120817,10 +120898,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 120,
-        "citations": 2904,
+        "citations": 2916,
         "h_index": 36,
         "recent_papers": 26,
-        "recent_citations": 1051
+        "recent_citations": 1057
       }
     },
     {
@@ -120867,10 +120948,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 101,
-        "citations": 1412,
+        "citations": 1416,
         "h_index": 19,
         "recent_papers": 18,
-        "recent_citations": 501
+        "recent_citations": 502
       }
     },
     {
@@ -120891,12 +120972,12 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "post-exertional malaise",
         "Pulmonary Disease, Chronic Obstructive",
+        "ethical sensitivity",
         "multisystem symptoms",
         "Nursing Staff, Hospital",
         "Frailty",
-        "textbook development",
-        "Health Care Costs",
-        "Post-Acute COVID-19 Syndrome"
+        "Psychological Safety",
+        "textbook development"
       ],
       "techniques": [],
       "department": "",
@@ -120914,11 +120995,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 95,
-        "citations": 2568,
+        "papers": 96,
+        "citations": 2582,
         "h_index": 29,
-        "recent_papers": 24,
-        "recent_citations": 1530
+        "recent_papers": 25,
+        "recent_citations": 1542
       }
     },
     {
@@ -120966,10 +121047,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 1245,
+        "citations": 1252,
         "h_index": 22,
         "recent_papers": 44,
-        "recent_citations": 753
+        "recent_citations": 758
       }
     },
     {
@@ -121020,10 +121101,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 2614,
+        "citations": 2623,
         "h_index": 31,
         "recent_papers": 11,
-        "recent_citations": 550
+        "recent_citations": 554
       }
     },
     {
@@ -121071,10 +121152,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 1810,
+        "citations": 1817,
         "h_index": 22,
         "recent_papers": 23,
-        "recent_citations": 944
+        "recent_citations": 951
       }
     },
     {
@@ -121093,13 +121174,13 @@ window.KOREA_BIO_MAP = {
       "position": "",
       "company": "",
       "keywords": [
-        "FaDu cells",
         "proteoglycan loss",
+        "FaDu cells",
         "25-hydroxycholesterol",
         "Hydroxycholesterols",
-        "cholesterol 25-hydroxylase",
         "Osteoarthritis",
         "Chondrocytes",
+        "cholesterol 25-hydroxylase",
         "apoptosis"
       ],
       "techniques": [
@@ -121124,11 +121205,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 110,
-        "citations": 3823,
+        "papers": 111,
+        "citations": 3835,
         "h_index": 38,
-        "recent_papers": 13,
-        "recent_citations": 1387
+        "recent_papers": 14,
+        "recent_citations": 1394
       }
     },
     {
@@ -121178,10 +121259,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 95,
-        "citations": 1235,
+        "citations": 1242,
         "h_index": 21,
         "recent_papers": 8,
-        "recent_citations": 398
+        "recent_citations": 402
       }
     },
     {
@@ -121231,11 +121312,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 92,
-        "citations": 2271,
+        "papers": 91,
+        "citations": 2282,
         "h_index": 28,
-        "recent_papers": 27,
-        "recent_citations": 1462
+        "recent_papers": 26,
+        "recent_citations": 1472
       }
     },
     {
@@ -121285,10 +121366,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 2273,
+        "citations": 2282,
         "h_index": 28,
         "recent_papers": 7,
-        "recent_citations": 430
+        "recent_citations": 435
       }
     },
     {
@@ -121337,10 +121418,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 1097,
+        "citations": 1103,
         "h_index": 19,
         "recent_papers": 20,
-        "recent_citations": 446
+        "recent_citations": 451
       }
     },
     {
@@ -121391,10 +121472,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 3291,
+        "citations": 3299,
         "h_index": 33,
         "recent_papers": 16,
-        "recent_citations": 985
+        "recent_citations": 988
       }
     },
     {
@@ -121442,10 +121523,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 910,
+        "citations": 920,
         "h_index": 17,
         "recent_papers": 33,
-        "recent_citations": 478
+        "recent_citations": 487
       }
     },
     {
@@ -121496,10 +121577,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 1062,
+        "citations": 1074,
         "h_index": 13,
         "recent_papers": 25,
-        "recent_citations": 597
+        "recent_citations": 606
       }
     },
     {
@@ -121548,7 +121629,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 2360,
+        "citations": 2362,
         "h_index": 25,
         "recent_papers": 9,
         "recent_citations": 557
@@ -121600,10 +121681,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2420,
+        "citations": 2437,
         "h_index": 21,
         "recent_papers": 27,
-        "recent_citations": 1465
+        "recent_citations": 1481
       }
     },
     {
@@ -121651,10 +121732,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 692,
+        "citations": 698,
         "h_index": 16,
         "recent_papers": 18,
-        "recent_citations": 417
+        "recent_citations": 423
       }
     },
     {
@@ -121702,10 +121783,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 1400,
+        "citations": 1403,
         "h_index": 19,
         "recent_papers": 18,
-        "recent_citations": 844
+        "recent_citations": 847
       }
     },
     {
@@ -121754,10 +121835,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 636,
+        "citations": 639,
         "h_index": 13,
         "recent_papers": 37,
-        "recent_citations": 458
+        "recent_citations": 461
       }
     },
     {
@@ -121853,10 +121934,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 961,
+        "citations": 972,
         "h_index": 16,
         "recent_papers": 35,
-        "recent_citations": 643
+        "recent_citations": 653
       }
     },
     {
@@ -121906,10 +121987,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 1039,
+        "citations": 1045,
         "h_index": 15,
         "recent_papers": 18,
-        "recent_citations": 633
+        "recent_citations": 639
       }
     },
     {
@@ -121959,10 +122040,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 162,
-        "citations": 3631,
+        "citations": 3648,
         "h_index": 34,
         "recent_papers": 12,
-        "recent_citations": 1352
+        "recent_citations": 1367
       }
     },
     {
@@ -122013,10 +122094,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 268,
-        "citations": 11395,
+        "citations": 11438,
         "h_index": 59,
         "recent_papers": 48,
-        "recent_citations": 4890
+        "recent_citations": 4924
       }
     },
     {
@@ -122067,10 +122148,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 238,
-        "citations": 8231,
+        "citations": 8256,
         "h_index": 51,
         "recent_papers": 18,
-        "recent_citations": 2719
+        "recent_citations": 2735
       }
     },
     {
@@ -122120,10 +122201,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 5406,
+        "citations": 5428,
         "h_index": 43,
         "recent_papers": 11,
-        "recent_citations": 1707
+        "recent_citations": 1722
       }
     },
     {
@@ -122175,10 +122256,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 179,
-        "citations": 7500,
+        "citations": 7544,
         "h_index": 39,
         "recent_papers": 23,
-        "recent_citations": 4798
+        "recent_citations": 4839
       }
     },
     {
@@ -122227,10 +122308,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 188,
-        "citations": 3896,
+        "citations": 3919,
         "h_index": 31,
         "recent_papers": 30,
-        "recent_citations": 1864
+        "recent_citations": 1884
       }
     },
     {
@@ -122275,10 +122356,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 2089,
+        "citations": 2094,
         "h_index": 25,
         "recent_papers": 26,
-        "recent_citations": 1030
+        "recent_citations": 1033
       }
     },
     {
@@ -122330,10 +122411,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 4051,
+        "citations": 4071,
         "h_index": 36,
         "recent_papers": 22,
-        "recent_citations": 1845
+        "recent_citations": 1860
       }
     },
     {
@@ -122381,10 +122462,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 169,
-        "citations": 5697,
+        "citations": 5721,
         "h_index": 30,
         "recent_papers": 90,
-        "recent_citations": 3873
+        "recent_citations": 3894
       }
     },
     {
@@ -122434,10 +122515,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 5046,
+        "citations": 5084,
         "h_index": 33,
         "recent_papers": 25,
-        "recent_citations": 2560
+        "recent_citations": 2591
       }
     },
     {
@@ -122488,10 +122569,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 1822,
+        "citations": 1833,
         "h_index": 25,
         "recent_papers": 22,
-        "recent_citations": 1057
+        "recent_citations": 1067
       }
     },
     {
@@ -122541,10 +122622,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 1913,
+        "citations": 1923,
         "h_index": 24,
         "recent_papers": 12,
-        "recent_citations": 736
+        "recent_citations": 741
       }
     },
     {
@@ -122592,10 +122673,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 3200,
+        "citations": 3217,
         "h_index": 27,
         "recent_papers": 35,
-        "recent_citations": 1479
+        "recent_citations": 1492
       }
     },
     {
@@ -122644,10 +122725,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 1228,
+        "citations": 1235,
         "h_index": 18,
         "recent_papers": 20,
-        "recent_citations": 526
+        "recent_citations": 532
       }
     },
     {
@@ -122695,10 +122776,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 1635,
+        "citations": 1650,
         "h_index": 22,
         "recent_papers": 38,
-        "recent_citations": 1031
+        "recent_citations": 1045
       }
     },
     {
@@ -122749,10 +122830,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 3758,
+        "citations": 3769,
         "h_index": 33,
         "recent_papers": 25,
-        "recent_citations": 1264
+        "recent_citations": 1270
       }
     },
     {
@@ -122803,10 +122884,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 152,
-        "citations": 1903,
+        "citations": 1906,
         "h_index": 22,
         "recent_papers": 10,
-        "recent_citations": 569
+        "recent_citations": 572
       }
     },
     {
@@ -122857,10 +122938,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 139,
-        "citations": 5132,
+        "citations": 5147,
         "h_index": 41,
         "recent_papers": 10,
-        "recent_citations": 1499
+        "recent_citations": 1505
       }
     },
     {
@@ -122911,10 +122992,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 5247,
+        "citations": 5279,
         "h_index": 26,
         "recent_papers": 28,
-        "recent_citations": 1195
+        "recent_citations": 1219
       }
     },
     {
@@ -122962,10 +123043,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 1963,
+        "citations": 1976,
         "h_index": 24,
         "recent_papers": 35,
-        "recent_citations": 1315
+        "recent_citations": 1325
       }
     },
     {
@@ -123017,10 +123098,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 3681,
+        "citations": 3687,
         "h_index": 36,
         "recent_papers": 28,
-        "recent_citations": 1452
+        "recent_citations": 1456
       }
     },
     {
@@ -123069,10 +123150,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 845,
-        "h_index": 16,
+        "citations": 852,
+        "h_index": 17,
         "recent_papers": 25,
-        "recent_citations": 545
+        "recent_citations": 551
       }
     },
     {
@@ -123123,10 +123204,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 7478,
+        "citations": 7521,
         "h_index": 35,
         "recent_papers": 38,
-        "recent_citations": 4770
+        "recent_citations": 4811
       }
     },
     {
@@ -123174,10 +123255,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 4338,
+        "citations": 4352,
         "h_index": 35,
         "recent_papers": 10,
-        "recent_citations": 1165
+        "recent_citations": 1174
       }
     },
     {
@@ -123226,10 +123307,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 3802,
+        "citations": 3825,
         "h_index": 32,
         "recent_papers": 34,
-        "recent_citations": 1146
+        "recent_citations": 1154
       }
     },
     {
@@ -123277,10 +123358,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 780,
+        "citations": 781,
         "h_index": 15,
         "recent_papers": 32,
-        "recent_citations": 445
+        "recent_citations": 446
       }
     },
     {
@@ -123326,10 +123407,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 102,
-        "citations": 5325,
+        "citations": 5435,
         "h_index": 17,
         "recent_papers": 44,
-        "recent_citations": 2766
+        "recent_citations": 2857
       }
     },
     {
@@ -123377,10 +123458,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 1363,
+        "citations": 1373,
         "h_index": 20,
         "recent_papers": 21,
-        "recent_citations": 564
+        "recent_citations": 565
       }
     },
     {
@@ -123431,10 +123512,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1908,
-        "h_index": 25,
+        "citations": 1918,
+        "h_index": 26,
         "recent_papers": 12,
-        "recent_citations": 597
+        "recent_citations": 600
       }
     },
     {
@@ -123480,10 +123561,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 1984,
+        "citations": 1994,
         "h_index": 26,
         "recent_papers": 22,
-        "recent_citations": 1163
+        "recent_citations": 1171
       }
     },
     {
@@ -123535,10 +123616,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 2106,
+        "citations": 2113,
         "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 767
+        "recent_citations": 772
       }
     },
     {
@@ -123589,10 +123670,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2074,
+        "citations": 2088,
         "h_index": 26,
         "recent_papers": 28,
-        "recent_citations": 1156
+        "recent_citations": 1162
       }
     },
     {
@@ -123642,10 +123723,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 2603,
+        "citations": 2608,
         "h_index": 21,
         "recent_papers": 17,
-        "recent_citations": 1386
+        "recent_citations": 1389
       }
     },
     {
@@ -123694,10 +123775,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 804,
+        "citations": 815,
         "h_index": 17,
         "recent_papers": 35,
-        "recent_citations": 502
+        "recent_citations": 512
       }
     },
     {
@@ -123746,10 +123827,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 988,
+        "citations": 996,
         "h_index": 17,
         "recent_papers": 69,
-        "recent_citations": 980
+        "recent_citations": 988
       }
     },
     {
@@ -123794,10 +123875,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 1570,
+        "citations": 1588,
         "h_index": 23,
         "recent_papers": 31,
-        "recent_citations": 1039
+        "recent_citations": 1054
       }
     },
     {
@@ -123845,10 +123926,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 2493,
+        "citations": 2504,
         "h_index": 20,
         "recent_papers": 41,
-        "recent_citations": 2008
+        "recent_citations": 2018
       }
     },
     {
@@ -123897,10 +123978,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1161,
+        "citations": 1162,
         "h_index": 18,
         "recent_papers": 14,
-        "recent_citations": 506
+        "recent_citations": 507
       }
     },
     {
@@ -123947,7 +124028,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 810,
+        "citations": 811,
         "h_index": 16,
         "recent_papers": 13,
         "recent_citations": 491
@@ -124000,10 +124081,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 2862,
+        "citations": 2880,
         "h_index": 27,
         "recent_papers": 23,
-        "recent_citations": 1194
+        "recent_citations": 1209
       }
     },
     {
@@ -124054,10 +124135,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 6717,
+        "citations": 6765,
         "h_index": 33,
         "recent_papers": 20,
-        "recent_citations": 4875
+        "recent_citations": 4923
       }
     },
     {
@@ -124107,10 +124188,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 2757,
-        "h_index": 29,
+        "citations": 2769,
+        "h_index": 30,
         "recent_papers": 6,
-        "recent_citations": 507
+        "recent_citations": 511
       }
     },
     {
@@ -124136,7 +124217,7 @@ window.KOREA_BIO_MAP = {
         "gtfB",
         "gtfD",
         "gtfC",
-        "Biofilms"
+        "RelA"
       ],
       "techniques": [
         "질량분석",
@@ -124161,10 +124242,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 2921,
+        "citations": 2935,
         "h_index": 30,
         "recent_papers": 8,
-        "recent_citations": 935
+        "recent_citations": 946
       }
     },
     {
@@ -124211,10 +124292,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 6604,
+        "citations": 6640,
         "h_index": 28,
         "recent_papers": 5,
-        "recent_citations": 2253
+        "recent_citations": 2269
       }
     },
     {
@@ -124262,10 +124343,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 904,
-        "h_index": 15,
+        "citations": 910,
+        "h_index": 16,
         "recent_papers": 5,
-        "recent_citations": 292
+        "recent_citations": 295
       }
     },
     {
@@ -124312,10 +124393,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 2263,
+        "citations": 2271,
         "h_index": 29,
         "recent_papers": 5,
-        "recent_citations": 569
+        "recent_citations": 574
       }
     },
     {
@@ -124363,10 +124444,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 669,
+        "citations": 681,
         "h_index": 13,
         "recent_papers": 63,
-        "recent_citations": 650
+        "recent_citations": 662
       }
     },
     {
@@ -124415,10 +124496,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 935,
+        "citations": 940,
         "h_index": 16,
         "recent_papers": 27,
-        "recent_citations": 647
+        "recent_citations": 651
       }
     },
     {
@@ -124463,10 +124544,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 73,
-        "citations": 2702,
+        "citations": 2719,
         "h_index": 29,
         "recent_papers": 17,
-        "recent_citations": 959
+        "recent_citations": 972
       }
     },
     {
@@ -124516,10 +124597,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 948,
+        "citations": 951,
         "h_index": 18,
         "recent_papers": 9,
-        "recent_citations": 421
+        "recent_citations": 424
       }
     },
     {
@@ -124568,10 +124649,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 3246,
+        "citations": 3274,
         "h_index": 28,
         "recent_papers": 5,
-        "recent_citations": 1680
+        "recent_citations": 1704
       }
     },
     {
@@ -124620,10 +124701,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1554,
+        "citations": 1562,
         "h_index": 23,
         "recent_papers": 29,
-        "recent_citations": 679
+        "recent_citations": 684
       }
     },
     {
@@ -124668,10 +124749,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 663,
+        "citations": 667,
         "h_index": 14,
         "recent_papers": 20,
-        "recent_citations": 346
+        "recent_citations": 350
       }
     },
     {
@@ -124717,10 +124798,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 1087,
+        "citations": 1093,
         "h_index": 18,
         "recent_papers": 18,
-        "recent_citations": 525
+        "recent_citations": 530
       }
     },
     {
@@ -124765,10 +124846,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 1106,
+        "citations": 1111,
         "h_index": 21,
         "recent_papers": 21,
-        "recent_citations": 554
+        "recent_citations": 559
       }
     },
     {
@@ -124817,10 +124898,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 699,
+        "citations": 703,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 313
+        "recent_citations": 317
       }
     },
     {
@@ -124868,10 +124949,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 875,
+        "citations": 876,
         "h_index": 17,
         "recent_papers": 8,
-        "recent_citations": 399
+        "recent_citations": 400
       }
     },
     {
@@ -124919,10 +125000,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 1170,
+        "citations": 1174,
         "h_index": 21,
         "recent_papers": 6,
-        "recent_citations": 451
+        "recent_citations": 454
       }
     },
     {
@@ -124971,10 +125052,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1424,
+        "citations": 1427,
         "h_index": 21,
         "recent_papers": 6,
-        "recent_citations": 470
+        "recent_citations": 471
       }
     },
     {
@@ -125022,10 +125103,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 857,
+        "citations": 867,
         "h_index": 16,
         "recent_papers": 18,
-        "recent_citations": 624
+        "recent_citations": 634
       }
     },
     {
@@ -125073,10 +125154,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 176,
-        "citations": 3244,
+        "citations": 3253,
         "h_index": 32,
         "recent_papers": 25,
-        "recent_citations": 1544
+        "recent_citations": 1549
       }
     },
     {
@@ -125124,10 +125205,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 858,
+        "citations": 873,
         "h_index": 15,
         "recent_papers": 35,
-        "recent_citations": 727
+        "recent_citations": 742
       }
     },
     {
@@ -125178,10 +125259,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 2839,
+        "citations": 2856,
         "h_index": 28,
         "recent_papers": 25,
-        "recent_citations": 1894
+        "recent_citations": 1908
       }
     },
     {
@@ -125231,10 +125312,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 4730,
+        "citations": 4746,
         "h_index": 29,
         "recent_papers": 7,
-        "recent_citations": 1412
+        "recent_citations": 1417
       }
     },
     {
@@ -125281,10 +125362,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 736,
+        "citations": 737,
         "h_index": 14,
         "recent_papers": 13,
-        "recent_citations": 385
+        "recent_citations": 386
       }
     },
     {
@@ -125331,10 +125412,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 1749,
+        "citations": 1757,
         "h_index": 14,
         "recent_papers": 13,
-        "recent_citations": 1388
+        "recent_citations": 1395
       }
     },
     {
@@ -125383,10 +125464,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1005,
+        "citations": 1008,
         "h_index": 19,
         "recent_papers": 22,
-        "recent_citations": 613
+        "recent_citations": 616
       }
     },
     {
@@ -125434,10 +125515,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1978,
+        "citations": 1985,
         "h_index": 21,
         "recent_papers": 13,
-        "recent_citations": 1232
+        "recent_citations": 1238
       }
     },
     {
@@ -125487,10 +125568,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 596,
+        "citations": 603,
         "h_index": 15,
         "recent_papers": 32,
-        "recent_citations": 486
+        "recent_citations": 493
       }
     },
     {
@@ -125512,16 +125593,16 @@ window.KOREA_BIO_MAP = {
         "Ovarian Neoplasms",
         "ovarian cancer",
         "Solanum nigrum",
-        "SKOV3 cells",
         "MMP-2",
+        "SKOV3 cells",
         "Antineoplastic Agents, Phytogenic",
         "AKT/NF-κB signaling",
         "endometriosis"
       ],
       "techniques": [
         "종양 이종이식 모델",
-        "엑소좀·세포외소포",
         "미세유체·장기칩",
+        "엑소좀·세포외소포",
         "유세포분석",
         "RNA 치료제·siRNA"
       ],
@@ -125541,10 +125622,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 1360,
+        "citations": 1365,
         "h_index": 23,
         "recent_papers": 8,
-        "recent_citations": 718
+        "recent_citations": 722
       }
     },
     {
@@ -125593,10 +125674,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 684,
-        "h_index": 15,
+        "citations": 694,
+        "h_index": 16,
         "recent_papers": 19,
-        "recent_citations": 457
+        "recent_citations": 465
       }
     },
     {
@@ -125644,10 +125725,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 789,
+        "citations": 792,
         "h_index": 16,
         "recent_papers": 8,
-        "recent_citations": 302
+        "recent_citations": 305
       }
     },
     {
@@ -125695,10 +125776,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 760,
+        "citations": 761,
         "h_index": 17,
         "recent_papers": 8,
-        "recent_citations": 332
+        "recent_citations": 333
       }
     },
     {
@@ -125743,10 +125824,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1148,
+        "citations": 1156,
         "h_index": 19,
         "recent_papers": 11,
-        "recent_citations": 691
+        "recent_citations": 696
       }
     },
     {
@@ -125795,10 +125876,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 5779,
+        "citations": 5799,
         "h_index": 17,
         "recent_papers": 11,
-        "recent_citations": 2220
+        "recent_citations": 2230
       }
     },
     {
@@ -125849,10 +125930,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1463,
+        "citations": 1477,
         "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 740
+        "recent_citations": 749
       }
     },
     {
@@ -125897,10 +125978,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 727,
+        "citations": 734,
         "h_index": 14,
         "recent_papers": 12,
-        "recent_citations": 716
+        "recent_citations": 723
       }
     },
     {
@@ -125947,10 +126028,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 787,
+        "citations": 789,
         "h_index": 14,
         "recent_papers": 7,
-        "recent_citations": 335
+        "recent_citations": 336
       }
     },
     {
@@ -126034,10 +126115,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 291,
-        "citations": 8846,
-        "h_index": 44,
+        "citations": 8895,
+        "h_index": 45,
         "recent_papers": 40,
-        "recent_citations": 5841
+        "recent_citations": 5885
       }
     },
     {
@@ -126088,10 +126169,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 384,
-        "citations": 19408,
+        "citations": 19470,
         "h_index": 72,
         "recent_papers": 39,
-        "recent_citations": 6295
+        "recent_citations": 6334
       }
     },
     {
@@ -126143,10 +126224,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 335,
-        "citations": 6246,
+        "citations": 6257,
         "h_index": 40,
         "recent_papers": 54,
-        "recent_citations": 2227
+        "recent_citations": 2236
       }
     },
     {
@@ -126196,10 +126277,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 287,
-        "citations": 5574,
+        "citations": 5623,
         "h_index": 37,
         "recent_papers": 23,
-        "recent_citations": 2141
+        "recent_citations": 2180
       }
     },
     {
@@ -126247,10 +126328,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 190,
-        "citations": 9620,
+        "citations": 9647,
         "h_index": 56,
         "recent_papers": 44,
-        "recent_citations": 5164
+        "recent_citations": 5186
       }
     },
     {
@@ -126300,11 +126381,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 224,
-        "citations": 4341,
+        "papers": 225,
+        "citations": 4351,
         "h_index": 32,
-        "recent_papers": 70,
-        "recent_citations": 1980
+        "recent_papers": 71,
+        "recent_citations": 1989
       }
     },
     {
@@ -126355,10 +126436,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 10766,
+        "citations": 10790,
         "h_index": 46,
         "recent_papers": 14,
-        "recent_citations": 2562
+        "recent_citations": 2570
       }
     },
     {
@@ -126406,10 +126487,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 227,
-        "citations": 5128,
+        "citations": 5146,
         "h_index": 37,
         "recent_papers": 55,
-        "recent_citations": 2375
+        "recent_citations": 2389
       }
     },
     {
@@ -126460,10 +126541,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 235,
-        "citations": 17760,
+        "citations": 17818,
         "h_index": 75,
         "recent_papers": 18,
-        "recent_citations": 5906
+        "recent_citations": 5928
       }
     },
     {
@@ -126511,10 +126592,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 254,
-        "citations": 3718,
+        "citations": 3737,
         "h_index": 32,
         "recent_papers": 85,
-        "recent_citations": 2795
+        "recent_citations": 2813
       }
     },
     {
@@ -126565,10 +126646,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 256,
-        "citations": 4236,
+        "citations": 4259,
         "h_index": 31,
         "recent_papers": 28,
-        "recent_citations": 1686
+        "recent_citations": 1696
       }
     },
     {
@@ -126613,10 +126694,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 236,
-        "citations": 4763,
+        "citations": 4790,
         "h_index": 36,
         "recent_papers": 59,
-        "recent_citations": 2719
+        "recent_citations": 2745
       }
     },
     {
@@ -126667,10 +126748,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 226,
-        "citations": 2944,
+        "citations": 2951,
         "h_index": 27,
         "recent_papers": 61,
-        "recent_citations": 1206
+        "recent_citations": 1208
       }
     },
     {
@@ -126721,10 +126802,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 221,
-        "citations": 1424,
+        "citations": 1430,
         "h_index": 22,
         "recent_papers": 46,
-        "recent_citations": 657
+        "recent_citations": 661
       }
     },
     {
@@ -126775,10 +126856,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 185,
-        "citations": 6872,
+        "citations": 6888,
         "h_index": 43,
         "recent_papers": 31,
-        "recent_citations": 2940
+        "recent_citations": 2949
       }
     },
     {
@@ -126825,10 +126906,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 249,
-        "citations": 6651,
+        "citations": 6696,
         "h_index": 42,
         "recent_papers": 63,
-        "recent_citations": 2687
+        "recent_citations": 2725
       }
     },
     {
@@ -126879,10 +126960,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 206,
-        "citations": 9668,
+        "citations": 9689,
         "h_index": 41,
         "recent_papers": 47,
-        "recent_citations": 5947
+        "recent_citations": 5959
       }
     },
     {
@@ -126933,10 +127014,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 248,
-        "citations": 4555,
+        "citations": 4565,
         "h_index": 34,
         "recent_papers": 52,
-        "recent_citations": 1827
+        "recent_citations": 1836
       }
     },
     {
@@ -126986,10 +127067,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 187,
-        "citations": 1425,
+        "citations": 1436,
         "h_index": 19,
         "recent_papers": 39,
-        "recent_citations": 627
+        "recent_citations": 635
       }
     },
     {
@@ -127040,10 +127121,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 216,
-        "citations": 7791,
+        "citations": 7817,
         "h_index": 46,
         "recent_papers": 18,
-        "recent_citations": 2433
+        "recent_citations": 2448
       }
     },
     {
@@ -127094,10 +127175,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 184,
-        "citations": 13270,
+        "citations": 13313,
         "h_index": 67,
         "recent_papers": 29,
-        "recent_citations": 7680
+        "recent_citations": 7716
       }
     },
     {
@@ -127149,10 +127230,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 224,
-        "citations": 2899,
+        "citations": 2919,
         "h_index": 28,
         "recent_papers": 36,
-        "recent_citations": 1322
+        "recent_citations": 1341
       }
     },
     {
@@ -127203,10 +127284,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 3238,
+        "citations": 3250,
         "h_index": 30,
         "recent_papers": 41,
-        "recent_citations": 1412
+        "recent_citations": 1420
       }
     },
     {
@@ -127255,10 +127336,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 202,
-        "citations": 1528,
-        "h_index": 22,
+        "citations": 1537,
+        "h_index": 23,
         "recent_papers": 15,
-        "recent_citations": 455
+        "recent_citations": 464
       }
     },
     {
@@ -127309,10 +127390,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 199,
-        "citations": 5811,
+        "citations": 5836,
         "h_index": 43,
         "recent_papers": 35,
-        "recent_citations": 2949
+        "recent_citations": 2971
       }
     },
     {
@@ -127359,10 +127440,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 208,
-        "citations": 3183,
+        "citations": 3196,
         "h_index": 31,
         "recent_papers": 14,
-        "recent_citations": 1398
+        "recent_citations": 1409
       }
     },
     {
@@ -127413,10 +127494,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 207,
-        "citations": 4285,
+        "citations": 4306,
         "h_index": 33,
         "recent_papers": 43,
-        "recent_citations": 2058
+        "recent_citations": 2077
       }
     },
     {
@@ -127468,10 +127549,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 11025,
+        "citations": 11097,
         "h_index": 24,
         "recent_papers": 4,
-        "recent_citations": 5477
+        "recent_citations": 5531
       }
     },
     {
@@ -127522,10 +127603,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 204,
-        "citations": 6017,
+        "citations": 6046,
         "h_index": 39,
         "recent_papers": 56,
-        "recent_citations": 3753
+        "recent_citations": 3779
       }
     },
     {
@@ -127576,10 +127657,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 203,
-        "citations": 4474,
-        "h_index": 38,
+        "citations": 4493,
+        "h_index": 39,
         "recent_papers": 40,
-        "recent_citations": 1676
+        "recent_citations": 1690
       }
     },
     {
@@ -127629,10 +127710,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 166,
-        "citations": 10594,
+        "citations": 10659,
         "h_index": 55,
         "recent_papers": 39,
-        "recent_citations": 6190
+        "recent_citations": 6249
       }
     },
     {
@@ -127683,10 +127764,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 176,
-        "citations": 4484,
+        "citations": 4506,
         "h_index": 36,
         "recent_papers": 20,
-        "recent_citations": 1416
+        "recent_citations": 1425
       }
     },
     {
@@ -127737,10 +127818,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 195,
-        "citations": 3899,
+        "citations": 3920,
         "h_index": 28,
         "recent_papers": 50,
-        "recent_citations": 1957
+        "recent_citations": 1967
       }
     },
     {
@@ -127789,10 +127870,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 161,
-        "citations": 3931,
+        "citations": 3945,
         "h_index": 30,
         "recent_papers": 20,
-        "recent_citations": 1442
+        "recent_citations": 1447
       }
     },
     {
@@ -127843,10 +127924,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 1943,
+        "citations": 1949,
         "h_index": 25,
         "recent_papers": 47,
-        "recent_citations": 1068
+        "recent_citations": 1072
       }
     },
     {
@@ -127896,10 +127977,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 176,
-        "citations": 3897,
+        "citations": 3922,
         "h_index": 34,
         "recent_papers": 44,
-        "recent_citations": 1683
+        "recent_citations": 1706
       }
     },
     {
@@ -127945,10 +128026,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 2152,
+        "citations": 2166,
         "h_index": 24,
         "recent_papers": 42,
-        "recent_citations": 946
+        "recent_citations": 956
       }
     },
     {
@@ -127993,10 +128074,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 1499,
+        "citations": 1502,
         "h_index": 18,
         "recent_papers": 30,
-        "recent_citations": 831
+        "recent_citations": 834
       }
     },
     {
@@ -128041,10 +128122,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 2955,
+        "citations": 2965,
         "h_index": 29,
         "recent_papers": 8,
-        "recent_citations": 732
+        "recent_citations": 736
       }
     },
     {
@@ -128093,10 +128174,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 181,
-        "citations": 2858,
+        "citations": 2873,
         "h_index": 26,
         "recent_papers": 88,
-        "recent_citations": 1532
+        "recent_citations": 1545
       }
     },
     {
@@ -128143,10 +128224,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 1773,
+        "citations": 1787,
         "h_index": 21,
         "recent_papers": 24,
-        "recent_citations": 1160
+        "recent_citations": 1171
       }
     },
     {
@@ -128196,10 +128277,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 173,
-        "citations": 3841,
+        "citations": 3859,
         "h_index": 32,
         "recent_papers": 40,
-        "recent_citations": 1854
+        "recent_citations": 1867
       }
     },
     {
@@ -128251,10 +128332,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 173,
-        "citations": 3703,
-        "h_index": 30,
+        "citations": 3723,
+        "h_index": 31,
         "recent_papers": 47,
-        "recent_citations": 1655
+        "recent_citations": 1664
       }
     },
     {
@@ -128302,10 +128383,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 2768,
+        "citations": 2773,
         "h_index": 30,
         "recent_papers": 41,
-        "recent_citations": 1372
+        "recent_citations": 1377
       }
     },
     {
@@ -128356,10 +128437,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 4411,
+        "citations": 4421,
         "h_index": 33,
         "recent_papers": 34,
-        "recent_citations": 1661
+        "recent_citations": 1665
       }
     },
     {
@@ -128404,10 +128485,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 2602,
+        "citations": 2610,
         "h_index": 24,
         "recent_papers": 19,
-        "recent_citations": 1463
+        "recent_citations": 1470
       }
     },
     {
@@ -128458,10 +128539,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 3544,
+        "citations": 3558,
         "h_index": 34,
         "recent_papers": 52,
-        "recent_citations": 1675
+        "recent_citations": 1683
       }
     },
     {
@@ -128512,10 +128593,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 5965,
+        "citations": 5983,
         "h_index": 43,
         "recent_papers": 32,
-        "recent_citations": 2461
+        "recent_citations": 2474
       }
     },
     {
@@ -128563,11 +128644,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 112,
-        "citations": 2654,
+        "papers": 113,
+        "citations": 2657,
         "h_index": 25,
-        "recent_papers": 46,
-        "recent_citations": 1889
+        "recent_papers": 47,
+        "recent_citations": 1892
       }
     },
     {
@@ -128619,10 +128700,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 149,
-        "citations": 3051,
+        "citations": 3062,
         "h_index": 31,
         "recent_papers": 20,
-        "recent_citations": 1393
+        "recent_citations": 1399
       }
     },
     {
@@ -128674,10 +128755,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 164,
-        "citations": 1404,
+        "citations": 1410,
         "h_index": 22,
         "recent_papers": 26,
-        "recent_citations": 638
+        "recent_citations": 642
       }
     },
     {
@@ -128728,10 +128809,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 11958,
+        "citations": 12007,
         "h_index": 58,
         "recent_papers": 19,
-        "recent_citations": 5128
+        "recent_citations": 5168
       }
     },
     {
@@ -128782,10 +128863,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 5790,
+        "citations": 5823,
         "h_index": 33,
         "recent_papers": 12,
-        "recent_citations": 2230
+        "recent_citations": 2252
       }
     },
     {
@@ -128834,10 +128915,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 3817,
+        "citations": 3826,
         "h_index": 34,
         "recent_papers": 25,
-        "recent_citations": 1852
+        "recent_citations": 1858
       }
     },
     {
@@ -128888,10 +128969,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 168,
-        "citations": 4071,
+        "citations": 4086,
         "h_index": 33,
         "recent_papers": 78,
-        "recent_citations": 2300
+        "recent_citations": 2312
       }
     },
     {
@@ -128943,10 +129024,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 3208,
+        "citations": 3229,
         "h_index": 29,
         "recent_papers": 47,
-        "recent_citations": 2143
+        "recent_citations": 2158
       }
     },
     {
@@ -128993,10 +129074,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 157,
-        "citations": 1663,
+        "citations": 1671,
         "h_index": 18,
         "recent_papers": 29,
-        "recent_citations": 590
+        "recent_citations": 596
       }
     },
     {
@@ -129047,10 +129128,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 5307,
+        "citations": 5318,
         "h_index": 42,
         "recent_papers": 18,
-        "recent_citations": 1443
+        "recent_citations": 1450
       }
     },
     {
@@ -129101,10 +129182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 4601,
+        "citations": 4615,
         "h_index": 36,
         "recent_papers": 26,
-        "recent_citations": 1649
+        "recent_citations": 1657
       }
     },
     {
@@ -129155,10 +129236,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 671,
-        "citations": 38060,
+        "citations": 38192,
         "h_index": 97,
         "recent_papers": 127,
-        "recent_citations": 16020
+        "recent_citations": 16118
       }
     },
     {
@@ -129209,10 +129290,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 571,
-        "citations": 21480,
-        "h_index": 75,
+        "citations": 21543,
+        "h_index": 76,
         "recent_papers": 88,
-        "recent_citations": 8337
+        "recent_citations": 8383
       }
     },
     {
@@ -129263,10 +129344,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 417,
-        "citations": 16456,
-        "h_index": 64,
+        "citations": 16504,
+        "h_index": 65,
         "recent_papers": 64,
-        "recent_citations": 6038
+        "recent_citations": 6063
       }
     },
     {
@@ -129316,10 +129397,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 375,
-        "citations": 9845,
+        "citations": 9883,
         "h_index": 45,
         "recent_papers": 134,
-        "recent_citations": 6155
+        "recent_citations": 6184
       }
     },
     {
@@ -129370,10 +129451,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 470,
-        "citations": 13681,
+        "citations": 13714,
         "h_index": 56,
         "recent_papers": 86,
-        "recent_citations": 4840
+        "recent_citations": 4859
       }
     },
     {
@@ -129424,10 +129505,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 339,
-        "citations": 7922,
+        "citations": 7944,
         "h_index": 47,
         "recent_papers": 28,
-        "recent_citations": 2157
+        "recent_citations": 2165
       }
     },
     {
@@ -129478,10 +129559,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 270,
-        "citations": 5341,
+        "citations": 5362,
         "h_index": 38,
         "recent_papers": 105,
-        "recent_citations": 3253
+        "recent_citations": 3272
       }
     },
     {
@@ -129533,10 +129614,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 3661,
+        "citations": 3671,
         "h_index": 33,
         "recent_papers": 16,
-        "recent_citations": 1464
+        "recent_citations": 1473
       }
     },
     {
@@ -129584,10 +129665,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 220,
-        "citations": 6306,
+        "citations": 6347,
         "h_index": 45,
         "recent_papers": 56,
-        "recent_citations": 4648
+        "recent_citations": 4684
       }
     },
     {
@@ -129639,10 +129720,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 240,
-        "citations": 4424,
+        "citations": 4442,
         "h_index": 31,
         "recent_papers": 53,
-        "recent_citations": 1523
+        "recent_citations": 1533
       }
     },
     {
@@ -129695,10 +129776,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 218,
-        "citations": 3338,
+        "citations": 3347,
         "h_index": 31,
         "recent_papers": 40,
-        "recent_citations": 1536
+        "recent_citations": 1544
       }
     },
     {
@@ -129743,10 +129824,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 193,
-        "citations": 5628,
+        "citations": 5639,
         "h_index": 42,
         "recent_papers": 53,
-        "recent_citations": 2485
+        "recent_citations": 2494
       }
     },
     {
@@ -129796,10 +129877,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 202,
-        "citations": 6100,
+        "citations": 6122,
         "h_index": 41,
         "recent_papers": 33,
-        "recent_citations": 2716
+        "recent_citations": 2731
       }
     },
     {
@@ -129850,10 +129931,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 196,
-        "citations": 7840,
+        "citations": 7921,
         "h_index": 40,
         "recent_papers": 71,
-        "recent_citations": 5290
+        "recent_citations": 5364
       }
     },
     {
@@ -129904,10 +129985,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 211,
-        "citations": 4462,
+        "citations": 4491,
         "h_index": 36,
         "recent_papers": 67,
-        "recent_citations": 1983
+        "recent_citations": 1998
       }
     },
     {
@@ -129957,10 +130038,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 179,
-        "citations": 5947,
-        "h_index": 40,
+        "citations": 5969,
+        "h_index": 41,
         "recent_papers": 7,
-        "recent_citations": 1909
+        "recent_citations": 1919
       }
     },
     {
@@ -130010,10 +130091,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 191,
-        "citations": 4159,
+        "citations": 4180,
         "h_index": 31,
         "recent_papers": 23,
-        "recent_citations": 1430
+        "recent_citations": 1444
       }
     },
     {
@@ -130063,10 +130144,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 149,
-        "citations": 6851,
+        "citations": 6876,
         "h_index": 39,
         "recent_papers": 24,
-        "recent_citations": 2501
+        "recent_citations": 2513
       }
     },
     {
@@ -130116,11 +130197,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 134,
-        "citations": 8010,
+        "papers": 136,
+        "citations": 8062,
         "h_index": 51,
-        "recent_papers": 35,
-        "recent_citations": 3500
+        "recent_papers": 37,
+        "recent_citations": 3542
       }
     },
     {
@@ -130172,10 +130253,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 189,
-        "citations": 6382,
+        "citations": 6402,
         "h_index": 44,
         "recent_papers": 5,
-        "recent_citations": 1789
+        "recent_citations": 1797
       }
     },
     {
@@ -130225,10 +130306,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 177,
-        "citations": 2433,
+        "citations": 2439,
         "h_index": 24,
         "recent_papers": 50,
-        "recent_citations": 1013
+        "recent_citations": 1019
       }
     },
     {
@@ -130278,10 +130359,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 1884,
+        "citations": 1889,
         "h_index": 25,
         "recent_papers": 20,
-        "recent_citations": 922
+        "recent_citations": 926
       }
     },
     {
@@ -130331,10 +130412,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 2500,
+        "citations": 2510,
         "h_index": 27,
         "recent_papers": 21,
-        "recent_citations": 764
+        "recent_citations": 771
       }
     },
     {
@@ -130386,10 +130467,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 2882,
+        "citations": 2895,
         "h_index": 32,
         "recent_papers": 40,
-        "recent_citations": 1683
+        "recent_citations": 1695
       }
     },
     {
@@ -130440,10 +130521,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 197,
-        "citations": 8810,
+        "citations": 8832,
         "h_index": 53,
         "recent_papers": 43,
-        "recent_citations": 3415
+        "recent_citations": 3433
       }
     },
     {
@@ -130495,10 +130576,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 152,
-        "citations": 6037,
+        "citations": 6077,
         "h_index": 35,
         "recent_papers": 29,
-        "recent_citations": 2524
+        "recent_citations": 2547
       }
     },
     {
@@ -130548,10 +130629,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 4399,
+        "citations": 4413,
         "h_index": 33,
         "recent_papers": 40,
-        "recent_citations": 2188
+        "recent_citations": 2199
       }
     },
     {
@@ -130601,10 +130682,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 171,
-        "citations": 3216,
+        "citations": 3230,
         "h_index": 27,
         "recent_papers": 26,
-        "recent_citations": 1274
+        "recent_citations": 1285
       }
     },
     {
@@ -130654,10 +130735,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 150,
-        "citations": 2430,
+        "citations": 2437,
         "h_index": 27,
         "recent_papers": 13,
-        "recent_citations": 850
+        "recent_citations": 853
       }
     },
     {
@@ -130704,10 +130785,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 5272,
+        "citations": 5290,
         "h_index": 31,
         "recent_papers": 9,
-        "recent_citations": 1780
+        "recent_citations": 1793
       }
     },
     {
@@ -130758,10 +130839,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 165,
-        "citations": 3632,
+        "citations": 3641,
         "h_index": 32,
         "recent_papers": 40,
-        "recent_citations": 1822
+        "recent_citations": 1826
       }
     },
     {
@@ -130813,10 +130894,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 2731,
+        "citations": 2752,
         "h_index": 29,
         "recent_papers": 42,
-        "recent_citations": 1633
+        "recent_citations": 1653
       }
     },
     {
@@ -130867,10 +130948,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 1944,
+        "citations": 1949,
         "h_index": 23,
         "recent_papers": 23,
-        "recent_citations": 741
+        "recent_citations": 745
       }
     },
     {
@@ -130917,10 +130998,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 2159,
-        "h_index": 25,
+        "citations": 2169,
+        "h_index": 26,
         "recent_papers": 15,
-        "recent_citations": 604
+        "recent_citations": 609
       }
     },
     {
@@ -130943,7 +131024,7 @@ window.KOREA_BIO_MAP = {
         "carbapenem resistance",
         "beta-Lactamases",
         "antimicrobial resistance",
-        "molecular epidemiology",
+        "Molecular Epidemiology",
         "Acinetobacter baumannii",
         "extended-spectrum beta-lactamase",
         "Escherichia coli Infections",
@@ -130971,10 +131052,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 2588,
+        "citations": 2600,
         "h_index": 32,
         "recent_papers": 45,
-        "recent_citations": 1423
+        "recent_citations": 1434
       }
     },
     {
@@ -131024,10 +131105,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 152,
-        "citations": 1107,
+        "citations": 1113,
         "h_index": 17,
         "recent_papers": 29,
-        "recent_citations": 481
+        "recent_citations": 486
       }
     },
     {
@@ -131078,10 +131159,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 3897,
+        "citations": 3910,
         "h_index": 34,
         "recent_papers": 21,
-        "recent_citations": 1510
+        "recent_citations": 1521
       }
     },
     {
@@ -131129,10 +131210,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 146,
-        "citations": 2764,
+        "citations": 2780,
         "h_index": 28,
         "recent_papers": 51,
-        "recent_citations": 1550
+        "recent_citations": 1564
       }
     },
     {
@@ -131179,10 +131260,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 1658,
+        "citations": 1664,
         "h_index": 21,
         "recent_papers": 35,
-        "recent_citations": 915
+        "recent_citations": 920
       }
     },
     {
@@ -131227,10 +131308,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1025,
+        "citations": 1032,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 370
+        "recent_citations": 375
       }
     },
     {
@@ -131279,10 +131360,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 1008,
+        "citations": 1019,
         "h_index": 16,
         "recent_papers": 28,
-        "recent_citations": 554
+        "recent_citations": 562
       }
     },
     {
@@ -131331,10 +131412,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 130,
-        "citations": 1178,
+        "citations": 1181,
         "h_index": 20,
         "recent_papers": 47,
-        "recent_citations": 662
+        "recent_citations": 664
       }
     },
     {
@@ -131386,10 +131467,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 2640,
+        "citations": 2647,
         "h_index": 24,
         "recent_papers": 30,
-        "recent_citations": 1394
+        "recent_citations": 1398
       }
     },
     {
@@ -131440,11 +131521,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 134,
-        "citations": 2011,
+        "papers": 135,
+        "citations": 2021,
         "h_index": 25,
-        "recent_papers": 34,
-        "recent_citations": 1115
+        "recent_papers": 35,
+        "recent_citations": 1121
       }
     },
     {
@@ -131495,10 +131576,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 2932,
-        "h_index": 23,
+        "citations": 2945,
+        "h_index": 24,
         "recent_papers": 34,
-        "recent_citations": 2016
+        "recent_citations": 2025
       }
     },
     {
@@ -131546,10 +131627,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 2683,
+        "citations": 2687,
         "h_index": 31,
         "recent_papers": 7,
-        "recent_citations": 911
+        "recent_citations": 913
       }
     },
     {
@@ -131601,10 +131682,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 1642,
+        "citations": 1649,
         "h_index": 22,
         "recent_papers": 25,
-        "recent_citations": 874
+        "recent_citations": 880
       }
     },
     {
@@ -131655,10 +131736,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 2168,
+        "citations": 2178,
         "h_index": 27,
         "recent_papers": 21,
-        "recent_citations": 1051
+        "recent_citations": 1059
       }
     },
     {
@@ -131707,10 +131788,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 2372,
+        "citations": 2380,
         "h_index": 25,
         "recent_papers": 11,
-        "recent_citations": 1100
+        "recent_citations": 1104
       }
     },
     {
@@ -131761,10 +131842,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 4121,
+        "citations": 4149,
         "h_index": 38,
         "recent_papers": 9,
-        "recent_citations": 1247
+        "recent_citations": 1254
       }
     },
     {
@@ -131811,10 +131892,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 106,
-        "citations": 2293,
+        "citations": 2297,
         "h_index": 30,
         "recent_papers": 13,
-        "recent_citations": 846
+        "recent_citations": 850
       }
     },
     {
@@ -131865,10 +131946,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 3909,
+        "citations": 3936,
         "h_index": 36,
         "recent_papers": 18,
-        "recent_citations": 1962
+        "recent_citations": 1980
       }
     },
     {
@@ -131919,10 +132000,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 2151,
+        "citations": 2166,
         "h_index": 21,
         "recent_papers": 47,
-        "recent_citations": 1444
+        "recent_citations": 1459
       }
     },
     {
@@ -131973,10 +132054,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 2152,
+        "citations": 2170,
         "h_index": 23,
         "recent_papers": 39,
-        "recent_citations": 1684
+        "recent_citations": 1700
       }
     },
     {
@@ -132002,8 +132083,8 @@ window.KOREA_BIO_MAP = {
         "high-fat meal",
         "food effect",
         "Cross-Over Studies",
-        "gastrointestinal tolerance",
-        "Arylamine N-Acetyltransferase"
+        "Arylamine N-Acetyltransferase",
+        "Food-Drug Interactions"
       ],
       "techniques": [
         "항체 개발",
@@ -132028,10 +132109,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 1247,
+        "citations": 1266,
         "h_index": 19,
         "recent_papers": 50,
-        "recent_citations": 944
+        "recent_citations": 962
       }
     },
     {
@@ -132082,10 +132163,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 1198,
+        "citations": 1203,
         "h_index": 18,
         "recent_papers": 28,
-        "recent_citations": 713
+        "recent_citations": 716
       }
     },
     {
@@ -132133,10 +132214,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 95,
-        "citations": 1938,
+        "citations": 1943,
         "h_index": 21,
         "recent_papers": 15,
-        "recent_citations": 771
+        "recent_citations": 773
       }
     },
     {
@@ -132184,10 +132265,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 1142,
+        "citations": 1145,
         "h_index": 19,
         "recent_papers": 19,
-        "recent_citations": 452
+        "recent_citations": 455
       }
     },
     {
@@ -132238,10 +132319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 566,
-        "citations": 11826,
+        "citations": 11883,
         "h_index": 54,
         "recent_papers": 118,
-        "recent_citations": 6146
+        "recent_citations": 6192
       }
     },
     {
@@ -132292,10 +132373,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 424,
-        "citations": 26461,
+        "citations": 26568,
         "h_index": 82,
         "recent_papers": 10,
-        "recent_citations": 7214
+        "recent_citations": 7253
       }
     },
     {
@@ -132346,10 +132427,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 277,
-        "citations": 23153,
+        "citations": 23229,
         "h_index": 82,
         "recent_papers": 108,
-        "recent_citations": 11415
+        "recent_citations": 11484
       }
     },
     {
@@ -132400,10 +132481,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 346,
-        "citations": 28008,
-        "h_index": 85,
+        "citations": 28121,
+        "h_index": 86,
         "recent_papers": 46,
-        "recent_citations": 13682
+        "recent_citations": 13771
       }
     },
     {
@@ -132482,7 +132563,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://mdsb.postech.ac.kr/mdsb_lab/abo/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9742-3207",
       "retired": false,
@@ -132498,10 +132579,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 6582,
+        "citations": 6599,
         "h_index": 45,
         "recent_papers": 34,
-        "recent_citations": 2904
+        "recent_citations": 2912
       }
     },
     {
@@ -132552,10 +132633,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 292,
-        "citations": 11362,
+        "citations": 11409,
         "h_index": 58,
         "recent_papers": 18,
-        "recent_citations": 2789
+        "recent_citations": 2809
       }
     },
     {
@@ -132606,10 +132687,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 264,
-        "citations": 22362,
+        "citations": 22411,
         "h_index": 72,
         "recent_papers": 63,
-        "recent_citations": 9612
+        "recent_citations": 9641
       }
     },
     {
@@ -132660,10 +132741,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 229,
-        "citations": 6499,
+        "citations": 6513,
         "h_index": 41,
         "recent_papers": 26,
-        "recent_citations": 2785
+        "recent_citations": 2791
       }
     },
     {
@@ -132714,10 +132795,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 240,
-        "citations": 7634,
+        "citations": 7650,
         "h_index": 44,
         "recent_papers": 37,
-        "recent_citations": 3141
+        "recent_citations": 3149
       }
     },
     {
@@ -132774,7 +132855,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cb.postech.ac.kr/lcb_postech/lec/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-0257-0547",
       "retired": false,
@@ -132790,10 +132871,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 13173,
-        "h_index": 52,
+        "citations": 13256,
+        "h_index": 53,
         "recent_papers": 40,
-        "recent_citations": 6684
+        "recent_citations": 6742
       }
     },
     {
@@ -132844,10 +132925,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 190,
-        "citations": 5747,
+        "citations": 5761,
         "h_index": 41,
         "recent_papers": 24,
-        "recent_citations": 2005
+        "recent_citations": 2013
       }
     },
     {
@@ -132898,10 +132979,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 203,
-        "citations": 18053,
+        "citations": 18112,
         "h_index": 73,
         "recent_papers": 33,
-        "recent_citations": 4758
+        "recent_citations": 4788
       }
     },
     {
@@ -132952,10 +133033,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 137,
-        "citations": 15327,
+        "citations": 15393,
         "h_index": 57,
         "recent_papers": 54,
-        "recent_citations": 9451
+        "recent_citations": 9506
       }
     },
     {
@@ -133007,10 +133088,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 151,
-        "citations": 5408,
+        "citations": 5431,
         "h_index": 42,
         "recent_papers": 14,
-        "recent_citations": 2162
+        "recent_citations": 2180
       }
     },
     {
@@ -133062,10 +133143,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 5881,
+        "citations": 5905,
         "h_index": 43,
         "recent_papers": 11,
-        "recent_citations": 1332
+        "recent_citations": 1342
       }
     },
     {
@@ -133145,7 +133226,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.irt.postech.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-3173-1856",
       "retired": false,
@@ -133161,10 +133242,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 11225,
-        "h_index": 55,
+        "citations": 11281,
+        "h_index": 56,
         "recent_papers": 28,
-        "recent_citations": 4904
+        "recent_citations": 4940
       }
     },
     {
@@ -133197,7 +133278,7 @@ window.KOREA_BIO_MAP = {
         "머신러닝·AI",
         "나노입자·약물전달",
         "유세포분석",
-        "엑소좀·세포외소포"
+        "유전자변형 마우스"
       ],
       "department": "Department of Mechanical Engineering",
       "lab": {},
@@ -133215,10 +133296,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 136,
-        "citations": 5925,
+        "citations": 5949,
         "h_index": 41,
         "recent_papers": 25,
-        "recent_citations": 2398
+        "recent_citations": 2407
       }
     },
     {
@@ -133270,10 +133351,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 3955,
+        "citations": 3989,
         "h_index": 25,
         "recent_papers": 18,
-        "recent_citations": 1636
+        "recent_citations": 1647
       }
     },
     {
@@ -133325,10 +133406,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 18123,
+        "citations": 18215,
         "h_index": 39,
         "recent_papers": 14,
-        "recent_citations": 4505
+        "recent_citations": 4542
       }
     },
     {
@@ -133415,7 +133496,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sbl.postech.ac.kr/sblmanager/mem/member.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-0705-0177",
       "retired": false,
@@ -133431,10 +133512,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 10937,
+        "citations": 11032,
         "h_index": 34,
         "recent_papers": 25,
-        "recent_citations": 6271
+        "recent_citations": 6335
       }
     },
     {
@@ -133486,10 +133567,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 91,
-        "citations": 7121,
+        "citations": 7143,
         "h_index": 50,
         "recent_papers": 38,
-        "recent_citations": 5028
+        "recent_citations": 5047
       }
     },
     {
@@ -133536,10 +133617,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 4985,
+        "citations": 5007,
         "h_index": 37,
         "recent_papers": 45,
-        "recent_citations": 3010
+        "recent_citations": 3024
       }
     },
     {
@@ -133590,10 +133671,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 3190,
+        "citations": 3200,
         "h_index": 34,
         "recent_papers": 26,
-        "recent_citations": 1935
+        "recent_citations": 1944
       }
     },
     {
@@ -133644,10 +133725,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 2169,
+        "citations": 2181,
         "h_index": 23,
         "recent_papers": 21,
-        "recent_citations": 1092
+        "recent_citations": 1099
       }
     },
     {
@@ -133698,10 +133779,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 18144,
+        "citations": 18254,
         "h_index": 39,
         "recent_papers": 14,
-        "recent_citations": 4520
+        "recent_citations": 4561
       }
     },
     {
@@ -133757,7 +133838,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://cilab.postech.ac.kr/ci/abo/alumni-2.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-6714-2463",
       "retired": false,
@@ -133773,10 +133854,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 3884,
+        "citations": 3902,
         "h_index": 36,
         "recent_papers": 11,
-        "recent_citations": 1940
+        "recent_citations": 1949
       }
     },
     {
@@ -133866,7 +133947,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://mnpsy.postech.ac.kr/mnpsy/mem/Alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-1023-7864",
       "retired": false,
@@ -133882,10 +133963,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 4025,
+        "citations": 4053,
         "h_index": 31,
         "recent_papers": 17,
-        "recent_citations": 1520
+        "recent_citations": 1537
       }
     },
     {
@@ -133906,9 +133987,9 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Alzheimer Disease",
         "data mining",
+        "MEDLINE abstracts",
         "ibrutinib",
         "DNA Copy Number Variations",
-        "MEDLINE abstracts",
         "drug response prediction",
         "cancer drug response prediction",
         "Neoplasms"
@@ -133936,10 +134017,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 266,
-        "citations": 5660,
-        "h_index": 39,
+        "citations": 5686,
+        "h_index": 40,
         "recent_papers": 58,
-        "recent_citations": 2721
+        "recent_citations": 2744
       }
     },
     {
@@ -133990,10 +134071,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 242,
-        "citations": 9194,
+        "citations": 9215,
         "h_index": 53,
         "recent_papers": 28,
-        "recent_citations": 3772
+        "recent_citations": 3786
       }
     },
     {
@@ -134043,10 +134124,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 172,
-        "citations": 4626,
+        "citations": 4648,
         "h_index": 37,
         "recent_papers": 52,
-        "recent_citations": 2227
+        "recent_citations": 2243
       }
     },
     {
@@ -134097,10 +134178,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 10258,
+        "citations": 10288,
         "h_index": 53,
         "recent_papers": 25,
-        "recent_citations": 3109
+        "recent_citations": 3125
       }
     },
     {
@@ -134151,10 +134232,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 210,
-        "citations": 10606,
+        "citations": 10649,
         "h_index": 56,
         "recent_papers": 48,
-        "recent_citations": 5725
+        "recent_citations": 5759
       }
     },
     {
@@ -134203,10 +134284,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 4565,
+        "citations": 4616,
         "h_index": 32,
         "recent_papers": 20,
-        "recent_citations": 2324
+        "recent_citations": 2364
       }
     },
     {
@@ -134257,10 +134338,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 108,
-        "citations": 5834,
+        "citations": 5854,
         "h_index": 42,
         "recent_papers": 14,
-        "recent_citations": 2547
+        "recent_citations": 2561
       }
     },
     {
@@ -134311,10 +134392,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 181,
-        "citations": 6572,
+        "citations": 6588,
         "h_index": 44,
         "recent_papers": 26,
-        "recent_citations": 1783
+        "recent_citations": 1790
       }
     },
     {
@@ -134365,10 +134446,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 2973,
+        "citations": 2987,
         "h_index": 30,
         "recent_papers": 27,
-        "recent_citations": 1518
+        "recent_citations": 1526
       }
     },
     {
@@ -134418,10 +134499,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 180,
-        "citations": 4136,
-        "h_index": 36,
+        "citations": 4157,
+        "h_index": 37,
         "recent_papers": 24,
-        "recent_citations": 1760
+        "recent_citations": 1774
       }
     },
     {
@@ -134472,10 +134553,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 167,
-        "citations": 4791,
+        "citations": 4808,
         "h_index": 36,
         "recent_papers": 21,
-        "recent_citations": 1469
+        "recent_citations": 1475
       }
     },
     {
@@ -134526,10 +134607,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 9099,
+        "citations": 9152,
         "h_index": 40,
         "recent_papers": 53,
-        "recent_citations": 6891
+        "recent_citations": 6941
       }
     },
     {
@@ -134579,10 +134660,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 4775,
+        "citations": 4787,
         "h_index": 38,
         "recent_papers": 11,
-        "recent_citations": 1676
+        "recent_citations": 1681
       }
     },
     {
@@ -134634,10 +134715,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 177,
-        "citations": 8243,
+        "citations": 8269,
         "h_index": 55,
         "recent_papers": 6,
-        "recent_citations": 1760
+        "recent_citations": 1772
       }
     },
     {
@@ -134688,10 +134769,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 16560,
+        "citations": 16676,
         "h_index": 50,
         "recent_papers": 87,
-        "recent_citations": 9654
+        "recent_citations": 9753
       }
     },
     {
@@ -134740,10 +134821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 119,
-        "citations": 3359,
+        "citations": 3372,
         "h_index": 33,
         "recent_papers": 29,
-        "recent_citations": 1335
+        "recent_citations": 1340
       }
     },
     {
@@ -134794,10 +134875,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 148,
-        "citations": 5720,
-        "h_index": 42,
+        "citations": 5742,
+        "h_index": 43,
         "recent_papers": 8,
-        "recent_citations": 1596
+        "recent_citations": 1605
       }
     },
     {
@@ -134848,10 +134929,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 4739,
+        "citations": 4761,
         "h_index": 35,
         "recent_papers": 23,
-        "recent_citations": 2047
+        "recent_citations": 2057
       }
     },
     {
@@ -134902,10 +134983,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 123,
-        "citations": 6427,
+        "citations": 6455,
         "h_index": 43,
         "recent_papers": 12,
-        "recent_citations": 2276
+        "recent_citations": 2284
       }
     },
     {
@@ -134956,10 +135037,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 126,
-        "citations": 4311,
+        "citations": 4324,
         "h_index": 33,
         "recent_papers": 13,
-        "recent_citations": 1021
+        "recent_citations": 1028
       }
     },
     {
@@ -135010,10 +135091,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 131,
-        "citations": 7221,
+        "citations": 7252,
         "h_index": 41,
         "recent_papers": 13,
-        "recent_citations": 2012
+        "recent_citations": 2022
       }
     },
     {
@@ -135064,10 +135145,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 2959,
-        "h_index": 31,
+        "citations": 2980,
+        "h_index": 32,
         "recent_papers": 14,
-        "recent_citations": 1359
+        "recent_citations": 1379
       }
     },
     {
@@ -135151,10 +135232,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 2791,
+        "citations": 2810,
         "h_index": 26,
         "recent_papers": 51,
-        "recent_citations": 2181
+        "recent_citations": 2200
       }
     },
     {
@@ -135206,10 +135287,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 3847,
+        "citations": 3863,
         "h_index": 29,
         "recent_papers": 28,
-        "recent_citations": 2150
+        "recent_citations": 2161
       }
     },
     {
@@ -135256,10 +135337,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1388,
+        "citations": 1401,
         "h_index": 20,
         "recent_papers": 33,
-        "recent_citations": 858
+        "recent_citations": 863
       }
     },
     {
@@ -135310,10 +135391,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 4629,
+        "citations": 4656,
         "h_index": 34,
         "recent_papers": 7,
-        "recent_citations": 984
+        "recent_citations": 987
       }
     },
     {
@@ -135364,10 +135445,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 3152,
+        "citations": 3160,
         "h_index": 32,
         "recent_papers": 29,
-        "recent_citations": 1992
+        "recent_citations": 1999
       }
     },
     {
@@ -135416,10 +135497,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 4443,
+        "citations": 4464,
         "h_index": 36,
         "recent_papers": 20,
-        "recent_citations": 2602
+        "recent_citations": 2619
       }
     },
     {
@@ -135451,8 +135532,8 @@ window.KOREA_BIO_MAP = {
         "RNA-seq·전사체",
         "단일세포 분석",
         "임상시험",
-        "유전자변형 마우스",
-        "MRI·PET 영상"
+        "종양 이종이식 모델",
+        "유전자변형 마우스"
       ],
       "department": "",
       "lab": {},
@@ -135470,10 +135551,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 4269,
+        "citations": 4296,
         "h_index": 29,
         "recent_papers": 41,
-        "recent_citations": 3346
+        "recent_citations": 3373
       }
     },
     {
@@ -135532,7 +135613,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/tneurolab/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-0201-5401",
       "retired": false,
@@ -135548,10 +135629,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 5054,
-        "h_index": 30,
+        "citations": 5089,
+        "h_index": 31,
         "recent_papers": 28,
-        "recent_citations": 3102
+        "recent_citations": 3131
       }
     },
     {
@@ -135602,10 +135683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 2939,
+        "citations": 2946,
         "h_index": 28,
         "recent_papers": 5,
-        "recent_citations": 1054
+        "recent_citations": 1057
       }
     },
     {
@@ -135656,10 +135737,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 3632,
+        "citations": 3651,
         "h_index": 33,
         "recent_papers": 25,
-        "recent_citations": 1505
+        "recent_citations": 1515
       }
     },
     {
@@ -135710,10 +135791,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 2568,
+        "citations": 2576,
         "h_index": 27,
         "recent_papers": 18,
-        "recent_citations": 1042
+        "recent_citations": 1044
       }
     },
     {
@@ -135764,10 +135845,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 3491,
+        "citations": 3505,
         "h_index": 36,
         "recent_papers": 15,
-        "recent_citations": 1639
+        "recent_citations": 1650
       }
     },
     {
@@ -135818,10 +135899,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1421,
+        "citations": 1428,
         "h_index": 18,
         "recent_papers": 5,
-        "recent_citations": 639
+        "recent_citations": 644
       }
     },
     {
@@ -135873,10 +135954,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1059,
+        "citations": 1063,
         "h_index": 18,
         "recent_papers": 25,
-        "recent_citations": 548
+        "recent_citations": 551
       }
     },
     {
@@ -135927,10 +136008,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1863,
+        "citations": 1866,
         "h_index": 18,
         "recent_papers": 12,
-        "recent_citations": 1555
+        "recent_citations": 1557
       }
     },
     {
@@ -135980,10 +136061,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 826,
+        "citations": 833,
         "h_index": 17,
         "recent_papers": 17,
-        "recent_citations": 609
+        "recent_citations": 615
       }
     },
     {
@@ -136034,10 +136115,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 2941,
+        "citations": 2959,
         "h_index": 31,
         "recent_papers": 8,
-        "recent_citations": 1035
+        "recent_citations": 1050
       }
     },
     {
@@ -136088,10 +136169,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 5530,
+        "citations": 5554,
         "h_index": 33,
         "recent_papers": 6,
-        "recent_citations": 1666
+        "recent_citations": 1674
       }
     },
     {
@@ -136141,10 +136222,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 1216,
+        "citations": 1217,
         "h_index": 20,
         "recent_papers": 6,
-        "recent_citations": 389
+        "recent_citations": 390
       }
     },
     {
@@ -136196,10 +136277,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 3033,
+        "citations": 3040,
         "h_index": 22,
         "recent_papers": 9,
-        "recent_citations": 1024
+        "recent_citations": 1028
       }
     },
     {
@@ -136249,10 +136330,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 944,
+        "citations": 946,
         "h_index": 17,
         "recent_papers": 14,
-        "recent_citations": 475
+        "recent_citations": 476
       }
     },
     {
@@ -136300,10 +136381,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 830,
+        "citations": 834,
         "h_index": 14,
         "recent_papers": 10,
-        "recent_citations": 468
+        "recent_citations": 471
       }
     },
     {
@@ -136352,10 +136433,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 1014,
+        "citations": 1023,
         "h_index": 19,
         "recent_papers": 13,
-        "recent_citations": 435
+        "recent_citations": 440
       }
     },
     {
@@ -136405,10 +136486,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 535,
+        "citations": 536,
         "h_index": 13,
         "recent_papers": 21,
-        "recent_citations": 324
+        "recent_citations": 325
       }
     },
     {
@@ -136459,10 +136540,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1498,
+        "citations": 1508,
         "h_index": 16,
         "recent_papers": 6,
-        "recent_citations": 730
+        "recent_citations": 737
       }
     },
     {
@@ -136511,10 +136592,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 5607,
+        "citations": 5649,
         "h_index": 27,
         "recent_papers": 11,
-        "recent_citations": 3755
+        "recent_citations": 3788
       }
     },
     {
@@ -136565,10 +136646,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 2851,
+        "citations": 2864,
         "h_index": 19,
         "recent_papers": 7,
-        "recent_citations": 1228
+        "recent_citations": 1235
       }
     },
     {
@@ -136666,10 +136747,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 761,
+        "citations": 764,
         "h_index": 16,
         "recent_papers": 21,
-        "recent_citations": 614
+        "recent_citations": 616
       }
     },
     {
@@ -136766,10 +136847,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 17,
-        "citations": 138,
+        "citations": 140,
         "h_index": 5,
         "recent_papers": 5,
-        "recent_citations": 99
+        "recent_citations": 101
       }
     },
     {
@@ -136821,10 +136902,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 314,
-        "citations": 19349,
+        "citations": 19440,
         "h_index": 72,
         "recent_papers": 63,
-        "recent_citations": 10633
+        "recent_citations": 10709
       }
     },
     {
@@ -136875,10 +136956,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 326,
-        "citations": 7316,
+        "citations": 7355,
         "h_index": 45,
         "recent_papers": 89,
-        "recent_citations": 3571
+        "recent_citations": 3599
       }
     },
     {
@@ -136929,10 +137010,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 623,
+        "citations": 626,
         "h_index": 13,
         "recent_papers": 16,
-        "recent_citations": 211
+        "recent_citations": 214
       }
     },
     {
@@ -136980,10 +137061,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1943,
+        "citations": 1951,
         "h_index": 24,
         "recent_papers": 8,
-        "recent_citations": 709
+        "recent_citations": 716
       }
     },
     {
@@ -137032,10 +137113,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 138,
-        "citations": 4642,
+        "citations": 4655,
         "h_index": 37,
         "recent_papers": 39,
-        "recent_citations": 1868
+        "recent_citations": 1876
       }
     },
     {
@@ -137086,10 +137167,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 4832,
+        "citations": 4854,
         "h_index": 36,
         "recent_papers": 19,
-        "recent_citations": 2131
+        "recent_citations": 2142
       }
     },
     {
@@ -137140,10 +137221,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 135,
-        "citations": 8582,
+        "citations": 8613,
         "h_index": 47,
         "recent_papers": 10,
-        "recent_citations": 2407
+        "recent_citations": 2423
       }
     },
     {
@@ -137194,10 +137275,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 57,
-        "citations": 8444,
+        "citations": 8506,
         "h_index": 32,
         "recent_papers": 14,
-        "recent_citations": 4556
+        "recent_citations": 4597
       }
     },
     {
@@ -137246,10 +137327,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 2121,
+        "citations": 2135,
         "h_index": 22,
         "recent_papers": 23,
-        "recent_citations": 1181
+        "recent_citations": 1190
       }
     },
     {
@@ -137300,10 +137381,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 3402,
+        "citations": 3414,
         "h_index": 32,
         "recent_papers": 10,
-        "recent_citations": 1313
+        "recent_citations": 1320
       }
     },
     {
@@ -137354,10 +137435,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 2031,
+        "citations": 2057,
         "h_index": 22,
         "recent_papers": 7,
-        "recent_citations": 1118
+        "recent_citations": 1135
       }
     },
     {
@@ -137408,10 +137489,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 3995,
-        "h_index": 29,
+        "citations": 4018,
+        "h_index": 30,
         "recent_papers": 14,
-        "recent_citations": 1413
+        "recent_citations": 1429
       }
     },
     {
@@ -137462,10 +137543,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 7022,
+        "citations": 7054,
         "h_index": 45,
         "recent_papers": 23,
-        "recent_citations": 2293
+        "recent_citations": 2310
       }
     },
     {
@@ -137513,10 +137594,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 2242,
+        "citations": 2248,
         "h_index": 27,
         "recent_papers": 18,
-        "recent_citations": 845
+        "recent_citations": 848
       }
     },
     {
@@ -137567,10 +137648,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 1670,
+        "citations": 1676,
         "h_index": 22,
         "recent_papers": 26,
-        "recent_citations": 621
+        "recent_citations": 626
       }
     },
     {
@@ -137621,10 +137702,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 15101,
+        "citations": 15153,
         "h_index": 49,
         "recent_papers": 22,
-        "recent_citations": 7586
+        "recent_citations": 7622
       }
     },
     {
@@ -137675,10 +137756,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 5660,
+        "citations": 5737,
         "h_index": 29,
         "recent_papers": 18,
-        "recent_citations": 1358
+        "recent_citations": 1370
       }
     },
     {
@@ -137726,10 +137807,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 1873,
+        "citations": 1882,
         "h_index": 21,
         "recent_papers": 24,
-        "recent_citations": 988
+        "recent_citations": 995
       }
     },
     {
@@ -137776,10 +137857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 9418,
+        "citations": 9434,
         "h_index": 39,
         "recent_papers": 34,
-        "recent_citations": 4858
+        "recent_citations": 4871
       }
     },
     {
@@ -137826,10 +137907,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 3093,
-        "h_index": 31,
+        "citations": 3105,
+        "h_index": 32,
         "recent_papers": 15,
-        "recent_citations": 1417
+        "recent_citations": 1423
       }
     },
     {
@@ -137880,10 +137961,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 5208,
+        "citations": 5229,
         "h_index": 32,
         "recent_papers": 8,
-        "recent_citations": 1706
+        "recent_citations": 1716
       }
     },
     {
@@ -137934,10 +138015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 1232,
+        "citations": 1238,
         "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 446
+        "recent_citations": 449
       }
     },
     {
@@ -137988,10 +138069,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 5148,
+        "citations": 5162,
         "h_index": 36,
         "recent_papers": 20,
-        "recent_citations": 2002
+        "recent_citations": 2013
       }
     },
     {
@@ -138038,10 +138119,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 701,
+        "citations": 703,
         "h_index": 13,
         "recent_papers": 20,
-        "recent_citations": 448
+        "recent_citations": 450
       }
     },
     {
@@ -138093,10 +138174,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 76,
-        "citations": 15139,
+        "citations": 15192,
         "h_index": 48,
         "recent_papers": 6,
-        "recent_citations": 3265
+        "recent_citations": 3280
       }
     },
     {
@@ -138147,10 +138228,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 1617,
-        "h_index": 23,
+        "citations": 1621,
+        "h_index": 24,
         "recent_papers": 25,
-        "recent_citations": 1315
+        "recent_citations": 1319
       }
     },
     {
@@ -138200,10 +138281,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 2353,
+        "citations": 2361,
         "h_index": 21,
         "recent_papers": 16,
-        "recent_citations": 1219
+        "recent_citations": 1226
       }
     },
     {
@@ -138253,10 +138334,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 1531,
+        "citations": 1535,
         "h_index": 23,
         "recent_papers": 9,
-        "recent_citations": 592
+        "recent_citations": 594
       }
     },
     {
@@ -138307,10 +138388,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 3009,
+        "citations": 3020,
         "h_index": 26,
         "recent_papers": 5,
-        "recent_citations": 1283
+        "recent_citations": 1293
       }
     },
     {
@@ -138361,10 +138442,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 3223,
+        "citations": 3244,
         "h_index": 25,
         "recent_papers": 17,
-        "recent_citations": 1704
+        "recent_citations": 1722
       }
     },
     {
@@ -138414,10 +138495,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 8078,
+        "citations": 8116,
         "h_index": 20,
         "recent_papers": 18,
-        "recent_citations": 4135
+        "recent_citations": 4167
       }
     },
     {
@@ -138475,7 +138556,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://ohyslab.com/sub2_1.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9039-2014",
       "retired": false,
@@ -138491,10 +138572,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 2294,
+        "citations": 2305,
         "h_index": 26,
         "recent_papers": 14,
-        "recent_citations": 752
+        "recent_citations": 757
       }
     },
     {
@@ -138545,10 +138626,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 3101,
+        "citations": 3127,
         "h_index": 26,
         "recent_papers": 8,
-        "recent_citations": 917
+        "recent_citations": 926
       }
     },
     {
@@ -138599,10 +138680,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 688,
+        "citations": 690,
         "h_index": 15,
         "recent_papers": 25,
-        "recent_citations": 404
+        "recent_citations": 406
       }
     },
     {
@@ -138653,10 +138734,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 1327,
+        "citations": 1333,
         "h_index": 15,
         "recent_papers": 13,
-        "recent_citations": 778
+        "recent_citations": 781
       }
     },
     {
@@ -138707,10 +138788,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 964,
+        "citations": 972,
         "h_index": 16,
         "recent_papers": 15,
-        "recent_citations": 562
+        "recent_citations": 570
       }
     },
     {
@@ -138758,10 +138839,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 2444,
+        "citations": 2456,
         "h_index": 26,
         "recent_papers": 21,
-        "recent_citations": 1966
+        "recent_citations": 1977
       }
     },
     {
@@ -138812,10 +138893,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1247,
+        "citations": 1258,
         "h_index": 19,
         "recent_papers": 9,
-        "recent_citations": 504
+        "recent_citations": 514
       }
     },
     {
@@ -138865,10 +138946,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 10143,
+        "citations": 10194,
         "h_index": 32,
         "recent_papers": 7,
-        "recent_citations": 3398
+        "recent_citations": 3422
       }
     },
     {
@@ -138917,10 +138998,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 2576,
+        "citations": 2599,
         "h_index": 18,
         "recent_papers": 7,
-        "recent_citations": 1368
+        "recent_citations": 1382
       }
     },
     {
@@ -138964,7 +139045,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 4.0,
         "papers_per_student": 3.2,
         "first_author_per_student": 1.0,
-        "fwci_median": 1.2,
+        "fwci_median": 1.1,
         "top10_share": 0.0,
         "careers": {
           "faculty": 0,
@@ -138988,7 +139069,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 4.0,
           "papers_per_student": 3.2,
           "first_author_per_student": 1.0,
-          "fwci_median": 1.2,
+          "fwci_median": 1.1,
           "top10_share": 0.0,
           "careers": {
             "faculty": 0,
@@ -139003,7 +139084,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/surglab/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9190-7876",
       "retired": false,
@@ -139019,10 +139100,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1776,
+        "citations": 1799,
         "h_index": 20,
         "recent_papers": 7,
-        "recent_citations": 1515
+        "recent_citations": 1537
       }
     },
     {
@@ -139069,10 +139150,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 865,
+        "citations": 873,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 510
+        "recent_citations": 518
       }
     },
     {
@@ -139120,10 +139201,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 1256,
+        "citations": 1268,
         "h_index": 19,
         "recent_papers": 10,
-        "recent_citations": 837
+        "recent_citations": 847
       }
     },
     {
@@ -139174,10 +139255,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 694,
-        "h_index": 13,
+        "citations": 698,
+        "h_index": 14,
         "recent_papers": 6,
-        "recent_citations": 381
+        "recent_citations": 384
       }
     },
     {
@@ -139227,10 +139308,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 6900,
+        "citations": 6932,
         "h_index": 31,
         "recent_papers": 7,
-        "recent_citations": 2434
+        "recent_citations": 2443
       }
     },
     {
@@ -139278,10 +139359,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 3196,
+        "citations": 3210,
         "h_index": 25,
         "recent_papers": 10,
-        "recent_citations": 1782
+        "recent_citations": 1788
       }
     },
     {
@@ -139327,10 +139408,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 650,
+        "citations": 651,
         "h_index": 12,
         "recent_papers": 4,
-        "recent_citations": 125
+        "recent_citations": 126
       }
     },
     {
@@ -139379,10 +139460,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 702,
+        "citations": 703,
         "h_index": 14,
         "recent_papers": 12,
-        "recent_citations": 495
+        "recent_citations": 496
       }
     },
     {
@@ -139477,10 +139558,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 2735,
+        "citations": 2758,
         "h_index": 19,
         "recent_papers": 8,
-        "recent_citations": 1009
+        "recent_citations": 1025
       }
     },
     {
@@ -139528,10 +139609,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 1123,
+        "citations": 1124,
         "h_index": 19,
         "recent_papers": 11,
-        "recent_citations": 377
+        "recent_citations": 378
       }
     },
     {
@@ -139582,10 +139663,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1529,
+        "citations": 1534,
         "h_index": 18,
         "recent_papers": 3,
-        "recent_citations": 635
+        "recent_citations": 639
       }
     },
     {
@@ -139633,10 +139714,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 541,
+        "citations": 544,
         "h_index": 12,
         "recent_papers": 6,
-        "recent_citations": 320
+        "recent_citations": 323
       }
     },
     {
@@ -139687,7 +139768,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 1129,
+        "citations": 1130,
         "h_index": 19,
         "recent_papers": 6,
         "recent_citations": 593
@@ -139738,10 +139819,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 2935,
+        "citations": 2938,
         "h_index": 20,
         "recent_papers": 9,
-        "recent_citations": 1857
+        "recent_citations": 1860
       }
     },
     {
@@ -139789,10 +139870,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 660,
+        "citations": 662,
         "h_index": 13,
         "recent_papers": 9,
-        "recent_citations": 369
+        "recent_citations": 370
       }
     },
     {
@@ -139843,10 +139924,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 270,
-        "citations": 6864,
+        "citations": 6889,
         "h_index": 42,
         "recent_papers": 31,
-        "recent_citations": 2146
+        "recent_citations": 2161
       }
     },
     {
@@ -139891,10 +139972,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 232,
-        "citations": 2178,
+        "citations": 2187,
         "h_index": 22,
         "recent_papers": 45,
-        "recent_citations": 912
+        "recent_citations": 918
       }
     },
     {
@@ -139945,10 +140026,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 165,
-        "citations": 4042,
+        "citations": 4050,
         "h_index": 37,
         "recent_papers": 16,
-        "recent_citations": 1566
+        "recent_citations": 1568
       }
     },
     {
@@ -139995,10 +140076,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 225,
-        "citations": 4701,
+        "citations": 4713,
         "h_index": 33,
         "recent_papers": 62,
-        "recent_citations": 2112
+        "recent_citations": 2120
       }
     },
     {
@@ -140050,10 +140131,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 2131,
-        "h_index": 24,
+        "citations": 2138,
+        "h_index": 25,
         "recent_papers": 13,
-        "recent_citations": 1097
+        "recent_citations": 1103
       }
     },
     {
@@ -140101,10 +140182,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 198,
-        "citations": 3832,
+        "citations": 3841,
         "h_index": 36,
         "recent_papers": 15,
-        "recent_citations": 2151
+        "recent_citations": 2158
       }
     },
     {
@@ -140155,10 +140236,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 174,
-        "citations": 5564,
+        "citations": 5589,
         "h_index": 37,
         "recent_papers": 56,
-        "recent_citations": 2282
+        "recent_citations": 2297
       }
     },
     {
@@ -140209,10 +140290,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 186,
-        "citations": 4180,
+        "citations": 4193,
         "h_index": 37,
         "recent_papers": 27,
-        "recent_citations": 1464
+        "recent_citations": 1473
       }
     },
     {
@@ -140261,10 +140342,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 147,
-        "citations": 1432,
+        "citations": 1436,
         "h_index": 22,
         "recent_papers": 43,
-        "recent_citations": 787
+        "recent_citations": 791
       }
     },
     {
@@ -140315,10 +140396,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 143,
-        "citations": 2973,
+        "citations": 2990,
         "h_index": 31,
         "recent_papers": 27,
-        "recent_citations": 1584
+        "recent_citations": 1594
       }
     },
     {
@@ -140367,10 +140448,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 2634,
+        "citations": 2647,
         "h_index": 28,
         "recent_papers": 32,
-        "recent_citations": 1757
+        "recent_citations": 1769
       }
     },
     {
@@ -140415,10 +140496,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 140,
-        "citations": 1926,
+        "citations": 1935,
         "h_index": 20,
         "recent_papers": 33,
-        "recent_citations": 1043
+        "recent_citations": 1051
       }
     },
     {
@@ -140463,10 +140544,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 851,
+        "citations": 853,
         "h_index": 13,
         "recent_papers": 26,
-        "recent_citations": 405
+        "recent_citations": 406
       }
     },
     {
@@ -140517,10 +140598,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 1328,
+        "citations": 1330,
         "h_index": 17,
         "recent_papers": 13,
-        "recent_citations": 523
+        "recent_citations": 524
       }
     },
     {
@@ -140567,10 +140648,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 2019,
-        "h_index": 25,
+        "citations": 2026,
+        "h_index": 26,
         "recent_papers": 30,
-        "recent_citations": 804
+        "recent_citations": 810
       }
     },
     {
@@ -140616,10 +140697,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 113,
-        "citations": 1967,
+        "citations": 1976,
         "h_index": 19,
         "recent_papers": 55,
-        "recent_citations": 1381
+        "recent_citations": 1389
       }
     },
     {
@@ -140667,10 +140748,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 7353,
+        "citations": 7389,
         "h_index": 25,
         "recent_papers": 11,
-        "recent_citations": 2006
+        "recent_citations": 2027
       }
     },
     {
@@ -140719,10 +140800,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 1879,
+        "citations": 1882,
         "h_index": 22,
         "recent_papers": 33,
-        "recent_citations": 947
+        "recent_citations": 950
       }
     },
     {
@@ -140769,10 +140850,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 1567,
+        "citations": 1574,
         "h_index": 22,
         "recent_papers": 14,
-        "recent_citations": 567
+        "recent_citations": 569
       }
     },
     {
@@ -140822,10 +140903,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 89,
-        "citations": 1632,
+        "citations": 1638,
         "h_index": 20,
         "recent_papers": 22,
-        "recent_citations": 845
+        "recent_citations": 850
       }
     },
     {
@@ -140870,10 +140951,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1008,
+        "citations": 1010,
         "h_index": 15,
         "recent_papers": 9,
-        "recent_citations": 483
+        "recent_citations": 485
       }
     },
     {
@@ -140920,10 +141001,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 1350,
+        "citations": 1355,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 687
+        "recent_citations": 692
       }
     },
     {
@@ -140973,10 +141054,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2037,
+        "citations": 2042,
         "h_index": 18,
         "recent_papers": 12,
-        "recent_citations": 520
+        "recent_citations": 525
       }
     },
     {
@@ -141025,10 +141106,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 672,
+        "citations": 682,
         "h_index": 15,
         "recent_papers": 14,
-        "recent_citations": 334
+        "recent_citations": 344
       }
     },
     {
@@ -141076,10 +141157,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 1223,
+        "citations": 1231,
         "h_index": 18,
         "recent_papers": 16,
-        "recent_citations": 536
+        "recent_citations": 544
       }
     },
     {
@@ -141178,10 +141259,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2504,
+        "citations": 2511,
         "h_index": 22,
         "recent_papers": 21,
-        "recent_citations": 1552
+        "recent_citations": 1556
       }
     },
     {
@@ -141230,10 +141311,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 1089,
+        "citations": 1091,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 672
+        "recent_citations": 674
       }
     },
     {
@@ -141282,10 +141363,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 1210,
+        "citations": 1215,
         "h_index": 18,
         "recent_papers": 11,
-        "recent_citations": 502
+        "recent_citations": 506
       }
     },
     {
@@ -141333,10 +141414,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 82,
-        "citations": 770,
+        "citations": 778,
         "h_index": 15,
         "recent_papers": 44,
-        "recent_citations": 447
+        "recent_citations": 455
       }
     },
     {
@@ -141429,10 +141510,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1130,
+        "citations": 1139,
         "h_index": 15,
         "recent_papers": 22,
-        "recent_citations": 1013
+        "recent_citations": 1022
       }
     },
     {
@@ -141481,10 +141562,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 2918,
+        "citations": 2929,
         "h_index": 25,
         "recent_papers": 11,
-        "recent_citations": 1557
+        "recent_citations": 1564
       }
     },
     {
@@ -141533,10 +141614,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 5010,
+        "citations": 5022,
         "h_index": 25,
         "recent_papers": 5,
-        "recent_citations": 832
+        "recent_citations": 834
       }
     },
     {
@@ -141583,10 +141664,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 297,
-        "h_index": 10,
+        "citations": 299,
+        "h_index": 11,
         "recent_papers": 13,
-        "recent_citations": 156
+        "recent_citations": 158
       }
     },
     {
@@ -141631,7 +141712,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 1862,
+        "citations": 1863,
         "h_index": 15,
         "recent_papers": 25,
         "recent_citations": 1231
@@ -141681,10 +141762,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 746,
+        "citations": 753,
         "h_index": 12,
         "recent_papers": 26,
-        "recent_citations": 262
+        "recent_citations": 266
       }
     },
     {
@@ -141729,10 +141810,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 62,
-        "citations": 1338,
+        "citations": 1344,
         "h_index": 19,
         "recent_papers": 34,
-        "recent_citations": 995
+        "recent_citations": 1000
       }
     },
     {
@@ -141782,7 +141863,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 64,
-        "citations": 1410,
+        "citations": 1411,
         "h_index": 21,
         "recent_papers": 6,
         "recent_citations": 523
@@ -141832,10 +141913,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 51,
-        "citations": 1148,
+        "citations": 1151,
         "h_index": 21,
         "recent_papers": 21,
-        "recent_citations": 889
+        "recent_citations": 892
       }
     },
     {
@@ -141880,10 +141961,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 697,
+        "citations": 698,
         "h_index": 12,
         "recent_papers": 7,
-        "recent_citations": 352
+        "recent_citations": 353
       }
     },
     {
@@ -141934,10 +142015,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 523,
+        "citations": 525,
         "h_index": 14,
         "recent_papers": 22,
-        "recent_citations": 435
+        "recent_citations": 437
       }
     },
     {
@@ -141984,10 +142065,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 497,
+        "citations": 502,
         "h_index": 15,
         "recent_papers": 8,
-        "recent_citations": 298
+        "recent_citations": 301
       }
     },
     {
@@ -142032,10 +142113,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 707,
+        "citations": 710,
         "h_index": 15,
         "recent_papers": 20,
-        "recent_citations": 445
+        "recent_citations": 448
       }
     },
     {
@@ -142082,10 +142163,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 1265,
+        "citations": 1271,
         "h_index": 14,
         "recent_papers": 18,
-        "recent_citations": 991
+        "recent_citations": 997
       }
     },
     {
@@ -142187,10 +142268,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 3154,
+        "citations": 3174,
         "h_index": 29,
         "recent_papers": 26,
-        "recent_citations": 1674
+        "recent_citations": 1684
       }
     },
     {
@@ -142241,10 +142322,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 1829,
+        "citations": 1833,
         "h_index": 21,
         "recent_papers": 18,
-        "recent_citations": 1155
+        "recent_citations": 1158
       }
     },
     {
@@ -142360,10 +142441,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 7513,
+        "citations": 7536,
         "h_index": 36,
         "recent_papers": 7,
-        "recent_citations": 4266
+        "recent_citations": 4282
       }
     },
     {
@@ -142757,10 +142838,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 42,
-        "citations": 1300,
+        "citations": 1306,
         "h_index": 21,
         "recent_papers": 22,
-        "recent_citations": 902
+        "recent_citations": 908
       }
     },
     {
@@ -142922,10 +143003,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 4031,
+        "citations": 4066,
         "h_index": 24,
         "recent_papers": 21,
-        "recent_citations": 2690
+        "recent_citations": 2724
       }
     },
     {
@@ -142949,8 +143030,8 @@ window.KOREA_BIO_MAP = {
         "T cells",
         "tumor acidosis",
         "cancer stem cells",
-        "treatment resistance",
         "module configuration",
+        "treatment resistance",
         "tumor hypoxia"
       ],
       "techniques": [],
@@ -143024,10 +143105,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 1946,
+        "citations": 1978,
         "h_index": 22,
         "recent_papers": 32,
-        "recent_citations": 1104
+        "recent_citations": 1135
       }
     },
     {
@@ -143115,7 +143196,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jnu-pharmacognosy.github.io/lab",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-0543-9138",
       "retired": false,
@@ -143131,10 +143212,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 686,
+        "citations": 690,
         "h_index": 17,
         "recent_papers": 22,
-        "recent_citations": 479
+        "recent_citations": 483
       }
     },
     {
@@ -143158,8 +143239,8 @@ window.KOREA_BIO_MAP = {
         "Shigella flexneri",
         "aryl hydrocarbon receptor",
         "Receptors, Aryl Hydrocarbon",
-        "site-directed mutagenesis",
         "Ser/Thr kinase",
+        "site-directed mutagenesis",
         "protein phosphatase"
       ],
       "techniques": [
@@ -143182,10 +143263,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 711,
+        "citations": 717,
         "h_index": 9,
         "recent_papers": 3,
-        "recent_citations": 426
+        "recent_citations": 432
       }
     },
     {
@@ -143284,10 +143365,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 368,
+        "citations": 370,
         "h_index": 11,
         "recent_papers": 12,
-        "recent_citations": 308
+        "recent_citations": 310
       }
     },
     {
@@ -143386,10 +143467,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 3342,
-        "h_index": 31,
+        "citations": 3362,
+        "h_index": 32,
         "recent_papers": 5,
-        "recent_citations": 1556
+        "recent_citations": 1572
       }
     },
     {
@@ -143437,10 +143518,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 47,
-        "citations": 1023,
+        "citations": 1030,
         "h_index": 18,
         "recent_papers": 16,
-        "recent_citations": 723
+        "recent_citations": 729
       }
     },
     {
@@ -143487,10 +143568,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 16,
-        "citations": 384,
+        "citations": 389,
         "h_index": 9,
         "recent_papers": 9,
-        "recent_citations": 295
+        "recent_citations": 300
       }
     },
     {
@@ -143537,10 +143618,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 272,
+        "citations": 273,
         "h_index": 10,
         "recent_papers": 11,
-        "recent_citations": 101
+        "recent_citations": 102
       }
     },
     {
@@ -143590,10 +143671,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 509,
+        "citations": 512,
         "h_index": 12,
         "recent_papers": 57,
-        "recent_citations": 376
+        "recent_citations": 379
       }
     },
     {
@@ -143642,10 +143723,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1086,
+        "citations": 1090,
         "h_index": 19,
         "recent_papers": 9,
-        "recent_citations": 516
+        "recent_citations": 520
       }
     },
     {
@@ -143748,10 +143829,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 90,
-        "citations": 2652,
+        "citations": 2658,
         "h_index": 29,
         "recent_papers": 25,
-        "recent_citations": 1267
+        "recent_citations": 1270
       }
     },
     {
@@ -143798,10 +143879,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 84,
+        "citations": 89,
         "h_index": 4,
         "recent_papers": 22,
-        "recent_citations": 71
+        "recent_citations": 76
       }
     },
     {
@@ -143851,10 +143932,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 1577,
+        "citations": 1591,
         "h_index": 22,
         "recent_papers": 17,
-        "recent_citations": 1083
+        "recent_citations": 1096
       }
     },
     {
@@ -143906,10 +143987,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 153,
-        "citations": 4204,
+        "citations": 4221,
         "h_index": 36,
         "recent_papers": 41,
-        "recent_citations": 1962
+        "recent_citations": 1973
       }
     },
     {
@@ -144011,10 +144092,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 2757,
+        "citations": 2765,
         "h_index": 27,
         "recent_papers": 12,
-        "recent_citations": 756
+        "recent_citations": 759
       }
     },
     {
@@ -144098,10 +144179,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 201,
-        "citations": 9393,
+        "citations": 9414,
         "h_index": 48,
         "recent_papers": 59,
-        "recent_citations": 3987
+        "recent_citations": 3997
       }
     },
     {
@@ -144186,10 +144267,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 2771,
+        "citations": 2780,
         "h_index": 28,
         "recent_papers": 12,
-        "recent_citations": 1079
+        "recent_citations": 1084
       }
     },
     {
@@ -144240,10 +144321,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 3661,
+        "citations": 3672,
         "h_index": 29,
         "recent_papers": 3,
-        "recent_citations": 1384
+        "recent_citations": 1389
       }
     },
     {
@@ -144393,10 +144474,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1715,
+        "citations": 1720,
         "h_index": 17,
         "recent_papers": 6,
-        "recent_citations": 1302
+        "recent_citations": 1307
       }
     },
     {
@@ -144510,10 +144591,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 250,
-        "citations": 10974,
+        "citations": 10993,
         "h_index": 58,
         "recent_papers": 49,
-        "recent_citations": 2515
+        "recent_citations": 2521
       }
     },
     {
@@ -144662,10 +144743,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 134,
-        "citations": 17582,
+        "citations": 17620,
         "h_index": 54,
         "recent_papers": 48,
-        "recent_citations": 5325
+        "recent_citations": 5345
       }
     },
     {
@@ -144881,10 +144962,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 1052,
-        "h_index": 20,
+        "citations": 1064,
+        "h_index": 21,
         "recent_papers": 18,
-        "recent_citations": 681
+        "recent_citations": 693
       }
     },
     {
@@ -145050,10 +145131,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 771,
+        "citations": 774,
         "h_index": 15,
         "recent_papers": 17,
-        "recent_citations": 528
+        "recent_citations": 530
       }
     },
     {
@@ -145137,10 +145218,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 2035,
+        "citations": 2042,
         "h_index": 19,
         "recent_papers": 8,
-        "recent_citations": 1278
+        "recent_citations": 1283
       }
     },
     {
@@ -145436,7 +145517,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 7.8,
         "first_author_per_student": 1.7,
         "fwci_median": 1.4,
-        "top10_share": 0.6,
+        "top10_share": 0.58,
         "careers": {
           "faculty": 6,
           "postdoc": 5,
@@ -145460,7 +145541,7 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 9.3,
           "first_author_per_student": 1.9,
           "fwci_median": 1.7,
-          "top10_share": 0.45,
+          "top10_share": 0.42,
           "careers": {
             "faculty": 2,
             "postdoc": 1,
@@ -145474,7 +145555,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -145490,10 +145571,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 227,
-        "citations": 25463,
+        "citations": 25554,
         "h_index": 61,
         "recent_papers": 31,
-        "recent_citations": 9301
+        "recent_citations": 9346
       }
     },
     {
@@ -145585,7 +145666,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.goneahn.com",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -145601,10 +145682,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 3601,
+        "citations": 3613,
         "h_index": 28,
         "recent_papers": 5,
-        "recent_citations": 1341
+        "recent_citations": 1345
       }
     },
     {
@@ -145691,7 +145772,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -145707,10 +145788,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 6304,
+        "citations": 6325,
         "h_index": 44,
         "recent_papers": 23,
-        "recent_citations": 1701
+        "recent_citations": 1712
       }
     },
     {
@@ -145760,10 +145841,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 71,
-        "citations": 5372,
+        "citations": 5402,
         "h_index": 31,
         "recent_papers": 15,
-        "recent_citations": 2022
+        "recent_citations": 2043
       }
     },
     {
@@ -145850,7 +145931,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://kkim2014.wixsite.com/tissueeng/untitled-c3g8",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -145866,10 +145947,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 5226,
+        "citations": 5242,
         "h_index": 41,
         "recent_papers": 42,
-        "recent_citations": 2954
+        "recent_citations": 2963
       }
     },
     {
@@ -145927,7 +146008,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/skkucbrl/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -145943,10 +146024,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 7092,
+        "citations": 7127,
         "h_index": 40,
         "recent_papers": 54,
-        "recent_citations": 5393
+        "recent_citations": 5426
       }
     },
     {
@@ -146033,7 +146114,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/laboflim/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -146049,10 +146130,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 156,
-        "citations": 10999,
+        "citations": 11023,
         "h_index": 52,
         "recent_papers": 25,
-        "recent_citations": 3170
+        "recent_citations": 3179
       }
     },
     {
@@ -146142,7 +146223,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -146158,10 +146239,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 11096,
+        "citations": 11124,
         "h_index": 48,
         "recent_papers": 44,
-        "recent_citations": 6125
+        "recent_citations": 6143
       }
     },
     {
@@ -146256,7 +146337,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bmeel.snu.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -146294,8 +146375,8 @@ window.KOREA_BIO_MAP = {
         "radiative cooling",
         "flexible electronics",
         "soft robotics",
-        "soft electronics",
         "Wearable Electronic Devices",
+        "soft electronics",
         "silver nanowires"
       ],
       "techniques": [
@@ -146321,10 +146402,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 313,
-        "citations": 32906,
-        "h_index": 96,
+        "citations": 33018,
+        "h_index": 97,
         "recent_papers": 77,
-        "recent_citations": 17850
+        "recent_citations": 17917
       }
     },
     {
@@ -146410,10 +146491,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 360,
-        "citations": 7403,
+        "citations": 7443,
         "h_index": 45,
         "recent_papers": 24,
-        "recent_citations": 2574
+        "recent_citations": 2601
       }
     },
     {
@@ -146465,7 +146546,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 47.0,
         "papers_per_student": 3.4,
         "first_author_per_student": 1.4,
-        "fwci_median": 0.9,
+        "fwci_median": 1.0,
         "top10_share": 0.4,
         "careers": {
           "faculty": 7,
@@ -146492,7 +146573,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 37.0,
           "papers_per_student": 3.2,
           "first_author_per_student": 1.2,
-          "fwci_median": 0.9,
+          "fwci_median": 1.0,
           "top10_share": 0.36,
           "careers": {
             "faculty": 4,
@@ -146507,7 +146588,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -146523,10 +146604,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 3892,
+        "citations": 3920,
         "h_index": 27,
         "recent_papers": 49,
-        "recent_citations": 2079
+        "recent_citations": 2100
       }
     },
     {
@@ -146608,10 +146689,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 184,
-        "citations": 5217,
+        "citations": 5254,
         "h_index": 31,
         "recent_papers": 58,
-        "recent_citations": 2822
+        "recent_citations": 2854
       }
     },
     {
@@ -146695,10 +146776,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 268,
-        "citations": 24204,
+        "citations": 24283,
         "h_index": 85,
         "recent_papers": 88,
-        "recent_citations": 12886
+        "recent_citations": 12936
       }
     },
     {
@@ -146781,10 +146862,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 369,
+        "citations": 370,
         "h_index": 11,
         "recent_papers": 27,
-        "recent_citations": 309
+        "recent_citations": 310
       }
     },
     {
@@ -146867,10 +146948,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 79,
-        "citations": 1813,
+        "citations": 1818,
         "h_index": 24,
         "recent_papers": 22,
-        "recent_citations": 1280
+        "recent_citations": 1285
       }
     },
     {
@@ -146957,13 +147038,13 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "cyclic olefin copolymer",
+        "Electrodes, Implanted",
         "retinal prosthesis",
         "Cycloparaffins",
-        "Electrodes, Implanted",
         "Visual Prosthesis",
+        "retina",
         "polymers",
-        "Electrodes",
-        "Prostheses and Implants"
+        "Electrodes"
       ],
       "techniques": [
         "머신러닝·AI",
@@ -146988,10 +147069,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 3146,
+        "citations": 3160,
         "h_index": 26,
         "recent_papers": 29,
-        "recent_citations": 1292
+        "recent_citations": 1301
       }
     },
     {
@@ -147039,11 +147120,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 463,
-        "citations": 12552,
+        "papers": 464,
+        "citations": 12618,
         "h_index": 55,
-        "recent_papers": 137,
-        "recent_citations": 7154
+        "recent_papers": 138,
+        "recent_citations": 7211
       }
     },
     {
@@ -147161,10 +147242,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 390,
-        "citations": 10982,
+        "citations": 11025,
         "h_index": 53,
         "recent_papers": 128,
-        "recent_citations": 7133
+        "recent_citations": 7170
       }
     },
     {
@@ -147212,10 +147293,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 92,
-        "citations": 3079,
+        "citations": 3112,
         "h_index": 25,
         "recent_papers": 40,
-        "recent_citations": 1947
+        "recent_citations": 1975
       }
     },
     {
@@ -147267,10 +147348,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 400,
-        "citations": 11449,
-        "h_index": 52,
+        "citations": 11498,
+        "h_index": 53,
         "recent_papers": 40,
-        "recent_citations": 3336
+        "recent_citations": 3371
       }
     },
     {
@@ -147351,10 +147432,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 798,
+        "citations": 803,
         "h_index": 16,
         "recent_papers": 26,
-        "recent_citations": 698
+        "recent_citations": 703
       }
     },
     {
@@ -147601,10 +147682,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 118,
-        "citations": 2409,
+        "citations": 2421,
         "h_index": 24,
         "recent_papers": 27,
-        "recent_citations": 1039
+        "recent_citations": 1049
       }
     },
     {
@@ -147655,10 +147736,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 1698,
+        "citations": 1707,
         "h_index": 20,
         "recent_papers": 27,
-        "recent_citations": 802
+        "recent_citations": 807
       }
     },
     {
@@ -147743,10 +147824,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 341,
-        "citations": 20158,
+        "citations": 20248,
         "h_index": 52,
         "recent_papers": 70,
-        "recent_citations": 14058
+        "recent_citations": 14134
       }
     },
     {
@@ -147798,10 +147879,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 243,
-        "citations": 7887,
+        "citations": 7936,
         "h_index": 44,
         "recent_papers": 79,
-        "recent_citations": 4482
+        "recent_citations": 4525
       }
     },
     {
@@ -147888,7 +147969,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -147904,10 +147985,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 170,
-        "citations": 13662,
+        "citations": 13727,
         "h_index": 58,
         "recent_papers": 52,
-        "recent_citations": 7587
+        "recent_citations": 7626
       }
     },
     {
@@ -147960,10 +148041,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 419,
-        "citations": 25837,
+        "citations": 25915,
         "h_index": 69,
         "recent_papers": 78,
-        "recent_citations": 11774
+        "recent_citations": 11824
       }
     },
     {
@@ -148025,7 +148106,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -148106,7 +148187,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hero.snu.ac.kr/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -148171,10 +148252,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 214,
-        "citations": 5943,
+        "citations": 5974,
         "h_index": 37,
         "recent_papers": 82,
-        "recent_citations": 3924
+        "recent_citations": 3953
       }
     },
     {
@@ -148201,7 +148282,7 @@ window.KOREA_BIO_MAP = {
         "Pinocytosis",
         "Nanostructures",
         "Pravastatin",
-        "PTEN loss"
+        "DNA origami"
       ],
       "techniques": [
         "나노입자·약물전달",
@@ -148226,10 +148307,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 7300,
+        "citations": 7324,
         "h_index": 39,
         "recent_papers": 14,
-        "recent_citations": 3488
+        "recent_citations": 3505
       }
     },
     {
@@ -148311,10 +148392,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1492,
+        "citations": 1504,
         "h_index": 19,
         "recent_papers": 21,
-        "recent_citations": 890
+        "recent_citations": 901
       }
     },
     {
@@ -148364,10 +148445,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 1702,
+        "citations": 1712,
         "h_index": 21,
         "recent_papers": 14,
-        "recent_citations": 574
+        "recent_citations": 578
       }
     },
     {
@@ -148451,10 +148532,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 8026,
+        "citations": 8048,
         "h_index": 46,
         "recent_papers": 37,
-        "recent_citations": 4550
+        "recent_citations": 4568
       }
     },
     {
@@ -148505,10 +148586,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 3260,
+        "citations": 3264,
         "h_index": 33,
         "recent_papers": 17,
-        "recent_citations": 1222
+        "recent_citations": 1224
       }
     },
     {
@@ -148535,7 +148616,7 @@ window.KOREA_BIO_MAP = {
         "reduced graphene oxide",
         "Transistors, Electronic",
         "Hydrocortisone",
-        "electronic biosensors"
+        "Electrochemical Techniques"
       ],
       "techniques": [
         "엑소좀·세포외소포",
@@ -148560,10 +148641,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 129,
-        "citations": 2859,
+        "citations": 2870,
         "h_index": 29,
         "recent_papers": 40,
-        "recent_citations": 1631
+        "recent_citations": 1640
       }
     },
     {
@@ -148677,10 +148758,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 49,
-        "citations": 1094,
+        "citations": 1100,
         "h_index": 19,
         "recent_papers": 21,
-        "recent_citations": 540
+        "recent_citations": 545
       }
     },
     {
@@ -148812,10 +148893,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 178,
-        "citations": 19967,
+        "citations": 20310,
         "h_index": 45,
         "recent_papers": 43,
-        "recent_citations": 13997
+        "recent_citations": 14324
       }
     },
     {
@@ -148866,10 +148947,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 96,
-        "citations": 3360,
+        "citations": 3376,
         "h_index": 30,
         "recent_papers": 23,
-        "recent_citations": 1864
+        "recent_citations": 1879
       }
     },
     {
@@ -149166,10 +149247,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 381,
-        "citations": 9822,
+        "citations": 9846,
         "h_index": 30,
         "recent_papers": 42,
-        "recent_citations": 3534
+        "recent_citations": 3549
       }
     },
     {
@@ -149265,10 +149346,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 1504,
+        "citations": 1509,
         "h_index": 22,
         "recent_papers": 28,
-        "recent_citations": 716
+        "recent_citations": 721
       }
     },
     {
@@ -149367,10 +149448,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 237,
-        "citations": 7876,
+        "citations": 7907,
         "h_index": 44,
         "recent_papers": 45,
-        "recent_citations": 3255
+        "recent_citations": 3264
       }
     },
     {
@@ -149508,7 +149589,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://mipl.korea.ac.kr/people.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-7517-3967",
       "retired": false,
@@ -149524,10 +149605,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 1448,
+        "citations": 1450,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 672
+        "recent_citations": 673
       }
     },
     {
@@ -149617,7 +149698,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.aramchung.com/people.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-4984-0222",
       "retired": false,
@@ -149633,10 +149714,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 3188,
+        "citations": 3196,
         "h_index": 29,
         "recent_papers": 18,
-        "recent_citations": 1541
+        "recent_citations": 1546
       }
     },
     {
@@ -149720,10 +149801,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 116,
-        "citations": 4087,
+        "citations": 4101,
         "h_index": 36,
         "recent_papers": 38,
-        "recent_citations": 2549
+        "recent_citations": 2563
       }
     },
     {
@@ -149807,10 +149888,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 4652,
-        "h_index": 30,
+        "citations": 4678,
+        "h_index": 31,
         "recent_papers": 25,
-        "recent_citations": 2754
+        "recent_citations": 2771
       }
     },
     {
@@ -149941,10 +150022,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 5440,
+        "citations": 5452,
         "h_index": 36,
         "recent_papers": 38,
-        "recent_citations": 2557
+        "recent_citations": 2562
       }
     },
     {
@@ -149994,10 +150075,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 3924,
+        "citations": 3949,
         "h_index": 22,
         "recent_papers": 13,
-        "recent_citations": 1952
+        "recent_citations": 1962
       }
     },
     {
@@ -150046,10 +150127,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 440,
+        "citations": 449,
         "h_index": 11,
         "recent_papers": 15,
-        "recent_citations": 361
+        "recent_citations": 370
       }
     },
     {
@@ -150107,7 +150188,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://chembio.snu.ac.kr/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-1753-1433",
       "retired": false,
@@ -150123,10 +150204,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 205,
-        "citations": 11385,
+        "citations": 11421,
         "h_index": 54,
         "recent_papers": 38,
-        "recent_citations": 3722
+        "recent_citations": 3744
       }
     },
     {
@@ -150219,7 +150300,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://seolab.creatorlink.net/Alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5499-3138",
       "retired": false,
@@ -150235,10 +150316,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 13487,
+        "citations": 13526,
         "h_index": 62,
         "recent_papers": 37,
-        "recent_citations": 6163
+        "recent_citations": 6193
       }
     },
     {
@@ -150327,7 +150408,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://seoklab.org/members.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-1419-9888",
       "retired": false,
@@ -150343,10 +150424,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 144,
-        "citations": 10316,
+        "citations": 10356,
         "h_index": 50,
         "recent_papers": 30,
-        "recent_citations": 5337
+        "recent_citations": 5364
       }
     },
     {
@@ -150397,7 +150478,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://polynano.snu.ac.kr/members_all/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0001-8004-8204",
       "retired": false,
@@ -150463,10 +150544,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 2993,
+        "citations": 3006,
         "h_index": 25,
         "recent_papers": 20,
-        "recent_citations": 1040
+        "recent_citations": 1047
       }
     },
     {
@@ -150600,7 +150681,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://www.leelab.snu.ac.kr/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-0153-1458",
       "retired": false,
@@ -150616,10 +150697,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 1226,
+        "citations": 1227,
         "h_index": 18,
         "recent_papers": 1,
-        "recent_citations": 353
+        "recent_citations": 354
       }
     },
     {
@@ -150706,7 +150787,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://amglab.wixsite.com/eslee/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-1507-098X",
       "retired": false,
@@ -150722,10 +150803,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 556,
-        "citations": 25782,
+        "citations": 25899,
         "h_index": 38,
         "recent_papers": 184,
-        "recent_citations": 8517
+        "recent_citations": 8559
       }
     },
     {
@@ -150776,10 +150857,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 83,
-        "citations": 6668,
+        "citations": 6703,
         "h_index": 33,
         "recent_papers": 36,
-        "recent_citations": 3854
+        "recent_citations": 3883
       }
     },
     {
@@ -150868,7 +150949,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hglgroup.or.kr/index.php?hCode=PEOPLE_LIST&gubun=A",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-9982-4733",
       "retired": false,
@@ -150884,10 +150965,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 32,
-        "citations": 2028,
+        "citations": 2042,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 741
+        "recent_citations": 743
       }
     },
     {
@@ -150939,10 +151020,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 198,
-        "citations": 12514,
+        "citations": 12550,
         "h_index": 53,
         "recent_papers": 39,
-        "recent_citations": 4572
+        "recent_citations": 4588
       }
     },
     {
@@ -151033,7 +151114,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://shjoo.snu.ac.kr/?page_id=20",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-8941-9662",
       "retired": false,
@@ -151049,10 +151130,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 205,
-        "citations": 31075,
+        "citations": 31145,
         "h_index": 81,
         "recent_papers": 38,
-        "recent_citations": 8865
+        "recent_citations": 8896
       }
     },
     {
@@ -151184,7 +151265,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.syhonglab.com/복제-team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-0113-5276",
       "retired": false,
@@ -151200,10 +151281,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 1399,
+        "citations": 1401,
         "h_index": 14,
         "recent_papers": 12,
-        "recent_citations": 896
+        "recent_citations": 898
       }
     },
     {
@@ -151255,10 +151336,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 41,
-        "citations": 2044,
+        "citations": 2055,
         "h_index": 17,
         "recent_papers": 11,
-        "recent_citations": 643
+        "recent_citations": 649
       }
     },
     {
@@ -151345,7 +151426,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://pscb.postech.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5884-5685",
       "retired": false,
@@ -151361,10 +151442,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 37,
-        "citations": 1142,
+        "citations": 1152,
         "h_index": 19,
         "recent_papers": 10,
-        "recent_citations": 747
+        "recent_citations": 754
       }
     },
     {
@@ -151449,7 +151530,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/laboflim/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -151464,11 +151545,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 25,
-        "citations": 2666,
+        "papers": 26,
+        "citations": 2673,
         "h_index": 22,
-        "recent_papers": 7,
-        "recent_citations": 1907
+        "recent_papers": 8,
+        "recent_citations": 1913
       }
     },
     {
@@ -151524,7 +151605,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.yhproteinlab.com/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -151540,7 +151621,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 17,
-        "citations": 364,
+        "citations": 365,
         "h_index": 10,
         "recent_papers": 4,
         "recent_citations": 217
@@ -151594,10 +151675,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 212,
-        "citations": 4808,
+        "citations": 4832,
         "h_index": 38,
         "recent_papers": 49,
-        "recent_citations": 2183
+        "recent_citations": 2198
       }
     },
     {
@@ -151693,9 +151774,9 @@ window.KOREA_BIO_MAP = {
       ],
       "techniques": [
         "나노입자·약물전달",
+        "분자도킹·시뮬레이션",
         "qPCR",
         "웨스턴블롯",
-        "분자도킹·시뮬레이션",
         "질량분석"
       ],
       "department": "융합생명공학과",
@@ -151714,10 +151795,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 524,
-        "citations": 23817,
+        "citations": 23940,
         "h_index": 76,
         "recent_papers": 108,
-        "recent_citations": 12029
+        "recent_citations": 12134
       }
     },
     {
@@ -151767,10 +151848,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 3335,
+        "citations": 3349,
         "h_index": 30,
         "recent_papers": 13,
-        "recent_citations": 1283
+        "recent_citations": 1290
       }
     },
     {
@@ -151854,10 +151935,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 256,
-        "citations": 7138,
+        "citations": 7178,
         "h_index": 43,
         "recent_papers": 46,
-        "recent_citations": 3848
+        "recent_citations": 3882
       }
     },
     {
@@ -151909,10 +151990,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 80,
-        "citations": 5306,
+        "citations": 5324,
         "h_index": 31,
         "recent_papers": 21,
-        "recent_citations": 2631
+        "recent_citations": 2643
       }
     },
     {
@@ -152000,11 +152081,11 @@ window.KOREA_BIO_MAP = {
         "web server",
         "sequence-based prediction",
         "support vector machine",
+        "N4-acetylcytidine",
         "feature selection",
         "benchmark dataset",
-        "feature encoding",
-        "Software",
-        "ensemble learning"
+        "7-methylguanosine",
+        "feature encoding"
       ],
       "techniques": [
         "생물정보·계산생물",
@@ -152028,11 +152109,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 129,
-        "citations": 9112,
+        "papers": 130,
+        "citations": 9141,
         "h_index": 53,
-        "recent_papers": 69,
-        "recent_citations": 5983
+        "recent_papers": 70,
+        "recent_citations": 6007
       }
     },
     {
@@ -152117,10 +152198,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 1,
       "pubs": {
         "papers": 80,
-        "citations": 6153,
+        "citations": 6183,
         "h_index": 41,
         "recent_papers": 37,
-        "recent_citations": 4518
+        "recent_citations": 4543
       }
     },
     {
@@ -152254,7 +152335,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bestlaboratory.co.kr/people/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -152333,7 +152414,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hrkimlab.github.io/team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -152395,10 +152476,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 1801,
+        "citations": 1809,
         "h_index": 22,
         "recent_papers": 8,
-        "recent_citations": 603
+        "recent_citations": 608
       }
     },
     {
@@ -152446,10 +152527,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 88,
-        "citations": 1382,
-        "h_index": 18,
+        "citations": 1388,
+        "h_index": 19,
         "recent_papers": 19,
-        "recent_citations": 448
+        "recent_citations": 450
       }
     },
     {
@@ -152671,10 +152752,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 1454,
+        "citations": 1468,
         "h_index": 20,
         "recent_papers": 13,
-        "recent_citations": 732
+        "recent_citations": 743
       }
     },
     {
@@ -152723,10 +152804,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 1278,
+        "citations": 1289,
         "h_index": 17,
         "recent_papers": 15,
-        "recent_citations": 874
+        "recent_citations": 884
       }
     },
     {
@@ -152860,10 +152941,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 4300,
+        "citations": 4315,
         "h_index": 33,
         "recent_papers": 22,
-        "recent_citations": 2574
+        "recent_citations": 2587
       }
     },
     {
@@ -152908,10 +152989,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 1,
-        "citations": 21,
+        "citations": 22,
         "h_index": 2,
         "recent_papers": 0,
-        "recent_citations": 17
+        "recent_citations": 18
       }
     },
     {
@@ -152961,10 +153042,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 159,
-        "citations": 20882,
+        "citations": 21558,
         "h_index": 71,
         "recent_papers": 25,
-        "recent_citations": 11068
+        "recent_citations": 11708
       }
     },
     {
@@ -153016,10 +153097,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 104,
-        "citations": 7574,
-        "h_index": 41,
+        "citations": 7624,
+        "h_index": 42,
         "recent_papers": 38,
-        "recent_citations": 5742
+        "recent_citations": 5788
       }
     },
     {
@@ -153070,10 +153151,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 282,
-        "citations": 13895,
+        "citations": 13948,
         "h_index": 68,
         "recent_papers": 49,
-        "recent_citations": 6585
+        "recent_citations": 6618
       }
     },
     {
@@ -153158,10 +153239,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 100,
-        "citations": 3608,
+        "citations": 3621,
         "h_index": 34,
         "recent_papers": 24,
-        "recent_citations": 1653
+        "recent_citations": 1659
       }
     },
     {
@@ -153212,10 +153293,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 325,
-        "citations": 14362,
+        "citations": 14437,
         "h_index": 63,
         "recent_papers": 46,
-        "recent_citations": 3843
+        "recent_citations": 3882
       }
     },
     {
@@ -153332,10 +153413,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 2806,
+        "citations": 2809,
         "h_index": 33,
         "recent_papers": 17,
-        "recent_citations": 981
+        "recent_citations": 984
       }
     },
     {
@@ -153453,10 +153534,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 222,
-        "citations": 9775,
+        "citations": 9807,
         "h_index": 52,
         "recent_papers": 20,
-        "recent_citations": 3620
+        "recent_citations": 3637
       }
     },
     {
@@ -153555,10 +153636,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 145,
-        "citations": 3388,
+        "citations": 3398,
         "h_index": 34,
         "recent_papers": 21,
-        "recent_citations": 970
+        "recent_citations": 977
       }
     },
     {
@@ -153609,10 +153690,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 547,
-        "citations": 16645,
+        "citations": 16718,
         "h_index": 63,
         "recent_papers": 126,
-        "recent_citations": 7172
+        "recent_citations": 7226
       }
     },
     {
@@ -153664,10 +153745,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 385,
-        "citations": 13761,
+        "citations": 13799,
         "h_index": 52,
         "recent_papers": 26,
-        "recent_citations": 5379
+        "recent_citations": 5403
       }
     },
     {
@@ -153784,10 +153865,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 23623,
-        "h_index": 28,
+        "citations": 23853,
+        "h_index": 29,
         "recent_papers": 27,
-        "recent_citations": 22849
+        "recent_citations": 23076
       }
     },
     {
@@ -153937,7 +154018,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 1037,
+        "citations": 1039,
         "h_index": 19,
         "recent_papers": 0,
         "recent_citations": 141
@@ -153993,10 +154074,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 50,
-        "citations": 2713,
+        "citations": 2716,
         "h_index": 29,
         "recent_papers": 2,
-        "recent_citations": 726
+        "recent_citations": 729
       }
     },
     {
@@ -154074,10 +154155,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 74,
-        "citations": 2474,
+        "citations": 2481,
         "h_index": 27,
         "recent_papers": 10,
-        "recent_citations": 1379
+        "recent_citations": 1383
       }
     },
     {
@@ -154130,10 +154211,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 6238,
+        "citations": 6247,
         "h_index": 32,
         "recent_papers": 11,
-        "recent_citations": 2150
+        "recent_citations": 2155
       }
     },
     {
@@ -154215,10 +154296,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 2696,
+        "citations": 2707,
         "h_index": 32,
         "recent_papers": 20,
-        "recent_citations": 774
+        "recent_citations": 779
       }
     },
     {
@@ -154298,10 +154379,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 1326,
+        "citations": 1333,
         "h_index": 19,
         "recent_papers": 5,
-        "recent_citations": 419
+        "recent_citations": 423
       }
     },
     {
@@ -154352,10 +154433,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 35,
-        "citations": 1764,
+        "citations": 1772,
         "h_index": 20,
         "recent_papers": 9,
-        "recent_citations": 1163
+        "recent_citations": 1170
       }
     },
     {
@@ -154483,7 +154564,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/mbd-lab/연구인력/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -154577,7 +154658,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 16,
-        "citations": 600,
+        "citations": 601,
         "h_index": 11,
         "recent_papers": 1,
         "recent_citations": 138
@@ -154632,10 +154713,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 5382,
+        "citations": 5400,
         "h_index": 36,
         "recent_papers": 22,
-        "recent_citations": 3921
+        "recent_citations": 3936
       }
     },
     {
@@ -154716,10 +154797,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 6882,
+        "citations": 6935,
         "h_index": 24,
         "recent_papers": 16,
-        "recent_citations": 4810
+        "recent_citations": 4854
       }
     },
     {
@@ -154836,7 +154917,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jeeheon9.wixsite.com/jeong/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -155054,10 +155135,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 3341,
+        "citations": 3351,
         "h_index": 33,
         "recent_papers": 13,
-        "recent_citations": 949
+        "recent_citations": 955
       }
     },
     {
@@ -155183,10 +155264,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 2,
-        "citations": 72,
+        "citations": 74,
         "h_index": 2,
         "recent_papers": 0,
-        "recent_citations": 5
+        "recent_citations": 6
       }
     },
     {
@@ -155316,10 +155397,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 389,
+        "citations": 392,
         "h_index": 12,
         "recent_papers": 15,
-        "recent_citations": 284
+        "recent_citations": 286
       }
     },
     {
@@ -155368,10 +155449,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 114,
-        "citations": 5563,
+        "citations": 5600,
         "h_index": 31,
         "recent_papers": 29,
-        "recent_citations": 3214
+        "recent_citations": 3244
       }
     },
     {
@@ -155422,10 +155503,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 99,
-        "citations": 4988,
+        "citations": 5008,
         "h_index": 38,
         "recent_papers": 25,
-        "recent_citations": 2176
+        "recent_citations": 2190
       }
     },
     {
@@ -155576,10 +155657,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 46,
-        "citations": 2704,
+        "citations": 2715,
         "h_index": 25,
         "recent_papers": 8,
-        "recent_citations": 2130
+        "recent_citations": 2139
       }
     },
     {
@@ -155828,10 +155909,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 124,
-        "citations": 3704,
+        "citations": 3720,
         "h_index": 30,
         "recent_papers": 27,
-        "recent_citations": 1524
+        "recent_citations": 1529
       }
     },
     {
@@ -155995,10 +156076,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 3165,
+        "citations": 3175,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 2197
+        "recent_citations": 2205
       }
     },
     {
@@ -156045,10 +156126,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 93,
-        "citations": 5270,
+        "citations": 5283,
         "h_index": 39,
         "recent_papers": 37,
-        "recent_citations": 2915
+        "recent_citations": 2925
       }
     },
     {
@@ -156264,10 +156345,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 86,
-        "citations": 3120,
+        "citations": 3126,
         "h_index": 25,
         "recent_papers": 19,
-        "recent_citations": 970
+        "recent_citations": 975
       }
     },
     {
@@ -156316,10 +156397,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 3089,
+        "citations": 3105,
         "h_index": 17,
         "recent_papers": 12,
-        "recent_citations": 1652
+        "recent_citations": 1664
       }
     },
     {
@@ -156369,10 +156450,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 1265,
+        "citations": 1268,
         "h_index": 23,
         "recent_papers": 19,
-        "recent_citations": 918
+        "recent_citations": 921
       }
     },
     {
@@ -156483,10 +156564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 13,
-        "citations": 1990,
+        "citations": 2002,
         "h_index": 14,
         "recent_papers": 4,
-        "recent_citations": 1289
+        "recent_citations": 1296
       }
     },
     {
@@ -156652,10 +156733,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 3007,
+        "citations": 3018,
         "h_index": 31,
         "recent_papers": 17,
-        "recent_citations": 1327
+        "recent_citations": 1332
       }
     },
     {
@@ -156740,10 +156821,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 10339,
+        "citations": 10411,
         "h_index": 33,
         "recent_papers": 47,
-        "recent_citations": 8676
+        "recent_citations": 8742
       }
     },
     {
@@ -156828,10 +156909,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 3216,
+        "citations": 3235,
         "h_index": 13,
         "recent_papers": 7,
-        "recent_citations": 789
+        "recent_citations": 796
       }
     },
     {
@@ -157047,10 +157128,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 103,
-        "citations": 2853,
+        "citations": 2864,
         "h_index": 24,
         "recent_papers": 39,
-        "recent_citations": 2440
+        "recent_citations": 2450
       }
     },
     {
@@ -157142,7 +157223,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://CIRlab.postech.ac.kr/CIRlab/mem/member.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -157158,10 +157239,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 48,
-        "citations": 25201,
+        "citations": 25357,
         "h_index": 32,
         "recent_papers": 15,
-        "recent_citations": 4294
+        "recent_citations": 4329
       }
     },
     {
@@ -157212,10 +157293,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 65,
-        "citations": 2038,
+        "citations": 2045,
         "h_index": 25,
         "recent_papers": 10,
-        "recent_citations": 679
+        "recent_citations": 682
       }
     },
     {
@@ -157267,10 +157348,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 52,
-        "citations": 3218,
+        "citations": 3233,
         "h_index": 20,
         "recent_papers": 11,
-        "recent_citations": 922
+        "recent_citations": 930
       }
     },
     {
@@ -157321,10 +157402,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 112,
-        "citations": 4903,
+        "citations": 4913,
         "h_index": 42,
         "recent_papers": 14,
-        "recent_citations": 1972
+        "recent_citations": 1981
       }
     },
     {
@@ -157369,10 +157450,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 43,
-        "citations": 649,
+        "citations": 651,
         "h_index": 14,
         "recent_papers": 5,
-        "recent_citations": 303
+        "recent_citations": 305
       }
     },
     {
@@ -157459,7 +157540,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -157475,10 +157556,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 2985,
+        "citations": 3007,
         "h_index": 25,
         "recent_papers": 9,
-        "recent_citations": 1433
+        "recent_citations": 1446
       }
     },
     {
@@ -157526,10 +157607,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 1316,
+        "citations": 1321,
         "h_index": 17,
         "recent_papers": 2,
-        "recent_citations": 805
+        "recent_citations": 809
       }
     },
     {
@@ -157581,10 +157662,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 188,
-        "citations": 35849,
+        "citations": 36096,
         "h_index": 87,
         "recent_papers": 21,
-        "recent_citations": 15183
+        "recent_citations": 15329
       }
     },
     {
@@ -157635,10 +157716,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 115,
-        "citations": 10055,
+        "citations": 10100,
         "h_index": 47,
         "recent_papers": 11,
-        "recent_citations": 2372
+        "recent_citations": 2386
       }
     },
     {
@@ -157662,8 +157743,8 @@ window.KOREA_BIO_MAP = {
         "Cricetulus",
         "Cricetinae",
         "recombinant CHO cells",
-        "therapeutic protein production",
         "recombinase-mediated cassette exchange",
+        "therapeutic protein production",
         "Recombinant Proteins",
         "recombinant protein expression"
       ],
@@ -157689,11 +157770,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 241,
-        "citations": 20746,
+        "papers": 242,
+        "citations": 20825,
         "h_index": 57,
-        "recent_papers": 28,
-        "recent_citations": 4735
+        "recent_papers": 29,
+        "recent_citations": 4768
       }
     },
     {
@@ -157748,16 +157829,16 @@ window.KOREA_BIO_MAP = {
       "keywords": [
         "Gastrointestinal Microbiome",
         "Metagenome",
-        "systems biology",
         "Metagenomics",
+        "systems biology",
         "gut microbiota",
         "metagenome-assembled genomes",
         "genome-scale metabolic modeling",
         "perfluorobutanoic acid"
       ],
       "techniques": [
-        "대사체·지질체",
         "생물정보·계산생물",
+        "대사체·지질체",
         "RNA-seq·전사체",
         "단백체",
         "머신러닝·AI"
@@ -157778,10 +157859,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 68,
-        "citations": 10955,
+        "citations": 11006,
         "h_index": 32,
         "recent_papers": 30,
-        "recent_citations": 6834
+        "recent_citations": 6871
       }
     },
     {
@@ -157833,10 +157914,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 72,
-        "citations": 2729,
+        "citations": 2737,
         "h_index": 30,
         "recent_papers": 17,
-        "recent_citations": 1253
+        "recent_citations": 1261
       }
     },
     {
@@ -157881,10 +157962,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 38,
-        "citations": 1928,
+        "citations": 1938,
         "h_index": 25,
         "recent_papers": 6,
-        "recent_citations": 832
+        "recent_citations": 840
       }
     },
     {
@@ -157969,10 +158050,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 219,
-        "citations": 11488,
-        "h_index": 61,
+        "citations": 11570,
+        "h_index": 62,
         "recent_papers": 42,
-        "recent_citations": 6742
+        "recent_citations": 6805
       }
     },
     {
@@ -158021,10 +158102,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 650,
+        "citations": 652,
         "h_index": 12,
         "recent_papers": 10,
-        "recent_citations": 541
+        "recent_citations": 543
       }
     },
     {
@@ -158072,10 +158153,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 7,
-        "citations": 324,
+        "citations": 326,
         "h_index": 5,
         "recent_papers": 0,
-        "recent_citations": 233
+        "recent_citations": 235
       }
     },
     {
@@ -158132,7 +158213,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/kaist-bcbl/people/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -158148,10 +158229,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 120,
-        "citations": 5552,
+        "citations": 5585,
         "h_index": 38,
         "recent_papers": 11,
-        "recent_citations": 2056
+        "recent_citations": 2075
       }
     },
     {
@@ -158207,7 +158288,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://beee.kaist.ac.kr/home/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -158222,11 +158303,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 160,
-        "citations": 4026,
+        "papers": 159,
+        "citations": 4044,
         "h_index": 32,
         "recent_papers": 20,
-        "recent_citations": 1526
+        "recent_citations": 1536
       }
     },
     {
@@ -158313,7 +158394,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.pilnam.org/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -158329,10 +158410,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 107,
-        "citations": 5102,
+        "citations": 5117,
         "h_index": 35,
         "recent_papers": 13,
-        "recent_citations": 1555
+        "recent_citations": 1563
       }
     },
     {
@@ -158414,7 +158495,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://neuros.kaist.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -158430,10 +158511,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 155,
-        "citations": 3832,
+        "citations": 3853,
         "h_index": 37,
         "recent_papers": 12,
-        "recent_citations": 1243
+        "recent_citations": 1252
       }
     },
     {
@@ -158483,10 +158564,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 97,
-        "citations": 3361,
+        "citations": 3381,
         "h_index": 24,
         "recent_papers": 28,
-        "recent_citations": 2181
+        "recent_citations": 2200
       }
     },
     {
@@ -158509,14 +158590,15 @@ window.KOREA_BIO_MAP = {
         "multiplex immunofluorescence",
         "TACTIC",
         "3D histology",
-        "ImageJ plugin",
         "brain-body interaction",
-        "Emotions",
-        "image co-registration"
+        "atlas registration",
+        "Hellinger distance",
+        "Emotions"
       ],
       "techniques": [
         "단일세포 분석",
         "유전자변형 마우스",
+        "머신러닝·AI",
         "단백체",
         "RNA-seq·전사체"
       ],
@@ -158574,7 +158656,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ygparklab.org/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -158590,10 +158672,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 2767,
+        "citations": 2796,
         "h_index": 18,
         "recent_papers": 13,
-        "recent_citations": 1850
+        "recent_citations": 1873
       }
     },
     {
@@ -158640,10 +158722,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1796,
+        "citations": 1804,
         "h_index": 23,
         "recent_papers": 9,
-        "recent_citations": 1404
+        "recent_citations": 1412
       }
     },
     {
@@ -158694,10 +158776,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 355,
-        "citations": 9967,
+        "citations": 10006,
         "h_index": 57,
         "recent_papers": 16,
-        "recent_citations": 2535
+        "recent_citations": 2544
       }
     },
     {
@@ -158790,7 +158872,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://jhp.kaist.ac.kr/member/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -158806,10 +158888,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 252,
-        "citations": 15947,
+        "citations": 16025,
         "h_index": 63,
         "recent_papers": 63,
-        "recent_citations": 5884
+        "recent_citations": 5928
       }
     },
     {
@@ -158856,10 +158938,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 425,
+        "citations": 429,
         "h_index": 11,
         "recent_papers": 18,
-        "recent_citations": 401
+        "recent_citations": 405
       }
     },
     {
@@ -158884,8 +158966,8 @@ window.KOREA_BIO_MAP = {
         "Cell Fusion",
         "Cell Membrane",
         "glycans",
-        "mammalian cell growth",
-        "fluorophore localization"
+        "fluorophore localization",
+        "Membrane Fusion"
       ],
       "techniques": [
         "CRISPR 유전자편집",
@@ -158910,10 +158992,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 3938,
+        "citations": 3959,
         "h_index": 21,
         "recent_papers": 7,
-        "recent_citations": 2397
+        "recent_citations": 2411
       }
     },
     {
@@ -159000,7 +159082,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://synbi.kaist.ac.kr/xe/page_BaFI55",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159016,10 +159098,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 2150,
+        "citations": 2162,
         "h_index": 22,
         "recent_papers": 8,
-        "recent_citations": 588
+        "recent_citations": 590
       }
     },
     {
@@ -159070,10 +159152,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 256,
-        "citations": 10326,
-        "h_index": 46,
+        "citations": 10382,
+        "h_index": 47,
         "recent_papers": 29,
-        "recent_citations": 2906
+        "recent_citations": 2932
       }
     },
     {
@@ -159155,10 +159237,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 41,
-        "citations": 1994,
+        "citations": 2025,
         "h_index": 19,
         "recent_papers": 22,
-        "recent_citations": 1318
+        "recent_citations": 1324
       }
     },
     {
@@ -159249,7 +159331,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://biophotonics.kaist.ac.kr/the-team",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159265,10 +159347,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 6356,
+        "citations": 6387,
         "h_index": 45,
         "recent_papers": 22,
-        "recent_citations": 2447
+        "recent_citations": 2464
       }
     },
     {
@@ -159318,10 +159400,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 1823,
+        "citations": 1830,
         "h_index": 17,
         "recent_papers": 4,
-        "recent_citations": 440
+        "recent_citations": 442
       }
     },
     {
@@ -159408,7 +159490,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://ibrain.kaist.ac.kr/alumni.html",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159424,10 +159506,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 168,
-        "citations": 7734,
+        "citations": 7762,
         "h_index": 42,
         "recent_papers": 29,
-        "recent_citations": 4009
+        "recent_citations": 4029
       }
     },
     {
@@ -159488,7 +159570,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sbie.kaist.ac.kr/people/associate-members/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159504,10 +159586,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 319,
-        "citations": 7926,
+        "citations": 7971,
         "h_index": 50,
         "recent_papers": 37,
-        "recent_citations": 2596
+        "recent_citations": 2626
       }
     },
     {
@@ -159555,7 +159637,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 0.0,
         "alumni_url": "https://mcchoi.kaist.ac.kr/members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159571,10 +159653,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 2155,
+        "citations": 2167,
         "h_index": 22,
         "recent_papers": 11,
-        "recent_citations": 788
+        "recent_citations": 797
       }
     },
     {
@@ -159661,7 +159743,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://omics.kaist.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159677,10 +159759,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 137,
-        "citations": 18523,
+        "citations": 18623,
         "h_index": 48,
         "recent_papers": 23,
-        "recent_citations": 12657
+        "recent_citations": 12738
       }
     },
     {
@@ -159726,10 +159808,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 2025,
+        "citations": 2031,
         "h_index": 14,
         "recent_papers": 8,
-        "recent_citations": 1791
+        "recent_citations": 1797
       }
     },
     {
@@ -159793,7 +159875,7 @@ window.KOREA_BIO_MAP = {
         "top_journals": "Small",
         "alumni_url": "https://isml.kaist.ac.kr/contact-us/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159809,10 +159891,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 333,
-        "citations": 17645,
+        "citations": 17696,
         "h_index": 73,
         "recent_papers": 63,
-        "recent_citations": 7034
+        "recent_citations": 7058
       }
     },
     {
@@ -159859,7 +159941,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 38.0,
         "papers_per_student": 0.6,
         "first_author_per_student": 0.3,
-        "fwci_median": 1.4,
+        "fwci_median": 1.5,
         "top10_share": 0.31,
         "careers": {
           "faculty": 0,
@@ -159897,7 +159979,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://bmnd.kaist.ac.kr/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -159913,10 +159995,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 33,
-        "citations": 4560,
+        "citations": 4661,
         "h_index": 27,
         "recent_papers": 3,
-        "recent_citations": 1829
+        "recent_citations": 1924
       }
     },
     {
@@ -159993,7 +160075,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sbml.kaist.ac.kr/people",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160009,10 +160091,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 193,
-        "citations": 15664,
+        "citations": 15814,
         "h_index": 50,
         "recent_papers": 37,
-        "recent_citations": 7525
+        "recent_citations": 7642
       }
     },
     {
@@ -160059,7 +160141,7 @@ window.KOREA_BIO_MAP = {
         "papers_per_student": 2.2,
         "first_author_per_student": 1.1,
         "fwci_median": 0.4,
-        "top10_share": 0.03,
+        "top10_share": 0.14,
         "careers": {
           "faculty": 1,
           "postdoc": 0,
@@ -160083,7 +160165,7 @@ window.KOREA_BIO_MAP = {
           "papers_per_student": 2.5,
           "first_author_per_student": 1.2,
           "fwci_median": 0.4,
-          "top10_share": 0.04,
+          "top10_share": 0.16,
           "careers": {
             "faculty": 0,
             "postdoc": 0,
@@ -160097,7 +160179,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "",
         "source": "사용자가 정리한 연구실 졸업생 명단 (홈페이지 기재 기준)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160113,10 +160195,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 133,
-        "citations": 4217,
+        "citations": 4227,
         "h_index": 35,
         "recent_papers": 40,
-        "recent_citations": 2660
+        "recent_citations": 2667
       }
     },
     {
@@ -160161,7 +160243,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 146,
+        "citations": 147,
         "h_index": 7,
         "recent_papers": 0,
         "recent_citations": 16
@@ -160221,7 +160303,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://hgpark.kaist.ac.kr/?page_id=16",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160237,10 +160319,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 448,
-        "citations": 10306,
+        "citations": 10325,
         "h_index": 54,
         "recent_papers": 39,
-        "recent_citations": 3447
+        "recent_citations": 3458
       }
     },
     {
@@ -160324,10 +160406,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 117,
-        "citations": 1879,
-        "h_index": 24,
+        "citations": 1883,
+        "h_index": 25,
         "recent_papers": 8,
-        "recent_citations": 900
+        "recent_citations": 904
       }
     },
     {
@@ -160379,10 +160461,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 42,
-        "citations": 2902,
+        "citations": 2917,
         "h_index": 28,
         "recent_papers": 15,
-        "recent_citations": 1985
+        "recent_citations": 1998
       }
     },
     {
@@ -160433,10 +160515,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 4328,
+        "citations": 4364,
         "h_index": 35,
         "recent_papers": 12,
-        "recent_citations": 1111
+        "recent_citations": 1127
       }
     },
     {
@@ -160487,10 +160569,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 223,
-        "citations": 11935,
+        "citations": 11967,
         "h_index": 62,
         "recent_papers": 23,
-        "recent_citations": 4304
+        "recent_citations": 4322
       }
     },
     {
@@ -160547,7 +160629,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://www.nbl-hyu.com/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160563,10 +160645,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 132,
-        "citations": 29027,
+        "citations": 29202,
         "h_index": 63,
         "recent_papers": 13,
-        "recent_citations": 8776
+        "recent_citations": 8885
       }
     },
     {
@@ -160652,7 +160734,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160668,10 +160750,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 6270,
+        "citations": 6297,
         "h_index": 24,
         "recent_papers": 17,
-        "recent_citations": 980
+        "recent_citations": 989
       }
     },
     {
@@ -160728,7 +160810,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://agblab.iwinv.net/styled-3/styled-4/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160744,10 +160826,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 128,
-        "citations": 4914,
+        "citations": 4921,
         "h_index": 40,
         "recent_papers": 19,
-        "recent_citations": 1976
+        "recent_citations": 1980
       }
     },
     {
@@ -160798,10 +160880,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 2797,
+        "citations": 2802,
         "h_index": 31,
         "recent_papers": 11,
-        "recent_citations": 691
+        "recent_citations": 695
       }
     },
     {
@@ -160852,10 +160934,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 200,
-        "citations": 14338,
+        "citations": 14386,
         "h_index": 62,
         "recent_papers": 40,
-        "recent_citations": 4764
+        "recent_citations": 4782
       }
     },
     {
@@ -160928,7 +161010,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 19.0,
           "papers_per_student": 1.8,
           "first_author_per_student": 0.7,
-          "fwci_median": 1.0,
+          "fwci_median": 1.2,
           "top10_share": 0.21,
           "careers": {
             "faculty": 2,
@@ -160943,7 +161025,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://anbc.hanyang.ac.kr/people/alumni.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -160959,10 +161041,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 165,
-        "citations": 8678,
+        "citations": 8704,
         "h_index": 54,
         "recent_papers": 37,
-        "recent_citations": 3608
+        "recent_citations": 3629
       }
     },
     {
@@ -161019,7 +161101,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/hanyang.ac.kr/limdh/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -161035,10 +161117,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 30,
-        "citations": 1481,
+        "citations": 1490,
         "h_index": 19,
         "recent_papers": 14,
-        "recent_citations": 928
+        "recent_citations": 937
       }
     },
     {
@@ -161089,10 +161171,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 105,
-        "citations": 7085,
+        "citations": 7171,
         "h_index": 40,
         "recent_papers": 31,
-        "recent_citations": 3738
+        "recent_citations": 3821
       }
     },
     {
@@ -161143,10 +161225,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 40,
-        "citations": 4177,
+        "citations": 4195,
         "h_index": 26,
         "recent_papers": 23,
-        "recent_citations": 3324
+        "recent_citations": 3341
       }
     },
     {
@@ -161168,11 +161250,11 @@ window.KOREA_BIO_MAP = {
         "dissolving microneedles",
         "SD-208",
         "projection micro-stereolithography",
+        "Gene Transfer Techniques",
+        "immunotherapy",
         "non-viral gene delivery",
         "transdermal gene delivery",
-        "Esophageal Squamous Cell Carcinoma",
-        "Genetic Therapy",
-        "methylcellulose"
+        "Esophageal Squamous Cell Carcinoma"
       ],
       "techniques": [
         "나노입자·약물전달",
@@ -161197,10 +161279,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 98,
-        "citations": 5319,
+        "citations": 5339,
         "h_index": 39,
         "recent_papers": 15,
-        "recent_citations": 1533
+        "recent_citations": 1548
       }
     },
     {
@@ -161251,10 +161333,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 9285,
+        "citations": 9330,
         "h_index": 42,
         "recent_papers": 41,
-        "recent_citations": 4398
+        "recent_citations": 4433
       }
     },
     {
@@ -161305,10 +161387,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 125,
-        "citations": 1719,
+        "citations": 1732,
         "h_index": 23,
         "recent_papers": 14,
-        "recent_citations": 735
+        "recent_citations": 744
       }
     },
     {
@@ -161358,10 +161440,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 109,
-        "citations": 1639,
+        "citations": 1649,
         "h_index": 23,
         "recent_papers": 22,
-        "recent_citations": 771
+        "recent_citations": 781
       }
     },
     {
@@ -161419,7 +161501,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://arakoh.wixsite.com/arakoh/lab-member",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -161435,10 +161517,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 34,
-        "citations": 10808,
+        "citations": 10929,
         "h_index": 19,
         "recent_papers": 10,
-        "recent_citations": 7435
+        "recent_citations": 7550
       }
     },
     {
@@ -161489,10 +161571,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 163,
-        "citations": 42917,
+        "citations": 43100,
         "h_index": 87,
         "recent_papers": 9,
-        "recent_citations": 22017
+        "recent_citations": 22146
       }
     },
     {
@@ -161517,9 +161599,9 @@ window.KOREA_BIO_MAP = {
         "Antigens",
         "Germ-Free Life",
         "Inducible T-Cell Co-Stimulator Protein",
-        "dietary antigens",
-        "Neuropilin-1",
-        "Symbiosis"
+        "Gastrointestinal Microbiome",
+        "Intestinal Mucosa",
+        "dietary antigens"
       ],
       "techniques": [
         "유전자변형 마우스",
@@ -161541,7 +161623,7 @@ window.KOREA_BIO_MAP = {
         "students_with_papers": 3.0,
         "papers_per_student": 0.3,
         "first_author_per_student": 0.0,
-        "fwci_median": 7.1,
+        "fwci_median": 7.0,
         "top10_share": 1.0,
         "careers": {
           "faculty": 0,
@@ -161565,7 +161647,7 @@ window.KOREA_BIO_MAP = {
           "students_with_papers": 3.0,
           "papers_per_student": 0.3,
           "first_author_per_student": 0.0,
-          "fwci_median": 7.1,
+          "fwci_median": 7.0,
           "top10_share": 1.0,
           "careers": {
             "faculty": 0,
@@ -161579,7 +161661,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://imilab.postech.ac.kr/imi/mem/member.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -161595,10 +161677,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 3117,
+        "citations": 3128,
         "h_index": 21,
         "recent_papers": 10,
-        "recent_citations": 2095
+        "recent_citations": 2104
       }
     },
     {
@@ -161680,7 +161762,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sungchulkim.org/members/formal-members/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -161696,10 +161778,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 14,
-        "citations": 1020,
+        "citations": 1025,
         "h_index": 10,
         "recent_papers": 4,
-        "recent_citations": 328
+        "recent_citations": 329
       }
     },
     {
@@ -161750,10 +161832,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 81,
-        "citations": 2158,
+        "citations": 2164,
         "h_index": 23,
         "recent_papers": 7,
-        "recent_citations": 938
+        "recent_citations": 943
       }
     },
     {
@@ -161804,10 +161886,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 4787,
+        "citations": 4816,
         "h_index": 35,
         "recent_papers": 17,
-        "recent_citations": 1459
+        "recent_citations": 1472
       }
     },
     {
@@ -161854,7 +161936,9 @@ window.KOREA_BIO_MAP = {
         "integrated_years_est": 0.0,
         "ms_years_est": 1.0,
         "stay_years_est": 0.0,
-        "students_with_papers": 0.0,
+        "students_with_papers": 2.0,
+        "papers_per_student": 0.0,
+        "first_author_per_student": 0.0,
         "careers": {
           "faculty": 0,
           "postdoc": 0,
@@ -161875,7 +161959,9 @@ window.KOREA_BIO_MAP = {
           "integrated_years_est": 0.0,
           "ms_years_est": 1.0,
           "stay_years_est": 0.0,
-          "students_with_papers": 0.0,
+          "students_with_papers": 2.0,
+          "papers_per_student": 0.0,
+          "first_author_per_student": 0.0,
           "careers": {
             "faculty": 0,
             "postdoc": 0,
@@ -161888,7 +161974,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://neuroimm.postech.ac.kr/members/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -161904,10 +161990,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 392,
-        "citations": 17944,
+        "citations": 17993,
         "h_index": 66,
         "recent_papers": 51,
-        "recent_citations": 5115
+        "recent_citations": 5134
       }
     },
     {
@@ -161956,10 +162042,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 1063,
+        "citations": 1068,
         "h_index": 14,
         "recent_papers": 7,
-        "recent_citations": 813
+        "recent_citations": 818
       }
     },
     {
@@ -162009,10 +162095,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 3076,
-        "h_index": 19,
+        "citations": 3093,
+        "h_index": 20,
         "recent_papers": 13,
-        "recent_citations": 1148
+        "recent_citations": 1152
       }
     },
     {
@@ -162062,10 +162148,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1333,
+        "citations": 1338,
         "h_index": 17,
         "recent_papers": 11,
-        "recent_citations": 901
+        "recent_citations": 906
       }
     },
     {
@@ -162111,10 +162197,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 10,
-        "citations": 876,
+        "citations": 886,
         "h_index": 9,
         "recent_papers": 3,
-        "recent_citations": 788
+        "recent_citations": 797
       }
     },
     {
@@ -162171,7 +162257,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://on-lab.postech.ac.kr/html/people/people.php",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -162187,10 +162273,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 3195,
+        "citations": 3206,
         "h_index": 28,
         "recent_papers": 5,
-        "recent_citations": 1058
+        "recent_citations": 1065
       }
     },
     {
@@ -162241,10 +162327,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 15,
-        "citations": 1015,
+        "citations": 1021,
         "h_index": 12,
         "recent_papers": 3,
-        "recent_citations": 547
+        "recent_citations": 552
       }
     },
     {
@@ -162301,7 +162387,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://yunje8.wixsite.com/sbclab/alumni",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -162317,10 +162403,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 9273,
+        "citations": 9334,
         "h_index": 38,
         "recent_papers": 15,
-        "recent_citations": 1709
+        "recent_citations": 1725
       }
     },
     {
@@ -162369,10 +162455,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 3314,
+        "citations": 3318,
         "h_index": 24,
         "recent_papers": 8,
-        "recent_citations": 1477
+        "recent_citations": 1479
       }
     },
     {
@@ -162449,7 +162535,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://choilab.postech.ac.kr/choilab/mem/alumni001.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "",
       "retired": false,
@@ -162465,10 +162551,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 22,
-        "citations": 1651,
+        "citations": 1663,
         "h_index": 19,
         "recent_papers": 3,
-        "recent_citations": 1065
+        "recent_citations": 1075
       }
     },
     {
@@ -162517,10 +162603,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 4,
-        "citations": 603,
+        "citations": 610,
         "h_index": 7,
         "recent_papers": 3,
-        "recent_citations": 469
+        "recent_citations": 474
       }
     },
     {
@@ -162571,10 +162657,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 67,
-        "citations": 12948,
+        "citations": 13024,
         "h_index": 47,
         "recent_papers": 12,
-        "recent_citations": 3963
+        "recent_citations": 3994
       }
     },
     {
@@ -162623,10 +162709,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 24,
-        "citations": 1828,
+        "citations": 1837,
         "h_index": 19,
         "recent_papers": 5,
-        "recent_citations": 1189
+        "recent_citations": 1196
       }
     },
     {
@@ -162725,10 +162811,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 2427,
+        "citations": 2429,
         "h_index": 24,
         "recent_papers": 25,
-        "recent_citations": 660
+        "recent_citations": 662
       }
     },
     {
@@ -162779,10 +162865,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 75,
-        "citations": 2065,
+        "citations": 2072,
         "h_index": 23,
         "recent_papers": 31,
-        "recent_citations": 1048
+        "recent_citations": 1051
       }
     },
     {
@@ -162832,10 +162918,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 2089,
+        "citations": 2098,
         "h_index": 28,
         "recent_papers": 10,
-        "recent_citations": 606
+        "recent_citations": 609
       }
     },
     {
@@ -162887,10 +162973,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 441,
-        "citations": 30343,
+        "citations": 30436,
         "h_index": 86,
         "recent_papers": 75,
-        "recent_citations": 10606
+        "recent_citations": 10665
       }
     },
     {
@@ -162941,10 +163027,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 620,
+        "citations": 624,
         "h_index": 12,
         "recent_papers": 8,
-        "recent_citations": 472
+        "recent_citations": 475
       }
     },
     {
@@ -162995,10 +163081,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 3116,
+        "citations": 3132,
         "h_index": 27,
         "recent_papers": 28,
-        "recent_citations": 1584
+        "recent_citations": 1587
       }
     },
     {
@@ -163046,10 +163132,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 66,
-        "citations": 3171,
+        "citations": 3178,
         "h_index": 33,
         "recent_papers": 12,
-        "recent_citations": 1864
+        "recent_citations": 1869
       }
     },
     {
@@ -163098,10 +163184,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 28,
-        "citations": 2133,
+        "citations": 2140,
         "h_index": 17,
         "recent_papers": 10,
-        "recent_citations": 553
+        "recent_citations": 555
       }
     },
     {
@@ -163246,10 +163332,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 936,
+        "citations": 938,
         "h_index": 16,
         "recent_papers": 5,
-        "recent_citations": 148
+        "recent_citations": 149
       }
     },
     {
@@ -163296,10 +163382,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 64,
-        "citations": 1317,
+        "citations": 1324,
         "h_index": 17,
         "recent_papers": 12,
-        "recent_citations": 349
+        "recent_citations": 351
       }
     },
     {
@@ -163392,10 +163478,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 21,
-        "citations": 46,
+        "citations": 47,
         "h_index": 3,
         "recent_papers": 4,
-        "recent_citations": 26
+        "recent_citations": 27
       }
     },
     {
@@ -163418,8 +163504,8 @@ window.KOREA_BIO_MAP = {
         "Synthetic Lethal Mutations",
         "Saccharomyces cerevisiae Proteins",
         "genomic instability",
-        "DNA Repair",
         "genetic robustness",
+        "DNA Repair",
         "synthetic lethality",
         "Homologous Recombination"
       ],
@@ -163440,7 +163526,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 11,
-        "citations": 989,
+        "citations": 991,
         "h_index": 13,
         "recent_papers": 1,
         "recent_citations": 350
@@ -163491,10 +163577,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 12,
-        "citations": 376,
+        "citations": 379,
         "h_index": 8,
         "recent_papers": 7,
-        "recent_citations": 312
+        "recent_citations": 315
       }
     },
     {
@@ -163542,10 +163628,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 23,
-        "citations": 555,
-        "h_index": 12,
+        "citations": 559,
+        "h_index": 13,
         "recent_papers": 9,
-        "recent_citations": 371
+        "recent_citations": 375
       }
     },
     {
@@ -163597,10 +163683,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 45,
-        "citations": 1061,
+        "citations": 1065,
         "h_index": 20,
         "recent_papers": 8,
-        "recent_citations": 529
+        "recent_citations": 533
       }
     },
     {
@@ -163728,10 +163814,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 1384,
+        "citations": 1397,
         "h_index": 19,
         "recent_papers": 42,
-        "recent_citations": 601
+        "recent_citations": 608
       }
     },
     {
@@ -163782,10 +163868,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 157,
-        "citations": 5464,
+        "citations": 5481,
         "h_index": 39,
         "recent_papers": 18,
-        "recent_citations": 1657
+        "recent_citations": 1669
       }
     },
     {
@@ -163902,10 +163988,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 82,
-        "citations": 2424,
+        "citations": 2439,
         "h_index": 24,
         "recent_papers": 16,
-        "recent_citations": 1107
+        "recent_citations": 1112
       }
     },
     {
@@ -163950,10 +164036,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 20,
-        "citations": 1360,
+        "citations": 1369,
         "h_index": 12,
         "recent_papers": 7,
-        "recent_citations": 646
+        "recent_citations": 653
       }
     },
     {
@@ -164034,10 +164120,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 170,
+        "citations": 171,
         "h_index": 8,
         "recent_papers": 1,
-        "recent_citations": 92
+        "recent_citations": 93
       }
     },
     {
@@ -164087,10 +164173,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 1049,
+        "citations": 1050,
         "h_index": 15,
         "recent_papers": 9,
-        "recent_citations": 772
+        "recent_citations": 773
       }
     },
     {
@@ -164171,10 +164257,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 297,
+        "citations": 300,
         "h_index": 10,
         "recent_papers": 6,
-        "recent_citations": 159
+        "recent_citations": 161
       }
     },
     {
@@ -164223,10 +164309,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 1346,
+        "citations": 1359,
         "h_index": 18,
         "recent_papers": 10,
-        "recent_citations": 967
+        "recent_citations": 979
       }
     },
     {
@@ -164307,10 +164393,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1462,
+        "citations": 1465,
         "h_index": 19,
         "recent_papers": 6,
-        "recent_citations": 147
+        "recent_citations": 149
       }
     },
     {
@@ -164361,10 +164447,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 58,
-        "citations": 2164,
+        "citations": 2176,
         "h_index": 21,
         "recent_papers": 9,
-        "recent_citations": 900
+        "recent_citations": 909
       }
     },
     {
@@ -164411,10 +164497,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 19,
-        "citations": 863,
-        "h_index": 13,
+        "citations": 905,
+        "h_index": 14,
         "recent_papers": 9,
-        "recent_citations": 668
+        "recent_citations": 706
       }
     },
     {
@@ -164462,10 +164548,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 29,
-        "citations": 1365,
+        "citations": 1369,
         "h_index": 18,
         "recent_papers": 14,
-        "recent_citations": 1095
+        "recent_citations": 1099
       }
     },
     {
@@ -164566,10 +164652,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 248,
+        "citations": 251,
         "h_index": 8,
         "recent_papers": 22,
-        "recent_citations": 217
+        "recent_citations": 220
       }
     },
     {
@@ -164617,10 +164703,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 1612,
+        "citations": 1621,
         "h_index": 18,
         "recent_papers": 13,
-        "recent_citations": 1136
+        "recent_citations": 1142
       }
     },
     {
@@ -164667,7 +164753,7 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 26,
-        "citations": 1724,
+        "citations": 1732,
         "h_index": 17,
         "recent_papers": 2,
         "recent_citations": 204
@@ -164799,10 +164885,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 505,
+        "citations": 509,
         "h_index": 13,
         "recent_papers": 15,
-        "recent_citations": 366
+        "recent_citations": 369
       }
     },
     {
@@ -164850,11 +164936,11 @@ window.KOREA_BIO_MAP = {
       "advisor_count": 0,
       "postdoc_mentor_count": 0,
       "pubs": {
-        "papers": 46,
-        "citations": 3083,
-        "h_index": 19,
+        "papers": 45,
+        "citations": 3098,
+        "h_index": 20,
         "recent_papers": 12,
-        "recent_citations": 1314
+        "recent_citations": 1323
       }
     },
     {
@@ -164901,10 +164987,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 2708,
+        "citations": 2728,
         "h_index": 26,
         "recent_papers": 9,
-        "recent_citations": 995
+        "recent_citations": 1002
       }
     },
     {
@@ -165003,10 +165089,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 55,
-        "citations": 2994,
+        "citations": 3002,
         "h_index": 29,
         "recent_papers": 13,
-        "recent_citations": 1329
+        "recent_citations": 1332
       }
     },
     {
@@ -165054,10 +165140,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 39,
-        "citations": 972,
+        "citations": 974,
         "h_index": 17,
         "recent_papers": 12,
-        "recent_citations": 580
+        "recent_citations": 581
       }
     },
     {
@@ -165105,10 +165191,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 61,
-        "citations": 1852,
+        "citations": 1855,
         "h_index": 21,
         "recent_papers": 19,
-        "recent_citations": 851
+        "recent_citations": 853
       }
     },
     {
@@ -165159,10 +165245,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 87,
-        "citations": 23187,
+        "citations": 23301,
         "h_index": 41,
         "recent_papers": 15,
-        "recent_citations": 5454
+        "recent_citations": 5482
       }
     },
     {
@@ -165207,10 +165293,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 27,
-        "citations": 1320,
+        "citations": 1325,
         "h_index": 16,
         "recent_papers": 10,
-        "recent_citations": 502
+        "recent_citations": 505
       }
     },
     {
@@ -165289,7 +165375,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "http://mcnl.ewha.ac.kr/mcnl/alumni.do",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-5079-1504",
       "retired": false,
@@ -165386,10 +165472,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 77,
-        "citations": 517,
+        "citations": 520,
         "h_index": 12,
         "recent_papers": 46,
-        "recent_citations": 457
+        "recent_citations": 460
       }
     },
     {
@@ -165474,7 +165560,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://hankil.ewha.ac.kr/members/alumni/",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0002-7780-159X",
       "retired": false,
@@ -165490,10 +165576,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 85,
-        "citations": 1272,
+        "citations": 1282,
         "h_index": 18,
         "recent_papers": 51,
-        "recent_citations": 988
+        "recent_citations": 996
       }
     },
     {
@@ -165544,10 +165630,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 264,
-        "citations": 7947,
+        "citations": 7979,
         "h_index": 49,
         "recent_papers": 68,
-        "recent_citations": 4011
+        "recent_citations": 4035
       }
     },
     {
@@ -165636,7 +165722,7 @@ window.KOREA_BIO_MAP = {
         },
         "alumni_url": "https://sites.google.com/view/junlab/home/members",
         "source": "연구실 홈페이지 졸업생 페이지 + OpenAlex (자동 집계)",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       "orcid": "0000-0003-3912-250X",
       "retired": false,
@@ -165652,10 +165738,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 69,
-        "citations": 4209,
+        "citations": 4229,
         "h_index": 26,
         "recent_papers": 23,
-        "recent_citations": 1734
+        "recent_citations": 1747
       }
     },
     {
@@ -165700,10 +165786,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 36,
-        "citations": 1190,
+        "citations": 1194,
         "h_index": 19,
         "recent_papers": 16,
-        "recent_citations": 985
+        "recent_citations": 989
       }
     },
     {
@@ -165751,10 +165837,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 59,
-        "citations": 800,
+        "citations": 807,
         "h_index": 15,
         "recent_papers": 27,
-        "recent_citations": 620
+        "recent_citations": 627
       }
     },
     {
@@ -165904,10 +165990,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 209,
-        "citations": 2432,
+        "citations": 2439,
         "h_index": 23,
         "recent_papers": 6,
-        "recent_citations": 769
+        "recent_citations": 771
       }
     },
     {
@@ -165955,10 +166041,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 44,
-        "citations": 735,
+        "citations": 739,
         "h_index": 14,
         "recent_papers": 8,
-        "recent_citations": 354
+        "recent_citations": 356
       }
     },
     {
@@ -166004,10 +166090,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 2265,
+        "citations": 2286,
         "h_index": 20,
         "recent_papers": 5,
-        "recent_citations": 952
+        "recent_citations": 965
       }
     },
     {
@@ -166126,10 +166212,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 192,
-        "citations": 7376,
+        "citations": 7406,
         "h_index": 51,
         "recent_papers": 25,
-        "recent_citations": 2545
+        "recent_citations": 2560
       }
     },
     {
@@ -166149,13 +166235,13 @@ window.KOREA_BIO_MAP = {
       "company": "",
       "keywords": [
         "STING",
+        "STING Protein",
         "Basophils",
         "UBAP2L",
-        "STING Protein",
         "DNA sensing",
+        "stress granules",
         "G3BP1",
-        "IgE receptor signaling",
-        "Chemokine CXCL5"
+        "IgE receptor signaling"
       ],
       "techniques": [
         "유전자변형 마우스",
@@ -166180,10 +166266,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 53,
-        "citations": 3522,
+        "citations": 3540,
         "h_index": 30,
         "recent_papers": 8,
-        "recent_citations": 1387
+        "recent_citations": 1397
       }
     },
     {
@@ -166230,10 +166316,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 18,
-        "citations": 830,
+        "citations": 832,
         "h_index": 14,
         "recent_papers": 4,
-        "recent_citations": 539
+        "recent_citations": 541
       }
     },
     {
@@ -166285,10 +166371,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 122,
-        "citations": 7563,
+        "citations": 7585,
         "h_index": 41,
         "recent_papers": 32,
-        "recent_citations": 3397
+        "recent_citations": 3406
       }
     },
     {
@@ -166339,10 +166425,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 78,
-        "citations": 6447,
+        "citations": 6474,
         "h_index": 34,
         "recent_papers": 28,
-        "recent_citations": 2153
+        "recent_citations": 2166
       }
     },
     {
@@ -166393,10 +166479,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 121,
-        "citations": 10048,
+        "citations": 10099,
         "h_index": 54,
         "recent_papers": 29,
-        "recent_citations": 4115
+        "recent_citations": 4140
       }
     },
     {
@@ -166495,10 +166581,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 60,
-        "citations": 4713,
+        "citations": 4741,
         "h_index": 36,
         "recent_papers": 17,
-        "recent_citations": 2106
+        "recent_citations": 2123
       }
     },
     {
@@ -166549,10 +166635,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 94,
-        "citations": 12391,
-        "h_index": 31,
+        "citations": 12472,
+        "h_index": 32,
         "recent_papers": 27,
-        "recent_citations": 2731
+        "recent_citations": 2754
       }
     },
     {
@@ -166579,7 +166665,7 @@ window.KOREA_BIO_MAP = {
         "collagen VI",
         "Hair Follicle",
         "skin regeneration",
-        "Stem Cell Niche"
+        "stem cell niche"
       ],
       "techniques": [
         "단일세포 분석",
@@ -166604,10 +166690,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 25,
-        "citations": 3148,
+        "citations": 3156,
         "h_index": 20,
         "recent_papers": 10,
-        "recent_citations": 1594
+        "recent_citations": 1599
       }
     },
     {
@@ -166658,10 +166744,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 54,
-        "citations": 6743,
+        "citations": 6774,
         "h_index": 29,
         "recent_papers": 23,
-        "recent_citations": 3186
+        "recent_citations": 3207
       }
     },
     {
@@ -166712,10 +166798,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 56,
-        "citations": 1394,
+        "citations": 1400,
         "h_index": 19,
         "recent_papers": 12,
-        "recent_citations": 460
+        "recent_citations": 463
       }
     },
     {
@@ -166766,10 +166852,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 84,
-        "citations": 5448,
+        "citations": 5465,
         "h_index": 40,
         "recent_papers": 11,
-        "recent_citations": 1383
+        "recent_citations": 1390
       }
     },
     {
@@ -166820,10 +166906,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 142,
-        "citations": 20526,
+        "citations": 20613,
         "h_index": 63,
         "recent_papers": 17,
-        "recent_citations": 4450
+        "recent_citations": 4469
       }
     },
     {
@@ -166842,14 +166928,14 @@ window.KOREA_BIO_MAP = {
       "position": "조교수",
       "company": "",
       "keywords": [
+        "Nanotubes",
         "satellite glia",
+        "Cell Communication",
         "intercellular communication",
         "optical tweezers",
         "tunneling nanotubes",
         "Pseudopodia",
-        "amyloid-beta transport",
-        "Dendrites",
-        "dendritic filopodia"
+        "amyloid-beta transport"
       ],
       "techniques": [
         "형광·공초점 이미징"
@@ -166870,10 +166956,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 9,
-        "citations": 293,
+        "citations": 295,
         "h_index": 6,
         "recent_papers": 4,
-        "recent_citations": 179
+        "recent_citations": 180
       }
     },
     {
@@ -166924,10 +167010,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 70,
-        "citations": 9101,
+        "citations": 9151,
         "h_index": 29,
         "recent_papers": 22,
-        "recent_citations": 4305
+        "recent_citations": 4340
       }
     },
     {
@@ -166978,10 +167064,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 31,
-        "citations": 2794,
+        "citations": 2819,
         "h_index": 16,
         "recent_papers": 14,
-        "recent_citations": 1692
+        "recent_citations": 1706
       }
     },
     {
@@ -167029,10 +167115,10 @@ window.KOREA_BIO_MAP = {
       "postdoc_mentor_count": 0,
       "pubs": {
         "papers": 13,
-        "citations": 2269,
+        "citations": 2275,
         "h_index": 12,
         "recent_papers": 6,
-        "recent_citations": 2016
+        "recent_citations": 2022
       }
     },
     {
@@ -195499,9 +195585,9 @@ window.KOREA_BIO_MAP = {
       "source": "P0754",
       "target": "P2892",
       "type": "collaboration",
-      "paper_count": 22,
+      "paper_count": 23,
       "verified": "auto",
-      "strength": 10.592,
+      "strength": 10.658,
       "last_year": 2026
     },
     {
@@ -227134,10 +227220,10 @@ window.KOREA_BIO_MAP = {
       "source": "P1518",
       "target": "P1533",
       "type": "collaboration",
-      "paper_count": 40,
+      "paper_count": 41,
       "verified": "auto",
-      "strength": 2.077,
-      "last_year": 2022
+      "strength": 2.327,
+      "last_year": 2026
     },
     {
       "source": "P1518",
@@ -230752,9 +230838,9 @@ window.KOREA_BIO_MAP = {
       "source": "P1538",
       "target": "P1566",
       "type": "collaboration",
-      "paper_count": 129,
+      "paper_count": 130,
       "verified": "auto",
-      "strength": 18.62,
+      "strength": 18.711,
       "last_year": 2026
     },
     {
@@ -231193,19 +231279,19 @@ window.KOREA_BIO_MAP = {
       "source": "P1543",
       "target": "P1554",
       "type": "collaboration",
-      "paper_count": 117,
+      "paper_count": 118,
       "verified": "auto",
-      "strength": 8.509,
+      "strength": 8.709,
       "last_year": 2026
     },
     {
       "source": "P1543",
       "target": "P1560",
       "type": "collaboration",
-      "paper_count": 105,
+      "paper_count": 106,
       "verified": "auto",
-      "strength": 7.656,
-      "last_year": 2025
+      "strength": 7.856,
+      "last_year": 2026
     },
     {
       "source": "P1543",
@@ -232471,10 +232557,10 @@ window.KOREA_BIO_MAP = {
       "source": "P1554",
       "target": "P1560",
       "type": "collaboration",
-      "paper_count": 106,
+      "paper_count": 107,
       "verified": "auto",
-      "strength": 7.656,
-      "last_year": 2025
+      "strength": 7.856,
+      "last_year": 2026
     },
     {
       "source": "P1554",
@@ -236863,10 +236949,10 @@ window.KOREA_BIO_MAP = {
       "source": "P1715",
       "target": "P1990",
       "type": "collaboration",
-      "paper_count": 3,
+      "paper_count": 4,
       "verified": "auto",
-      "strength": 0.476,
-      "last_year": 2025
+      "strength": 0.81,
+      "last_year": 2026
     },
     {
       "source": "P1721",
@@ -250174,9 +250260,9 @@ window.KOREA_BIO_MAP = {
       "source": "P2124",
       "target": "P2135",
       "type": "collaboration",
-      "paper_count": 150,
+      "paper_count": 152,
       "verified": "auto",
-      "strength": 20.525,
+      "strength": 20.761,
       "last_year": 2026
     },
     {
@@ -250192,19 +250278,19 @@ window.KOREA_BIO_MAP = {
       "source": "P2124",
       "target": "P2153",
       "type": "collaboration",
-      "paper_count": 170,
+      "paper_count": 172,
       "verified": "auto",
-      "strength": 15.8,
+      "strength": 16.036,
       "last_year": 2026
     },
     {
       "source": "P2124",
       "target": "P2158",
       "type": "collaboration",
-      "paper_count": 2,
+      "paper_count": 3,
       "verified": "auto",
-      "strength": 0.245,
-      "last_year": 2024
+      "strength": 0.356,
+      "last_year": 2026
     },
     {
       "source": "P2124",
@@ -250696,9 +250782,9 @@ window.KOREA_BIO_MAP = {
       "source": "P2135",
       "target": "P2153",
       "type": "collaboration",
-      "paper_count": 110,
+      "paper_count": 112,
       "verified": "auto",
-      "strength": 11.95,
+      "strength": 12.186,
       "last_year": 2026
     },
     {
@@ -253630,9 +253716,9 @@ window.KOREA_BIO_MAP = {
       "source": "P2225",
       "target": "P2242",
       "type": "collaboration",
-      "paper_count": 81,
+      "paper_count": 82,
       "verified": "auto",
-      "strength": 15.93,
+      "strength": 16.263,
       "last_year": 2026
     },
     {
@@ -255529,10 +255615,10 @@ window.KOREA_BIO_MAP = {
       "source": "P2297",
       "target": "P2305",
       "type": "collaboration",
-      "paper_count": 40,
+      "paper_count": 41,
       "verified": "auto",
-      "strength": 2.364,
-      "last_year": 2024
+      "strength": 2.506,
+      "last_year": 2026
     },
     {
       "source": "P2297",
@@ -255547,9 +255633,9 @@ window.KOREA_BIO_MAP = {
       "source": "P2297",
       "target": "P2314",
       "type": "collaboration",
-      "paper_count": 53,
+      "paper_count": 54,
       "verified": "auto",
-      "strength": 4.769,
+      "strength": 4.912,
       "last_year": 2026
     },
     {
@@ -255745,10 +255831,10 @@ window.KOREA_BIO_MAP = {
       "source": "P2305",
       "target": "P2314",
       "type": "collaboration",
-      "paper_count": 27,
+      "paper_count": 28,
       "verified": "auto",
-      "strength": 1.666,
-      "last_year": 2024
+      "strength": 1.809,
+      "last_year": 2026
     },
     {
       "source": "P2305",
@@ -257869,9 +257955,9 @@ window.KOREA_BIO_MAP = {
       "source": "P2414",
       "target": "P2457",
       "type": "collaboration",
-      "paper_count": 125,
+      "paper_count": 126,
       "verified": "auto",
-      "strength": 8.615,
+      "strength": 8.686,
       "last_year": 2026
     },
     {
@@ -261991,10 +262077,10 @@ window.KOREA_BIO_MAP = {
       "source": "P2573",
       "target": "P2592",
       "type": "collaboration",
-      "paper_count": 2,
+      "paper_count": 3,
       "verified": "auto",
-      "strength": 0.114,
-      "last_year": 2025
+      "strength": 0.225,
+      "last_year": 2026
     },
     {
       "source": "P2573",
@@ -266218,8 +266304,8 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
-      "source": "P1254",
-      "target": "P2059",
+      "source": "P2531",
+      "target": "P2542",
       "type": "postdoc_mentor",
       "paper_count": 9,
       "verified": "auto",
@@ -266227,8 +266313,8 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
-      "source": "P2531",
-      "target": "P2542",
+      "source": "P1254",
+      "target": "P2059",
       "type": "postdoc_mentor",
       "paper_count": 9,
       "verified": "auto",
@@ -267523,18 +267609,18 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
-      "source": "P1894",
-      "target": "P1378",
-      "type": "advisor_student",
+      "source": "P1327",
+      "target": "P1340",
+      "type": "postdoc_mentor",
       "paper_count": 3,
       "verified": "auto",
       "strength": 0.0,
       "last_year": 0
     },
     {
-      "source": "P1327",
-      "target": "P1340",
-      "type": "postdoc_mentor",
+      "source": "P1894",
+      "target": "P1378",
+      "type": "advisor_student",
       "paper_count": 3,
       "verified": "auto",
       "strength": 0.0,
@@ -268090,6 +268176,15 @@ window.KOREA_BIO_MAP = {
       "last_year": 0
     },
     {
+      "source": "P0772",
+      "target": "P1469",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
       "source": "P0774",
       "target": "P1242",
       "type": "advisor_student",
@@ -268589,6 +268684,69 @@ window.KOREA_BIO_MAP = {
       "target": "P1711",
       "type": "advisor_student",
       "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P3173",
+      "type": "advisor_student",
+      "paper_count": 13,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P1323",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P0913",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P0885",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P2748",
+      "type": "advisor_student",
+      "paper_count": 0,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P1181",
+      "type": "advisor_student",
+      "paper_count": 1,
+      "verified": "alumni_page",
+      "strength": 0.0,
+      "last_year": 0
+    },
+    {
+      "source": "P0040",
+      "target": "P3001",
+      "type": "advisor_student",
+      "paper_count": 2,
       "verified": "alumni_page",
       "strength": 0.0,
       "last_year": 0

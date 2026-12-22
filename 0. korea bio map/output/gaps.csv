@@ -29,7 +29,6 @@ P0034,권성원,Sung Won Kwon,Seoul National University,College of Pharmacy,졸�
 P0035,권용석,Yongseok Kwon,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0036,노민수,Minsoo Noh,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0038,박형근,Hyeung‐geun Park,Seoul National University,College of Pharmacy,졸업생 정보 없음
-P0040,신영기,Young Kee Shin,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0041,심상희,Sanghee Shim,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0042,오원근,Won Keun Oh,Seoul National University,College of Pharmacy,졸업생 정보 없음
 P0043,오정미,Jung Mi Oh,Seoul National University,College of Pharmacy,연구실 홈페이지 못 찾음
@@ -624,6 +623,7 @@ P0751,공영윤,Young-Yun Kong,Seoul National University,School of Biological Sc
 P0753,김재범,Jae Bum Kim,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0754,김종서,Jong-Seo Kim,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0756,김현아,Joy Kim,Seoul National University,School of Biological Sciences,논문 프로필 없음
+P0757,김형,Hyoung Kim,Seoul National University,School of Biological Sciences,논문 프로필 없음
 P0760,라젠드라 카르키,Rajendra Karki,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0761,마틴 슈타이네거,Martin Steinegger,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0762,박상우,Sang Woo Park,Seoul National University,School of Biological Sciences,논문 프로필 없음; 졸업생 정보 없음
@@ -648,7 +648,7 @@ P0784,장원열,Wonyul Jang,Seoul National University,School of Biological Scien
 P0786,정종경,Jongkyeong Chung,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0787,정충원,Choongwon Jeong,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0788,조형택,Hyung-Taeg Cho,Seoul National University,School of Biological Sciences,졸업생 정보 없음
-P0791,최석우,Sukwoo Choi,Seoul National University,School of Biological Sciences,논문 프로필 없음; 졸업생 정보 없음
+P0791,최석우,Sukwoo Choi,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0792,최성화,Sunghwa Choe,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0793,최연희,Yeonhee Choi,Seoul National University,School of Biological Sciences,졸업생 정보 없음
 P0794,최희정,Hee-Jung Choi,Seoul National University,School of Biological Sciences,논문 프로필 없음; 졸업생 정보 없음
@@ -2330,6 +2330,7 @@ P2542,장진아,Jinah Jang,POSTECH,Department of Life Sciences; Department of Me
 P2543,이동수,Dong Soo Lee,POSTECH,Medical Science and Engineering,연구실 홈페이지 못 찾음
 P2544,성영철,Young Chul Sung,POSTECH,Department of Life Sciences,연구실 홈페이지 못 찾음
 P2546,김기현,Ki Hean Kim,POSTECH,Department of Mechanical Engineering,졸업생 정보 없음
+P2548,김종민,Jongmin Kim,POSTECH,Department of Life Sciences; 합성생물학전공,졸업생 정보 없음
 P2549,김태경,Tae-Kyung Kim,POSTECH,Department of Life Sciences,졸업생 정보 없음
 P2552,이준민,Junmin Lee,POSTECH,Department of Materials science & Engineering,졸업생 정보 없음
 P2553,한지훈,Jeehoon Han,POSTECH,Department of Chemical Engineering,졸업생 정보 없음
@@ -2642,6 +2643,7 @@ P2889,신석민,Seokmin Shin,Seoul National University,화학부,졸업생 정�
 P2892,이현우,Hyun-Woo Rhee,Seoul National University,화학부,졸업생 정보 없음
 P2894,정택동,Taek Dong Chung,Seoul National University,화학부,졸업생 정보 없음
 P2896,홍병희,Byung Hee Hong,Seoul National University,화학부,졸업생 정보 없음
+P2898,김민성,Min‐Sung Kim,POSTECH,Department of Life Sciences; 합성생물학전공,졸업생 정보 없음
 P2902,이석찬,,Sungkyunkwan University,융합생명공학과,연구실 페이지 미확인
 P2903,권대혁,,Sungkyunkwan University,융합생명공학과,논문 프로필 없음; 연구실 페이지 미확인
 P2904,윤기정,,Sungkyunkwan University,융합생명공학과,논문 프로필 없음; 연구실 페이지 미확인

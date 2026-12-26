@@ -179,23 +179,28 @@ ALU000177,P3064,P1225,advisor_student,,https://ibrain.kaist.ac.kr/alumni.html,al
 ALU000178,P3064,P1468,advisor_student,,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2019)"
 ALU000179,P3064,P1220,advisor_student,,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2021)"
 ALU000180,P3064,P1465,advisor_student,,https://ibrain.kaist.ac.kr/alumni.html,alumni_page,"listed on the lab's alumni page (phd, 2022)"
-ALU000181,P3065,P0047,advisor_student,,https://sbie.kaist.ac.kr/people/associate-members/alumni/,alumni_page,"listed on the lab's alumni page (ms, 2008)"
-ALU000182,P3067,P1577,advisor_student,,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2017)"
-ALU000183,P3067,P1297,advisor_student,,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2023)"
-ALU000184,P3069,P0342,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,"listed on the lab's alumni page (ms, 2019)"
-ALU000185,P3069,P1220,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000186,P3069,P1174,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000187,P3069,P0753,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000188,P3069,P1224,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000189,P3070,P0631,advisor_student,,https://bmnd.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (ms, 2016)"
-ALU000190,P3072,P0959,advisor_student,,(given by hand: P3072),alumni_page,"listed on the lab's alumni page (ms, 2019)"
-ALU000191,P3081,P1584,advisor_student,,https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni,alumni_page,listed on the lab's alumni page (ms)
-ALU000192,P3085,P3178,advisor_student,,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2024)"
-ALU000193,P3085,P3179,advisor_student,,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2022)"
-ALU000194,P3106,P3134,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000195,P3106,P3135,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000196,P3106,P3136,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000197,P3106,P3137,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000198,P3106,P3138,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000199,P3106,P3139,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
-ALU000200,P3106,P1146,postdoc_mentor,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (postdoc)
+ALU000181,P3067,P1577,advisor_student,,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2017)"
+ALU000182,P3067,P1297,advisor_student,,https://omics.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (phd, 2023)"
+ALU000183,P3069,P0342,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,"listed on the lab's alumni page (ms, 2019)"
+ALU000184,P3069,P1220,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000185,P3069,P1174,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000186,P3069,P0753,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000187,P3069,P1224,advisor_student,,https://isml.kaist.ac.kr/contact-us/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000188,P3070,P0631,advisor_student,,https://bmnd.kaist.ac.kr/members,alumni_page,"listed on the lab's alumni page (ms, 2016)"
+ALU000189,P3072,P0959,advisor_student,,(given by hand: P3072),alumni_page,"listed on the lab's alumni page (ms, 2019)"
+ALU000190,P3081,P1584,advisor_student,,https://sites.google.com/hanyang.ac.kr/hyubio/members/alumni,alumni_page,listed on the lab's alumni page (ms)
+ALU000191,P3085,P3178,advisor_student,,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2024)"
+ALU000192,P3085,P3179,advisor_student,,https://anbc.hanyang.ac.kr/people/alumni.php,alumni_page,"listed on the lab's alumni page (phd, 2022)"
+ALU000193,P3106,P3134,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000194,P3106,P3135,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000195,P3106,P3136,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000196,P3106,P3137,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000197,P3106,P3138,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000198,P3106,P3139,advisor_student,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (unknown)
+ALU000199,P3106,P1146,postdoc_mentor,,https://yunje8.wixsite.com/sbclab/alumni,alumni_page,listed on the lab's alumni page (postdoc)
+ALU000200,P2530,P1259,advisor_student,,http://www.chulhongkim.com/members.html,alumni_page,"listed on the lab's alumni page (phd, 2020)"
+ALU000201,P2530,P1460,advisor_student,,http://www.chulhongkim.com/members.html,alumni_page,"listed on the lab's alumni page (phd, 2022)"
+ALU000202,P2530,P3108,postdoc_mentor,,http://www.chulhongkim.com/members.html,alumni_page,"listed on the lab's alumni page (postdoc, 2024)"
+ALU000203,P2530,P2537,postdoc_mentor,,http://www.chulhongkim.com/members.html,alumni_page,"listed on the lab's alumni page (postdoc, 2026)"
+ALU000204,P2530,P2727,advisor_student,,http://www.chulhongkim.com/members.html,alumni_page,"listed on the lab's alumni page (ms, 2023)"
+ALU000205,P2530,P2898,advisor_student,,http://www.chulhongkim.com/members.html,alumni_page,"listed on the lab's alumni page (phd, 2025)"

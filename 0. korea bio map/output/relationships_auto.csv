@@ -1039,8 +1039,8 @@ AUTO001037,P0155,P0897,collaboration,12,,auto,OpenAlex coauthorship between conf
 AUTO001038,P0155,P1014,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.173,2016,2025
 AUTO001039,P0155,P2595,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.077,2021,2021
 AUTO001040,P0155,P2639,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.159,2007,2012
-AUTO001041,P0156,P1261,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.076,2024,2025
-AUTO001042,P0156,P2138,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.228,2024,2026
+AUTO001041,P0156,P1261,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.119,2024,2025
+AUTO001042,P0156,P2138,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.272,2024,2026
 AUTO001043,P0157,P0228,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.035,2004,2008
 AUTO001044,P0157,P0475,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.094,2006,2018
 AUTO001045,P0157,P0481,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.155,2004,2025
@@ -4370,7 +4370,7 @@ AUTO004368,P1116,P1634,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO004369,P1116,P1641,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.34,2016,2021
 AUTO004370,P1116,P1656,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.298,2023,2025
 AUTO004371,P1116,P1861,collaboration,9,,auto,OpenAlex coauthorship between confirmed professors,0.656,2012,2019
-AUTO004372,P1116,P1884,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.069,2004,2004
+AUTO004372,P1116,P1884,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.068,2003,2004
 AUTO004373,P1116,P2543,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.244,2016,2018
 AUTO004374,P1116,P2867,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.144,2019,2019
 AUTO004375,P1116,P2871,collaboration,6,,auto,OpenAlex coauthorship between confirmed professors,0.763,2016,2026
@@ -4544,12 +4544,12 @@ AUTO004542,P1145,P3059,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO004543,P1145,P3151,collaboration,12,,auto,OpenAlex coauthorship between confirmed professors,1.851,2016,2024
 AUTO004544,P1146,P1147,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.286,2012,2020
 AUTO004545,P1146,P1270,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.357,2018,2024
-AUTO004546,P1146,P1881,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.188,2005,2017
+AUTO004546,P1146,P1881,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.186,2005,2017
 AUTO004547,P1146,P1953,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.333,2024,2024
 AUTO004548,P1146,P2118,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.102,2005,2007
 AUTO004549,P1146,P2528,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.295,2023,2025
 AUTO004550,P1146,P2871,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.367,2024,2024
-AUTO004551,P1146,P3164,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.072,2005,2006
+AUTO004551,P1146,P3164,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.07,2005,2005
 AUTO004552,P1147,P1253,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.08,2019,2020
 AUTO004553,P1147,P1270,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.148,2019,2021
 AUTO004554,P1147,P1382,collaboration,9,,auto,OpenAlex coauthorship between confirmed professors,1.151,2015,2018
@@ -5315,7 +5315,7 @@ AUTO005313,P1261,P1412,collaboration,3,,auto,OpenAlex coauthorship between confi
 AUTO005314,P1261,P1514,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.184,2016,2023
 AUTO005315,P1261,P1631,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.08,2020,2021
 AUTO005316,P1261,P1898,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,0.298,2016,2026
-AUTO005317,P1261,P2138,collaboration,15,,auto,OpenAlex coauthorship between confirmed professors,1.395,2020,2026
+AUTO005317,P1261,P2138,collaboration,15,,auto,OpenAlex coauthorship between confirmed professors,1.438,2020,2026
 AUTO005318,P1261,P2326,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.358,2020,2021
 AUTO005319,P1261,P2883,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.216,2019,2019
 AUTO005320,P1261,P2946,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.175,2019,2020
@@ -7759,7 +7759,7 @@ AUTO007757,P1664,P1773,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO007758,P1664,P1795,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.292,2024,2025
 AUTO007759,P1664,P2133,collaboration,8,,auto,OpenAlex coauthorship between confirmed professors,2.063,2019,2025
 AUTO007760,P1664,P2454,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.165,2008,2012
-AUTO007761,P1664,P2867,collaboration,23,,auto,OpenAlex coauthorship between confirmed professors,2.797,2004,2021
+AUTO007761,P1664,P2867,collaboration,23,,auto,OpenAlex coauthorship between confirmed professors,2.759,2004,2021
 AUTO007762,P1665,P1672,collaboration,23,,auto,OpenAlex coauthorship between confirmed professors,4.921,2016,2025
 AUTO007763,P1665,P1673,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.133,2019,2020
 AUTO007764,P1665,P1675,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.112,2004,2007
@@ -8420,7 +8420,7 @@ AUTO008418,P1879,P1945,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO008419,P1880,P2058,collaboration,11,,auto,OpenAlex coauthorship between confirmed professors,1.154,2013,2026
 AUTO008420,P1881,P2155,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.188,2017,2022
 AUTO008421,P1881,P2850,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.156,2016,2022
-AUTO008422,P1881,P3164,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.072,2005,2006
+AUTO008422,P1881,P3164,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.07,2005,2005
 AUTO008423,P1884,P2819,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.111,2003,2005
 AUTO008424,P1886,P2986,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.275,2011,2012
 AUTO008425,P1889,P1988,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.153,2022,2022
@@ -10577,7 +10577,7 @@ AUTO010575,P2542,P2557,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO010576,P2542,P2877,collaboration,4,,auto,OpenAlex coauthorship between confirmed professors,0.332,2016,2026
 AUTO010577,P2542,P2899,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.333,2025,2025
 AUTO010578,P2542,P2900,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.167,2020,2021
-AUTO010579,P2543,P2831,collaboration,53,,auto,OpenAlex coauthorship between confirmed professors,3.534,1998,2019
+AUTO010579,P2543,P2831,collaboration,53,,auto,OpenAlex coauthorship between confirmed professors,3.521,1998,2019
 AUTO010580,P2543,P2837,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.094,2020,2020
 AUTO010581,P2543,P2840,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.128,2015,2016
 AUTO010582,P2544,P2560,collaboration,18,,auto,OpenAlex coauthorship between confirmed professors,1.384,2004,2024
@@ -10940,8 +10940,8 @@ AUTO010938,P2825,P2840,collaboration,5,,auto,OpenAlex coauthorship between confi
 AUTO010939,P2827,P2833,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.388,2020,2021
 AUTO010940,P2836,P2843,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,0.368,2009,2025
 AUTO010941,P2839,P3014,collaboration,24,,auto,OpenAlex coauthorship between confirmed professors,4.501,2013,2025
-AUTO010942,P2840,P2920,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,1.108,2020,2024
-AUTO010943,P2840,P3051,collaboration,37,,auto,OpenAlex coauthorship between confirmed professors,7.538,2014,2025
+AUTO010942,P2840,P2920,collaboration,5,,auto,OpenAlex coauthorship between confirmed professors,1.089,2020,2024
+AUTO010943,P2840,P3051,collaboration,37,,auto,OpenAlex coauthorship between confirmed professors,7.487,2014,2025
 AUTO010944,P2843,P2966,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.078,2022,2023
 AUTO010945,P2843,P3055,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.2,2013,2018
 AUTO010946,P2844,P2914,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.22,2021,2021
@@ -10995,7 +10995,7 @@ AUTO010993,P2905,P2914,collaboration,2,,auto,OpenAlex coauthorship between confi
 AUTO010994,P2908,P2909,collaboration,10,,auto,OpenAlex coauthorship between confirmed professors,0.894,2021,2026
 AUTO010995,P2914,P3134,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.187,2021,2022
 AUTO010996,P2914,P3184,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.078,2014,2016
-AUTO010997,P2919,P2930,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,1.571,2024,2025
+AUTO010997,P2919,P2930,collaboration,7,,auto,OpenAlex coauthorship between confirmed professors,1.544,2023,2025
 AUTO010998,P2920,P3051,collaboration,3,,auto,OpenAlex coauthorship between confirmed professors,0.84,2021,2026
 AUTO010999,P2927,P2932,collaboration,16,,auto,OpenAlex coauthorship between confirmed professors,2.5,2016,2026
 AUTO011000,P2930,P3084,collaboration,2,,auto,OpenAlex coauthorship between confirmed professors,0.079,2012,2012
